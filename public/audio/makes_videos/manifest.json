@@ -1,0 +1,114 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_01.wav",
+    "durationSec": 2.9536,
+    "frames60": 178,
+    "text": "In this town, literally everyone makes In This Town videos."
+  },
+  {
+    "id": "vo_02",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_02.wav",
+    "durationSec": 4.3595,
+    "frames60": 262,
+    "text": "Every single street is a giant film set. Even the pigeons have ring lights... except me."
+  },
+  {
+    "id": "vo_03",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_03.wav",
+    "durationSec": 6.1337,
+    "frames60": 369,
+    "text": "My neighbor Dave filmed a ten-second clip in his driveway\u2014boom, fifty million views and a solid gold sports car!"
+  },
+  {
+    "id": "vo_04",
+    "speaker": "dave",
+    "file": "audio/makes_videos/vo_04.wav",
+    "durationSec": 3.8115,
+    "frames60": 229,
+    "text": "Smash subscribe, bro! This gold ride paid itself off in five minutes!"
+  },
+  {
+    "id": "vo_05",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_05.wav",
+    "durationSec": 4.3278,
+    "frames60": 260,
+    "text": "Toby pointed a ring light at his breakfast toast and bought three mansions before lunch!"
+  },
+  {
+    "id": "vo_06",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_06.wav",
+    "durationSec": 6.1378,
+    "frames60": 369,
+    "text": "Even Grandma Rose launched a camera drone, said three words, and retired beside a giant cash fountain!"
+  },
+  {
+    "id": "vo_07",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_07.wav",
+    "durationSec": 5.0925,
+    "frames60": 306,
+    "text": "Me? I'm honestly so sick of hearing in this town every five seconds! I refuse to sell out."
+  },
+  {
+    "id": "vo_08",
+    "speaker": "chad",
+    "file": "audio/makes_videos/vo_08.wav",
+    "durationSec": 2.6767,
+    "frames60": 161,
+    "text": "Haha! Stay broke on that bench, bro!"
+  },
+  {
+    "id": "vo_09",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_09.wav",
+    "durationSec": 4.5099,
+    "frames60": 271,
+    "text": "Okay... my bank account has forty-seven cents and my rent is due in ten minutes."
+  },
+  {
+    "id": "vo_10",
+    "speaker": "mascot",
+    "file": "audio/makes_videos/vo_10.wav",
+    "durationSec": 3.6234,
+    "frames60": 218,
+    "text": "Alright, fine! Rent wins. Watch me make just ONE video."
+  },
+  {
+    "id": "vo_11",
+    "speaker": "mascot",
+    "file": "audio/makes_videos/vo_11.wav",
+    "durationSec": 5.3612,
+    "frames60": 322,
+    "text": "In this town, everyone makes In This Town videos... except me. Wait... did I just create a paradox?"
+  },
+  {
+    "id": "vo_12",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_12.wav",
+    "durationSec": 6.1998,
+    "frames60": 372,
+    "text": "Two seconds later, I crashed the entire algorithm! One billion views and cash raining across the whole city!"
+  },
+  {
+    "id": "vo_13",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_13.wav",
+    "durationSec": 3.4171,
+    "frames60": 206,
+    "text": "Now I own the penthouse, the diamond play button, and literally half the town."
+  },
+  {
+    "id": "vo_14",
+    "speaker": "narrator",
+    "file": "audio/makes_videos/vo_14.wav",
+    "durationSec": 3.0704,
+    "frames60": 185,
+    "text": "I'm still sick of this trend... right after I drop part two tomorrow."
+  }
+]

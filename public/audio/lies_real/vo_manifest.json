@@ -1,0 +1,110 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "duration": 2.3613,
+    "text": "In this town, every single lie you tell instantly becomes real."
+  },
+  {
+    "id": "vo_02",
+    "speaker": "narrator",
+    "duration": 1.3395,
+    "text": "Everyone abuses the rules... except me."
+  },
+  {
+    "id": "vo_03a",
+    "speaker": "narrator",
+    "duration": 0.9649,
+    "text": "My neighbor Dave lied and said:"
+  },
+  {
+    "id": "vo_03b",
+    "speaker": "dave",
+    "duration": 1.3415,
+    "text": "Bro, I have a crazy six pack!"
+  },
+  {
+    "id": "vo_03c",
+    "speaker": "narrator",
+    "duration": 2.3032,
+    "text": "Boom! Six literal soda cans spawned straight onto his chest."
+  },
+  {
+    "id": "vo_04a",
+    "speaker": "narrator",
+    "duration": 0.463,
+    "text": "Toby bragged:"
+  },
+  {
+    "id": "vo_04b",
+    "speaker": "toby",
+    "duration": 1.9247,
+    "text": "My girlfriend is a 10 out of 10 supermodel!"
+  },
+  {
+    "id": "vo_04c",
+    "speaker": "narrator",
+    "duration": 2.8754,
+    "text": "A flat cardboard cutout spawned next to him and instantly tipped over."
+  },
+  {
+    "id": "vo_05",
+    "speaker": "narrator",
+    "duration": 3.9111,
+    "text": "Chad screamed I'm a billionaire, so a giant rogue ATM chased him down the block spitting cash!"
+  },
+  {
+    "id": "vo_06",
+    "speaker": "narrator",
+    "duration": 2.4651,
+    "text": "Me? I only tell the brutal truth, so nothing weird ever happens to me."
+  },
+  {
+    "id": "vo_07",
+    "speaker": "narrator",
+    "duration": 3.1783,
+    "text": "Until Mayor Barnaby sued me for ruining the town vibe and dragged me straight to court."
+  },
+  {
+    "id": "vo_08",
+    "speaker": "mayor",
+    "duration": 2.0739,
+    "text": "Your honor, he stole my giant pink monster truck!"
+  },
+  {
+    "id": "vo_09",
+    "speaker": "narrator",
+    "duration": 3.0647,
+    "text": "Two seconds later, a real pink monster truck crashed straight through the courtroom roof!"
+  },
+  {
+    "id": "vo_10",
+    "speaker": "judge",
+    "duration": 1.817,
+    "text": "Guilty! You are banned from this town forever!"
+  },
+  {
+    "id": "vo_11",
+    "speaker": "narrator",
+    "duration": 2.5452,
+    "text": "So for the first time ever, I smiled and told one tiny lie."
+  },
+  {
+    "id": "vo_12",
+    "speaker": "mascot",
+    "duration": 3.2487,
+    "text": "Actually, I'm the mayor now, and this entire floor is a giant trampoline."
+  },
+  {
+    "id": "vo_13",
+    "speaker": "narrator",
+    "duration": 2.7733,
+    "text": "Instant promotion! Now the whole courtroom bounces while I eat free pizza."
+  },
+  {
+    "id": "vo_14",
+    "speaker": "narrator",
+    "duration": 1.4115,
+    "text": "Honestly, I might lie again tomorrow."
+  }
+]

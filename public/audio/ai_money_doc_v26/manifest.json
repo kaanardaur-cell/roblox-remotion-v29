@@ -1,0 +1,3830 @@
+{
+  "fps": 30,
+  "totalFrames": 17110,
+  "totalSeconds": 570.33,
+  "voFile": "audio/ai_money_doc_v26/vo_master.mp3",
+  "bgmFile": "audio/ai_money_doc_v26/bgm_doc_loop.wav",
+  "chapters": [
+    {
+      "id": "ch01_hook_giveaway",
+      "title": "01 • GİRİŞ & REMOTION ÇEKİLİŞİ",
+      "startFrame": 18,
+      "endFrame": 1667,
+      "durationSeconds": 54.96,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "Yüzünü göstermeden 3D yapay zeka videolarıyla ayda binlerce dolar kazanmak artık hayal değil.",
+          "tts": "Yüzünü bir saniye bile göstermeden, sadece yapay zeka ve kodla üretilmiş üç boyutlu videolardan ayda binlerce dolar kazanmak artık hayal değil.",
+          "startFrame": 18,
+          "endFrame": 287,
+          "words": [
+            {
+              "word": "Yüzünü",
+              "startFrame": 18,
+              "endFrame": 38
+            },
+            {
+              "word": "göstermeden",
+              "startFrame": 38,
+              "endFrame": 75
+            },
+            {
+              "word": "3D",
+              "startFrame": 75,
+              "endFrame": 82
+            },
+            {
+              "word": "yapay",
+              "startFrame": 82,
+              "endFrame": 99
+            },
+            {
+              "word": "zeka",
+              "startFrame": 99,
+              "endFrame": 112
+            },
+            {
+              "word": "videolarıyla",
+              "startFrame": 112,
+              "endFrame": 152
+            },
+            {
+              "word": "ayda",
+              "startFrame": 152,
+              "endFrame": 165
+            },
+            {
+              "word": "binlerce",
+              "startFrame": 165,
+              "endFrame": 192
+            },
+            {
+              "word": "dolar",
+              "startFrame": 192,
+              "endFrame": 209
+            },
+            {
+              "word": "kazanmak",
+              "startFrame": 209,
+              "endFrame": 236
+            },
+            {
+              "word": "artık",
+              "startFrame": 236,
+              "endFrame": 253
+            },
+            {
+              "word": "hayal",
+              "startFrame": 253,
+              "endFrame": 270
+            },
+            {
+              "word": "değil.",
+              "startFrame": 270,
+              "endFrame": 287
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "Ekrandaki bu 3D videolar kendi Remotion motorumuzla üretildi — tek Short 224.000 izlenmeyi geçti.",
+          "tts": "Şu an ekranda gördüğün bu üç boyutlu Roblox ve futbol videolarının tamamı kendi kurduğumuz Remotion video motoruyla üretildi ve tek bir kısa video iki yüz yirmi dört bin izlenmeyi geçti.",
+          "startFrame": 287,
+          "endFrame": 630,
+          "words": [
+            {
+              "word": "Ekrandaki",
+              "startFrame": 287,
+              "endFrame": 323
+            },
+            {
+              "word": "bu",
+              "startFrame": 323,
+              "endFrame": 331
+            },
+            {
+              "word": "3D",
+              "startFrame": 331,
+              "endFrame": 339
+            },
+            {
+              "word": "videolar",
+              "startFrame": 339,
+              "endFrame": 371
+            },
+            {
+              "word": "kendi",
+              "startFrame": 371,
+              "endFrame": 391
+            },
+            {
+              "word": "Remotion",
+              "startFrame": 391,
+              "endFrame": 423
+            },
+            {
+              "word": "motorumuzla",
+              "startFrame": 423,
+              "endFrame": 467
+            },
+            {
+              "word": "üretildi",
+              "startFrame": 467,
+              "endFrame": 499
+            },
+            {
+              "word": "—",
+              "startFrame": 499,
+              "endFrame": 507
+            },
+            {
+              "word": "tek",
+              "startFrame": 507,
+              "endFrame": 519
+            },
+            {
+              "word": "Short",
+              "startFrame": 519,
+              "endFrame": 539
+            },
+            {
+              "word": "224.000",
+              "startFrame": 539,
+              "endFrame": 567
+            },
+            {
+              "word": "izlenmeyi",
+              "startFrame": 567,
+              "endFrame": 603
+            },
+            {
+              "word": "geçti.",
+              "startFrame": 603,
+              "endFrame": 630
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "BÜYÜK ÇEKİLİŞ: Abone ol + Beğen + Yorum yaz — 1 kişiye özel REMOTION 3D PAKETİ BEDAVA!",
+          "tts": "Üstelik videoya başlamadan önce sana çok büyük bir sürprizim var. Bu videoya abone olan, beğeni atan ve yorum bırakan kişilerden birine, bu videoları yaptığım özel Remotion üç boyutlu video paketini tamamen ücretsiz hediye ediyorum.",
+          "startFrame": 630,
+          "endFrame": 1065,
+          "words": [
+            {
+              "word": "BÜYÜK",
+              "startFrame": 630,
+              "endFrame": 659
+            },
+            {
+              "word": "ÇEKİLİŞ:",
+              "startFrame": 659,
+              "endFrame": 706
+            },
+            {
+              "word": "Abone",
+              "startFrame": 706,
+              "endFrame": 735
+            },
+            {
+              "word": "ol",
+              "startFrame": 735,
+              "endFrame": 747
+            },
+            {
+              "word": "+",
+              "startFrame": 747,
+              "endFrame": 759
+            },
+            {
+              "word": "Beğen",
+              "startFrame": 759,
+              "endFrame": 788
+            },
+            {
+              "word": "+",
+              "startFrame": 788,
+              "endFrame": 800
+            },
+            {
+              "word": "Yorum",
+              "startFrame": 800,
+              "endFrame": 829
+            },
+            {
+              "word": "yaz",
+              "startFrame": 829,
+              "endFrame": 847
+            },
+            {
+              "word": "—",
+              "startFrame": 847,
+              "endFrame": 859
+            },
+            {
+              "word": "1",
+              "startFrame": 859,
+              "endFrame": 871
+            },
+            {
+              "word": "kişiye",
+              "startFrame": 871,
+              "endFrame": 906
+            },
+            {
+              "word": "özel",
+              "startFrame": 906,
+              "endFrame": 930
+            },
+            {
+              "word": "REMOTION",
+              "startFrame": 930,
+              "endFrame": 977
+            },
+            {
+              "word": "3D",
+              "startFrame": 977,
+              "endFrame": 989
+            },
+            {
+              "word": "PAKETİ",
+              "startFrame": 989,
+              "endFrame": 1024
+            },
+            {
+              "word": "BEDAVA!",
+              "startFrame": 1024,
+              "endFrame": 1065
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "Çekiliş şifresi videonun içinde gizli — sonuna kadar dikkatle izle!",
+          "tts": "Çekilişe katılmak için gereken özel şifreyi videonun ilerleyen dakikalarında paylaşacağım, o yüzden sonuna kadar dikkatle izle.",
+          "startFrame": 1065,
+          "endFrame": 1310,
+          "words": [
+            {
+              "word": "Çekiliş",
+              "startFrame": 1065,
+              "endFrame": 1094
+            },
+            {
+              "word": "şifresi",
+              "startFrame": 1094,
+              "endFrame": 1123
+            },
+            {
+              "word": "videonun",
+              "startFrame": 1123,
+              "endFrame": 1156
+            },
+            {
+              "word": "içinde",
+              "startFrame": 1156,
+              "endFrame": 1181
+            },
+            {
+              "word": "gizli",
+              "startFrame": 1181,
+              "endFrame": 1202
+            },
+            {
+              "word": "—",
+              "startFrame": 1202,
+              "endFrame": 1210
+            },
+            {
+              "word": "sonuna",
+              "startFrame": 1210,
+              "endFrame": 1235
+            },
+            {
+              "word": "kadar",
+              "startFrame": 1235,
+              "endFrame": 1256
+            },
+            {
+              "word": "dikkatle",
+              "startFrame": 1256,
+              "endFrame": 1289
+            },
+            {
+              "word": "izle!",
+              "startFrame": 1289,
+              "endFrame": 1310
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Bugün 2026'da AI videolarından para kazanmanın tüm gerçek rakamlarını tek tek açıyoruz.",
+          "tts": "Bugün sana iki bin yirmi altı yılında yapay zeka videolarından gerçekten nasıl para kazanıldığını, In This Town formatından gizli dolar nişlerine kadar tüm gerçek rakamlarıyla anlatacağım.",
+          "startFrame": 1310,
+          "endFrame": 1667,
+          "words": [
+            {
+              "word": "Bugün",
+              "startFrame": 1310,
+              "endFrame": 1333
+            },
+            {
+              "word": "2026'da",
+              "startFrame": 1333,
+              "endFrame": 1366
+            },
+            {
+              "word": "AI",
+              "startFrame": 1366,
+              "endFrame": 1375
+            },
+            {
+              "word": "videolarından",
+              "startFrame": 1375,
+              "endFrame": 1436
+            },
+            {
+              "word": "para",
+              "startFrame": 1436,
+              "endFrame": 1455
+            },
+            {
+              "word": "kazanmanın",
+              "startFrame": 1455,
+              "endFrame": 1502
+            },
+            {
+              "word": "tüm",
+              "startFrame": 1502,
+              "endFrame": 1516
+            },
+            {
+              "word": "gerçek",
+              "startFrame": 1516,
+              "endFrame": 1544
+            },
+            {
+              "word": "rakamlarını",
+              "startFrame": 1544,
+              "endFrame": 1596
+            },
+            {
+              "word": "tek",
+              "startFrame": 1596,
+              "endFrame": 1610
+            },
+            {
+              "word": "tek",
+              "startFrame": 1610,
+              "endFrame": 1624
+            },
+            {
+              "word": "açıyoruz.",
+              "startFrame": 1624,
+              "endFrame": 1667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02_rpm_math",
+      "title": "02 • GERÇEK GELİRLER: TR vs ABD RPM",
+      "startFrame": 1689,
+      "endFrame": 3734,
+      "durationSeconds": 68.18,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "YouTube'da her şey tek bir metriğe bağlı: RPM (1.000 izlenme başına net kazanç).",
+          "tts": "Önce herkesin sakladığı en büyük finansal gerçekle başlayalım. YouTube para kazanma sisteminde her şey tek bir kavrama bağlıdır, o da R P M, yani bin izlenme başına cebine giren net gelir.",
+          "startFrame": 1689,
+          "endFrame": 2036,
+          "words": [
+            {
+              "word": "YouTube'da",
+              "startFrame": 1689,
+              "endFrame": 1740
+            },
+            {
+              "word": "her",
+              "startFrame": 1740,
+              "endFrame": 1755
+            },
+            {
+              "word": "şey",
+              "startFrame": 1755,
+              "endFrame": 1770
+            },
+            {
+              "word": "tek",
+              "startFrame": 1770,
+              "endFrame": 1785
+            },
+            {
+              "word": "bir",
+              "startFrame": 1785,
+              "endFrame": 1800
+            },
+            {
+              "word": "metriğe",
+              "startFrame": 1800,
+              "endFrame": 1836
+            },
+            {
+              "word": "bağlı:",
+              "startFrame": 1836,
+              "endFrame": 1867
+            },
+            {
+              "word": "RPM",
+              "startFrame": 1867,
+              "endFrame": 1882
+            },
+            {
+              "word": "(1.000",
+              "startFrame": 1882,
+              "endFrame": 1913
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 1913,
+              "endFrame": 1949
+            },
+            {
+              "word": "başına",
+              "startFrame": 1949,
+              "endFrame": 1980
+            },
+            {
+              "word": "net",
+              "startFrame": 1980,
+              "endFrame": 1995
+            },
+            {
+              "word": "kazanç).",
+              "startFrame": 1995,
+              "endFrame": 2036
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "Kazancı senin yaşadığın ülke değil, İZLEYİCİNİN ülkesi belirler!",
+          "tts": "YouTube kazancını belirleyen şey senin hangi ülkede yaşadığın değildir, videonu izleyicinin hangi ülkeden izlediğidir.",
+          "startFrame": 2036,
+          "endFrame": 2267,
+          "words": [
+            {
+              "word": "Kazancı",
+              "startFrame": 2036,
+              "endFrame": 2064
+            },
+            {
+              "word": "senin",
+              "startFrame": 2064,
+              "endFrame": 2084
+            },
+            {
+              "word": "yaşadığın",
+              "startFrame": 2084,
+              "endFrame": 2120
+            },
+            {
+              "word": "ülke",
+              "startFrame": 2120,
+              "endFrame": 2136
+            },
+            {
+              "word": "değil,",
+              "startFrame": 2136,
+              "endFrame": 2160
+            },
+            {
+              "word": "İZLEYİCİNİN",
+              "startFrame": 2160,
+              "endFrame": 2205
+            },
+            {
+              "word": "ülkesi",
+              "startFrame": 2205,
+              "endFrame": 2229
+            },
+            {
+              "word": "belirler!",
+              "startFrame": 2229,
+              "endFrame": 2267
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "Türkiye Uzun Video RPM: $0.50 – $1.50 (1M izlenme ≈ $500 – $1.500).",
+          "tts": "Türkiye'de sekiz dakikayı geçen uzun bir yapay zeka videosunda bin izlenme başına ortalama sıfır nokta elli ile bir buçuk dolar arası kazanırsın. Yani bir milyon izlenme sana yaklaşık beş yüz ile bin beş yüz dolar getirir.",
+          "startFrame": 2267,
+          "endFrame": 2678,
+          "words": [
+            {
+              "word": "Türkiye",
+              "startFrame": 2267,
+              "endFrame": 2317
+            },
+            {
+              "word": "Uzun",
+              "startFrame": 2317,
+              "endFrame": 2345
+            },
+            {
+              "word": "Video",
+              "startFrame": 2345,
+              "endFrame": 2380
+            },
+            {
+              "word": "RPM:",
+              "startFrame": 2380,
+              "endFrame": 2408
+            },
+            {
+              "word": "$0.50",
+              "startFrame": 2408,
+              "endFrame": 2443
+            },
+            {
+              "word": "–",
+              "startFrame": 2443,
+              "endFrame": 2457
+            },
+            {
+              "word": "$1.50",
+              "startFrame": 2457,
+              "endFrame": 2492
+            },
+            {
+              "word": "(1M",
+              "startFrame": 2492,
+              "endFrame": 2513
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 2513,
+              "endFrame": 2563
+            },
+            {
+              "word": "≈",
+              "startFrame": 2563,
+              "endFrame": 2577
+            },
+            {
+              "word": "$500",
+              "startFrame": 2577,
+              "endFrame": 2605
+            },
+            {
+              "word": "–",
+              "startFrame": 2605,
+              "endFrame": 2619
+            },
+            {
+              "word": "$1.500).",
+              "startFrame": 2619,
+              "endFrame": 2678
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "ABD / Global Uzun Video RPM: $4.00 – $12.00+ (Finans/AI nişinde $25+!).",
+          "tts": "Ama aynı videoyu İngilizce yapıp Amerika, İngiltere veya Kanada izleyicisine ulaştırdığında, bin izlenme geliri dört dolardan on iki dolara, hatta teknoloji ve finans nişlerinde yirmi beş dolara kadar fırlar.",
+          "startFrame": 2678,
+          "endFrame": 3074,
+          "words": [
+            {
+              "word": "ABD",
+              "startFrame": 2678,
+              "endFrame": 2697
+            },
+            {
+              "word": "/",
+              "startFrame": 2697,
+              "endFrame": 2710
+            },
+            {
+              "word": "Global",
+              "startFrame": 2710,
+              "endFrame": 2748
+            },
+            {
+              "word": "Uzun",
+              "startFrame": 2748,
+              "endFrame": 2774
+            },
+            {
+              "word": "Video",
+              "startFrame": 2774,
+              "endFrame": 2806
+            },
+            {
+              "word": "RPM:",
+              "startFrame": 2806,
+              "endFrame": 2832
+            },
+            {
+              "word": "$4.00",
+              "startFrame": 2832,
+              "endFrame": 2864
+            },
+            {
+              "word": "–",
+              "startFrame": 2864,
+              "endFrame": 2877
+            },
+            {
+              "word": "$12.00+",
+              "startFrame": 2877,
+              "endFrame": 2922
+            },
+            {
+              "word": "(Finans/AI",
+              "startFrame": 2922,
+              "endFrame": 2986
+            },
+            {
+              "word": "nişinde",
+              "startFrame": 2986,
+              "endFrame": 3031
+            },
+            {
+              "word": "$25+!).",
+              "startFrame": 3031,
+              "endFrame": 3074
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Aynı emekle İngilizce video = Türkiye'ye göre 8x – 10x daha fazla dolar geliri!",
+          "tts": "Yani aynı emekle üretilmiş tek bir İngilizce milyonluk video, Türkçe bir videodan tam sekiz ila on kat daha fazla dolar kazandırır.",
+          "startFrame": 3074,
+          "endFrame": 3318,
+          "words": [
+            {
+              "word": "Aynı",
+              "startFrame": 3074,
+              "endFrame": 3088
+            },
+            {
+              "word": "emekle",
+              "startFrame": 3088,
+              "endFrame": 3110
+            },
+            {
+              "word": "İngilizce",
+              "startFrame": 3110,
+              "endFrame": 3142
+            },
+            {
+              "word": "video",
+              "startFrame": 3142,
+              "endFrame": 3160
+            },
+            {
+              "word": "=",
+              "startFrame": 3160,
+              "endFrame": 3167
+            },
+            {
+              "word": "Türkiye'ye",
+              "startFrame": 3167,
+              "endFrame": 3203
+            },
+            {
+              "word": "göre",
+              "startFrame": 3203,
+              "endFrame": 3217
+            },
+            {
+              "word": "8x",
+              "startFrame": 3217,
+              "endFrame": 3224
+            },
+            {
+              "word": "–",
+              "startFrame": 3224,
+              "endFrame": 3231
+            },
+            {
+              "word": "10x",
+              "startFrame": 3231,
+              "endFrame": 3242
+            },
+            {
+              "word": "daha",
+              "startFrame": 3242,
+              "endFrame": 3256
+            },
+            {
+              "word": "fazla",
+              "startFrame": 3256,
+              "endFrame": 3274
+            },
+            {
+              "word": "dolar",
+              "startFrame": 3274,
+              "endFrame": 3292
+            },
+            {
+              "word": "geliri!",
+              "startFrame": 3292,
+              "endFrame": 3318
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "Shorts RPM: $0.05 – $0.15 — Nakit kasan değil, hızlı ABONE ve TRAFİK motorundur!",
+          "tts": "Peki Shorts neden bu kadar önemli? Shorts gelirleri bin izlenmede sıfır nokta sıfır beş ile sıfır nokta on beş dolar arasındadır. Yani Shorts senin nakit kasan değil, bedava ve ışık hızında abone toplayan reklam motorundur.",
+          "startFrame": 3318,
+          "endFrame": 3734,
+          "words": [
+            {
+              "word": "Shorts",
+              "startFrame": 3318,
+              "endFrame": 3354
+            },
+            {
+              "word": "RPM:",
+              "startFrame": 3354,
+              "endFrame": 3378
+            },
+            {
+              "word": "$0.05",
+              "startFrame": 3378,
+              "endFrame": 3408
+            },
+            {
+              "word": "–",
+              "startFrame": 3408,
+              "endFrame": 3420
+            },
+            {
+              "word": "$0.15",
+              "startFrame": 3420,
+              "endFrame": 3450
+            },
+            {
+              "word": "—",
+              "startFrame": 3450,
+              "endFrame": 3462
+            },
+            {
+              "word": "Nakit",
+              "startFrame": 3462,
+              "endFrame": 3492
+            },
+            {
+              "word": "kasan",
+              "startFrame": 3492,
+              "endFrame": 3522
+            },
+            {
+              "word": "değil,",
+              "startFrame": 3522,
+              "endFrame": 3558
+            },
+            {
+              "word": "hızlı",
+              "startFrame": 3558,
+              "endFrame": 3588
+            },
+            {
+              "word": "ABONE",
+              "startFrame": 3588,
+              "endFrame": 3618
+            },
+            {
+              "word": "ve",
+              "startFrame": 3618,
+              "endFrame": 3630
+            },
+            {
+              "word": "TRAFİK",
+              "startFrame": 3630,
+              "endFrame": 3666
+            },
+            {
+              "word": "motorundur!",
+              "startFrame": 3666,
+              "endFrame": 3734
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03_in_this_town",
+      "title": "03 • FORMAT #1: 'IN THIS TOWN' 3D ROBLOX",
+      "startFrame": 3756,
+      "endFrame": 5690,
+      "durationSeconds": 64.45,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "FORMAT #1: 'In This Town / Bu Kasabada' 3D Roblox Hikaye Videoları.",
+          "tts": "Gelelim iki bin yirmi altı yılının en hızlı büyüyen birinci yapay zeka video formatına. In This Town, yani Türkçe adıyla Bu Kasabada üç boyutlu Roblox hikaye videoları.",
+          "startFrame": 3756,
+          "endFrame": 4073,
+          "words": [
+            {
+              "word": "FORMAT",
+              "startFrame": 3756,
+              "endFrame": 3789
+            },
+            {
+              "word": "#1:",
+              "startFrame": 3789,
+              "endFrame": 3806
+            },
+            {
+              "word": "'In",
+              "startFrame": 3806,
+              "endFrame": 3823
+            },
+            {
+              "word": "This",
+              "startFrame": 3823,
+              "endFrame": 3845
+            },
+            {
+              "word": "Town",
+              "startFrame": 3845,
+              "endFrame": 3867
+            },
+            {
+              "word": "/",
+              "startFrame": 3867,
+              "endFrame": 3878
+            },
+            {
+              "word": "Bu",
+              "startFrame": 3878,
+              "endFrame": 3889
+            },
+            {
+              "word": "Kasabada'",
+              "startFrame": 3889,
+              "endFrame": 3939
+            },
+            {
+              "word": "3D",
+              "startFrame": 3939,
+              "endFrame": 3950
+            },
+            {
+              "word": "Roblox",
+              "startFrame": 3950,
+              "endFrame": 3983
+            },
+            {
+              "word": "Hikaye",
+              "startFrame": 3983,
+              "endFrame": 4016
+            },
+            {
+              "word": "Videoları.",
+              "startFrame": 4016,
+              "endFrame": 4073
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "Yeni kanallar bile tek videoda 1M – 10M+ izlenmeye ulaşıyor!",
+          "tts": "Yabancı kanallarda bu formatla sadece beş günlük yeni bir kanalın tek videoda bir milyona, büyük kanalların ise tek videoda on milyon izlenmeye ulaştığını görüyoruz.",
+          "startFrame": 4073,
+          "endFrame": 4390,
+          "words": [
+            {
+              "word": "Yeni",
+              "startFrame": 4073,
+              "endFrame": 4097
+            },
+            {
+              "word": "kanallar",
+              "startFrame": 4097,
+              "endFrame": 4146
+            },
+            {
+              "word": "bile",
+              "startFrame": 4146,
+              "endFrame": 4170
+            },
+            {
+              "word": "tek",
+              "startFrame": 4170,
+              "endFrame": 4188
+            },
+            {
+              "word": "videoda",
+              "startFrame": 4188,
+              "endFrame": 4231
+            },
+            {
+              "word": "1M",
+              "startFrame": 4231,
+              "endFrame": 4243
+            },
+            {
+              "word": "–",
+              "startFrame": 4243,
+              "endFrame": 4255
+            },
+            {
+              "word": "10M+",
+              "startFrame": 4255,
+              "endFrame": 4279
+            },
+            {
+              "word": "izlenmeye",
+              "startFrame": 4279,
+              "endFrame": 4334
+            },
+            {
+              "word": "ulaşıyor!",
+              "startFrame": 4334,
+              "endFrame": 4390
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "Neden bazıları 10M izlenirken diğerleri 1.000'de kalıyor? Eski klişeler öldü!",
+          "tts": "Peki neden bazıları on milyon izlenirken, bazıları bin izlenmede takılıp kalıyor? Çünkü eski klişe kurallar artık öldü.",
+          "startFrame": 4390,
+          "endFrame": 4620,
+          "words": [
+            {
+              "word": "Neden",
+              "startFrame": 4390,
+              "endFrame": 4407
+            },
+            {
+              "word": "bazıları",
+              "startFrame": 4407,
+              "endFrame": 4434
+            },
+            {
+              "word": "10M",
+              "startFrame": 4434,
+              "endFrame": 4444
+            },
+            {
+              "word": "izlenirken",
+              "startFrame": 4444,
+              "endFrame": 4478
+            },
+            {
+              "word": "diğerleri",
+              "startFrame": 4478,
+              "endFrame": 4508
+            },
+            {
+              "word": "1.000'de",
+              "startFrame": 4508,
+              "endFrame": 4535
+            },
+            {
+              "word": "kalıyor?",
+              "startFrame": 4535,
+              "endFrame": 4562
+            },
+            {
+              "word": "Eski",
+              "startFrame": 4562,
+              "endFrame": 4576
+            },
+            {
+              "word": "klişeler",
+              "startFrame": 4576,
+              "endFrame": 4603
+            },
+            {
+              "word": "öldü!",
+              "startFrame": 4603,
+              "endFrame": 4620
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "KURAL 1: İlk 2 saniyede sessizde bile okunan dev ölçek şoku (4m çay bardağı, kırılan masa!).",
+          "tts": "Yeni viral dalganın dört gizli kuralı var. Birincisi, ilk iki saniyede sessizde bile anlaşılan devasa bir görsel şok. Mesela salonda televizyonu kapatan dört metrelik dev bir çay bardağı veya masayı kıran ağır bir kaşık.",
+          "startFrame": 4620,
+          "endFrame": 5037,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 4620,
+              "endFrame": 4647
+            },
+            {
+              "word": "1:",
+              "startFrame": 4647,
+              "endFrame": 4658
+            },
+            {
+              "word": "İlk",
+              "startFrame": 4658,
+              "endFrame": 4674
+            },
+            {
+              "word": "2",
+              "startFrame": 4674,
+              "endFrame": 4685
+            },
+            {
+              "word": "saniyede",
+              "startFrame": 4685,
+              "endFrame": 4728
+            },
+            {
+              "word": "sessizde",
+              "startFrame": 4728,
+              "endFrame": 4771
+            },
+            {
+              "word": "bile",
+              "startFrame": 4771,
+              "endFrame": 4792
+            },
+            {
+              "word": "okunan",
+              "startFrame": 4792,
+              "endFrame": 4824
+            },
+            {
+              "word": "dev",
+              "startFrame": 4824,
+              "endFrame": 4840
+            },
+            {
+              "word": "ölçek",
+              "startFrame": 4840,
+              "endFrame": 4867
+            },
+            {
+              "word": "şoku",
+              "startFrame": 4867,
+              "endFrame": 4888
+            },
+            {
+              "word": "(4m",
+              "startFrame": 4888,
+              "endFrame": 4904
+            },
+            {
+              "word": "çay",
+              "startFrame": 4904,
+              "endFrame": 4920
+            },
+            {
+              "word": "bardağı,",
+              "startFrame": 4920,
+              "endFrame": 4963
+            },
+            {
+              "word": "kırılan",
+              "startFrame": 4963,
+              "endFrame": 5000
+            },
+            {
+              "word": "masa!).",
+              "startFrame": 5000,
+              "endFrame": 5037
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "KURAL 2 & 3: Sakin deadpan anlatım + kasaba kuralında akıllı açık (exploit) arama.",
+          "tts": "İkincisi, bağıran değil sakin ve ölü suratlı bir hikaye anlatımı. Üçüncüsü, karakterin kasabanın kuralında açık arayıp sistemi hacklemeye çalışması.",
+          "startFrame": 5037,
+          "endFrame": 5327,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 5037,
+              "endFrame": 5057
+            },
+            {
+              "word": "2",
+              "startFrame": 5057,
+              "endFrame": 5065
+            },
+            {
+              "word": "&",
+              "startFrame": 5065,
+              "endFrame": 5073
+            },
+            {
+              "word": "3:",
+              "startFrame": 5073,
+              "endFrame": 5081
+            },
+            {
+              "word": "Sakin",
+              "startFrame": 5081,
+              "endFrame": 5101
+            },
+            {
+              "word": "deadpan",
+              "startFrame": 5101,
+              "endFrame": 5129
+            },
+            {
+              "word": "anlatım",
+              "startFrame": 5129,
+              "endFrame": 5157
+            },
+            {
+              "word": "+",
+              "startFrame": 5157,
+              "endFrame": 5165
+            },
+            {
+              "word": "kasaba",
+              "startFrame": 5165,
+              "endFrame": 5189
+            },
+            {
+              "word": "kuralında",
+              "startFrame": 5189,
+              "endFrame": 5225
+            },
+            {
+              "word": "akıllı",
+              "startFrame": 5225,
+              "endFrame": 5249
+            },
+            {
+              "word": "açık",
+              "startFrame": 5249,
+              "endFrame": 5265
+            },
+            {
+              "word": "(exploit)",
+              "startFrame": 5265,
+              "endFrame": 5301
+            },
+            {
+              "word": "arama.",
+              "startFrame": 5301,
+              "endFrame": 5327
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "KURAL 4: İlk saniyeyi ters yüz eden Plot Twist -> %120+ izlenme oranı -> Viral patlama!",
+          "tts": "Dördüncüsü ise videonun en sonunda ilk sahnenin anlamını tamamen tersine çeviren şok edici ters köşe. İzleyici bunu görünce videoyu başa sarıyor ve algoritma videoyu milyonlara fırlatıyor.",
+          "startFrame": 5327,
+          "endFrame": 5690,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 5327,
+              "endFrame": 5352
+            },
+            {
+              "word": "4:",
+              "startFrame": 5352,
+              "endFrame": 5362
+            },
+            {
+              "word": "İlk",
+              "startFrame": 5362,
+              "endFrame": 5377
+            },
+            {
+              "word": "saniyeyi",
+              "startFrame": 5377,
+              "endFrame": 5417
+            },
+            {
+              "word": "ters",
+              "startFrame": 5417,
+              "endFrame": 5437
+            },
+            {
+              "word": "yüz",
+              "startFrame": 5437,
+              "endFrame": 5452
+            },
+            {
+              "word": "eden",
+              "startFrame": 5452,
+              "endFrame": 5472
+            },
+            {
+              "word": "Plot",
+              "startFrame": 5472,
+              "endFrame": 5492
+            },
+            {
+              "word": "Twist",
+              "startFrame": 5492,
+              "endFrame": 5517
+            },
+            {
+              "word": "->",
+              "startFrame": 5517,
+              "endFrame": 5527
+            },
+            {
+              "word": "%120+",
+              "startFrame": 5527,
+              "endFrame": 5552
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 5552,
+              "endFrame": 5587
+            },
+            {
+              "word": "oranı",
+              "startFrame": 5587,
+              "endFrame": 5612
+            },
+            {
+              "word": "->",
+              "startFrame": 5612,
+              "endFrame": 5622
+            },
+            {
+              "word": "Viral",
+              "startFrame": 5622,
+              "endFrame": 5647
+            },
+            {
+              "word": "patlama!",
+              "startFrame": 5647,
+              "endFrame": 5690
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch04_zackd_football",
+      "title": "04 • FORMAT #2 & #3: 3D 'NE OLUR?' & FUTBOL",
+      "startFrame": 5712,
+      "endFrame": 7676,
+      "durationSeconds": 65.48,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "FORMAT #2: Zack D. Films Tarzı 3D Simülasyon & 'Ne Olur?' Videoları.",
+          "tts": "İkinci dev format ise Zack D Films tarzı üç boyutlu simülasyon ve Ne Olur videoları. Mesela bir mıknatıs yutarsan vücudunda ne olur, ya da bir uçak motoru havada durursa ne yaşanır gibi sorular.",
+          "startFrame": 5712,
+          "endFrame": 6063,
+          "words": [
+            {
+              "word": "FORMAT",
+              "startFrame": 5712,
+              "endFrame": 5748
+            },
+            {
+              "word": "#2:",
+              "startFrame": 5748,
+              "endFrame": 5766
+            },
+            {
+              "word": "Zack",
+              "startFrame": 5766,
+              "endFrame": 5790
+            },
+            {
+              "word": "D.",
+              "startFrame": 5790,
+              "endFrame": 5802
+            },
+            {
+              "word": "Films",
+              "startFrame": 5802,
+              "endFrame": 5832
+            },
+            {
+              "word": "Tarzı",
+              "startFrame": 5832,
+              "endFrame": 5862
+            },
+            {
+              "word": "3D",
+              "startFrame": 5862,
+              "endFrame": 5874
+            },
+            {
+              "word": "Simülasyon",
+              "startFrame": 5874,
+              "endFrame": 5935
+            },
+            {
+              "word": "&",
+              "startFrame": 5935,
+              "endFrame": 5947
+            },
+            {
+              "word": "'Ne",
+              "startFrame": 5947,
+              "endFrame": 5965
+            },
+            {
+              "word": "Olur?'",
+              "startFrame": 5965,
+              "endFrame": 6001
+            },
+            {
+              "word": "Videoları.",
+              "startFrame": 6001,
+              "endFrame": 6063
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "%75+ elde tutma oranı · Küresel RPM: $3.00 – $10.00+!",
+          "tts": "Bu videoların sırrı insan beynindeki merak döngüsünü kilitlemesidir. İzleyici sonucu görmek için videoyu ortalama yüzde yetmiş beşin üzerinde izler ve küresel pazarda bin izlenmede üç ile on dolar arası gelir bırakır.",
+          "startFrame": 6063,
+          "endFrame": 6468,
+          "words": [
+            {
+              "word": "%75+",
+              "startFrame": 6063,
+              "endFrame": 6098
+            },
+            {
+              "word": "elde",
+              "startFrame": 6098,
+              "endFrame": 6133
+            },
+            {
+              "word": "tutma",
+              "startFrame": 6133,
+              "endFrame": 6177
+            },
+            {
+              "word": "oranı",
+              "startFrame": 6177,
+              "endFrame": 6221
+            },
+            {
+              "word": "·",
+              "startFrame": 6221,
+              "endFrame": 6239
+            },
+            {
+              "word": "Küresel",
+              "startFrame": 6239,
+              "endFrame": 6301
+            },
+            {
+              "word": "RPM:",
+              "startFrame": 6301,
+              "endFrame": 6336
+            },
+            {
+              "word": "$3.00",
+              "startFrame": 6336,
+              "endFrame": 6380
+            },
+            {
+              "word": "–",
+              "startFrame": 6380,
+              "endFrame": 6398
+            },
+            {
+              "word": "$10.00+!",
+              "startFrame": 6398,
+              "endFrame": 6468
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "FORMAT #3: 3D Futbol 'Ne Olur?' Senaryoları & Derbi Simülasyonları.",
+          "tts": "Üçüncü altın madenimiz ise özellikle Türkiye'de ve Avrupa'da inanılmaz patlayan Futbol Senaryo ve Analiz kanalları.",
+          "startFrame": 6468,
+          "endFrame": 6687,
+          "words": [
+            {
+              "word": "FORMAT",
+              "startFrame": 6468,
+              "endFrame": 6490
+            },
+            {
+              "word": "#3:",
+              "startFrame": 6490,
+              "endFrame": 6501
+            },
+            {
+              "word": "3D",
+              "startFrame": 6501,
+              "endFrame": 6508
+            },
+            {
+              "word": "Futbol",
+              "startFrame": 6508,
+              "endFrame": 6530
+            },
+            {
+              "word": "'Ne",
+              "startFrame": 6530,
+              "endFrame": 6541
+            },
+            {
+              "word": "Olur?'",
+              "startFrame": 6541,
+              "endFrame": 6563
+            },
+            {
+              "word": "Senaryoları",
+              "startFrame": 6563,
+              "endFrame": 6604
+            },
+            {
+              "word": "&",
+              "startFrame": 6604,
+              "endFrame": 6611
+            },
+            {
+              "word": "Derbi",
+              "startFrame": 6611,
+              "endFrame": 6630
+            },
+            {
+              "word": "Simülasyonları.",
+              "startFrame": 6630,
+              "endFrame": 6687
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "Kanıt: 'Bu Kasabada Herkes Futbolcuya Dönüşüyor' -> 224.000 İzlenme · 237 Yorum!",
+          "tts": "Örneğin bizim kanalımızda Bu Kasabada formatını Türk futboluyla birleştirdiğimiz tek bir otuz beş saniyelik video iki yüz yirmi dört bin izlendi ve iki yüz otuz yedi yorum aldı.",
+          "startFrame": 6687,
+          "endFrame": 7012,
+          "words": [
+            {
+              "word": "Kanıt:",
+              "startFrame": 6687,
+              "endFrame": 6715
+            },
+            {
+              "word": "'Bu",
+              "startFrame": 6715,
+              "endFrame": 6729
+            },
+            {
+              "word": "Kasabada",
+              "startFrame": 6729,
+              "endFrame": 6766
+            },
+            {
+              "word": "Herkes",
+              "startFrame": 6766,
+              "endFrame": 6794
+            },
+            {
+              "word": "Futbolcuya",
+              "startFrame": 6794,
+              "endFrame": 6840
+            },
+            {
+              "word": "Dönüşüyor'",
+              "startFrame": 6840,
+              "endFrame": 6886
+            },
+            {
+              "word": "->",
+              "startFrame": 6886,
+              "endFrame": 6895
+            },
+            {
+              "word": "224.000",
+              "startFrame": 6895,
+              "endFrame": 6927
+            },
+            {
+              "word": "İzlenme",
+              "startFrame": 6927,
+              "endFrame": 6959
+            },
+            {
+              "word": "·",
+              "startFrame": 6959,
+              "endFrame": 6968
+            },
+            {
+              "word": "237",
+              "startFrame": 6968,
+              "endFrame": 6982
+            },
+            {
+              "word": "Yorum!",
+              "startFrame": 6982,
+              "endFrame": 7012
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Taraftar tutkusu + 3D forma dönüşümü & kaos simülasyonu = Yorum patlaması!",
+          "tts": "Fenerbahçe şampiyon olsa stadyumda ne olur, ya da Manchester United küme düşerse yıldızlar nereye transfer olur gibi üç boyutlu senaryolar hem taraftar kavgası yaratır hem de izlenme rekoru kırar.",
+          "startFrame": 7012,
+          "endFrame": 7376,
+          "words": [
+            {
+              "word": "Taraftar",
+              "startFrame": 7012,
+              "endFrame": 7056
+            },
+            {
+              "word": "tutkusu",
+              "startFrame": 7056,
+              "endFrame": 7095
+            },
+            {
+              "word": "+",
+              "startFrame": 7095,
+              "endFrame": 7106
+            },
+            {
+              "word": "3D",
+              "startFrame": 7106,
+              "endFrame": 7117
+            },
+            {
+              "word": "forma",
+              "startFrame": 7117,
+              "endFrame": 7145
+            },
+            {
+              "word": "dönüşümü",
+              "startFrame": 7145,
+              "endFrame": 7189
+            },
+            {
+              "word": "&",
+              "startFrame": 7189,
+              "endFrame": 7200
+            },
+            {
+              "word": "kaos",
+              "startFrame": 7200,
+              "endFrame": 7222
+            },
+            {
+              "word": "simülasyonu",
+              "startFrame": 7222,
+              "endFrame": 7283
+            },
+            {
+              "word": "=",
+              "startFrame": 7283,
+              "endFrame": 7294
+            },
+            {
+              "word": "Yorum",
+              "startFrame": 7294,
+              "endFrame": 7322
+            },
+            {
+              "word": "patlaması!",
+              "startFrame": 7322,
+              "endFrame": 7376
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "8+ dakikalık derleme & analiz uzun videoları = Orta reklam (Mid-roll) çarpanı!",
+          "tts": "Üstelik bu kısa videoları birleştirip sekiz dakikalık derleme veya derin analiz uzun videolarına çevirdiğinde orta reklamlar açılır ve gelirin anında katlanır.",
+          "startFrame": 7376,
+          "endFrame": 7676,
+          "words": [
+            {
+              "word": "8+",
+              "startFrame": 7376,
+              "endFrame": 7385
+            },
+            {
+              "word": "dakikalık",
+              "startFrame": 7385,
+              "endFrame": 7424
+            },
+            {
+              "word": "derleme",
+              "startFrame": 7424,
+              "endFrame": 7454
+            },
+            {
+              "word": "&",
+              "startFrame": 7454,
+              "endFrame": 7463
+            },
+            {
+              "word": "analiz",
+              "startFrame": 7463,
+              "endFrame": 7489
+            },
+            {
+              "word": "uzun",
+              "startFrame": 7489,
+              "endFrame": 7506
+            },
+            {
+              "word": "videoları",
+              "startFrame": 7506,
+              "endFrame": 7545
+            },
+            {
+              "word": "=",
+              "startFrame": 7545,
+              "endFrame": 7554
+            },
+            {
+              "word": "Orta",
+              "startFrame": 7554,
+              "endFrame": 7571
+            },
+            {
+              "word": "reklam",
+              "startFrame": 7571,
+              "endFrame": 7597
+            },
+            {
+              "word": "(Mid-roll)",
+              "startFrame": 7597,
+              "endFrame": 7640
+            },
+            {
+              "word": "çarpanı!",
+              "startFrame": 7640,
+              "endFrame": 7676
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch05_high_rpm_niches",
+      "title": "05 • FORMAT #4 & #5: EN YÜKSEK DOLAR NİŞLERİ",
+      "startFrame": 7698,
+      "endFrame": 9372,
+      "durationSeconds": 55.8,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "Yüksek reklamveren bütçeli 2 gizli AI video formatı daha var:",
+          "tts": "Sadece eğlence değil, doğrudan yüksek dolarlı reklamverenlerin peşinde koştuğu iki gizli yapay zeka formatı daha var.",
+          "startFrame": 7698,
+          "endFrame": 7910,
+          "words": [
+            {
+              "word": "Yüksek",
+              "startFrame": 7698,
+              "endFrame": 7722
+            },
+            {
+              "word": "reklamveren",
+              "startFrame": 7722,
+              "endFrame": 7766
+            },
+            {
+              "word": "bütçeli",
+              "startFrame": 7766,
+              "endFrame": 7794
+            },
+            {
+              "word": "2",
+              "startFrame": 7794,
+              "endFrame": 7802
+            },
+            {
+              "word": "gizli",
+              "startFrame": 7802,
+              "endFrame": 7822
+            },
+            {
+              "word": "AI",
+              "startFrame": 7822,
+              "endFrame": 7830
+            },
+            {
+              "word": "video",
+              "startFrame": 7830,
+              "endFrame": 7850
+            },
+            {
+              "word": "formatı",
+              "startFrame": 7850,
+              "endFrame": 7878
+            },
+            {
+              "word": "daha",
+              "startFrame": 7878,
+              "endFrame": 7894
+            },
+            {
+              "word": "var:",
+              "startFrame": 7894,
+              "endFrame": 7910
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "FORMAT #4: Karanlık Tarih, Gizem & İnsan Psikolojisi Belgeselleri ($4 – $12 RPM).",
+          "tts": "Dördüncü format, Karanlık Tarih, Gizem ve Psikoloji belgeselleri. Antik Roma'da bir gün nasıl geçerdi, ya da insan beyni neden erteleme tuzağına düşer gibi on dakikalık yüzsüz belgeseller.",
+          "startFrame": 7910,
+          "endFrame": 8247,
+          "words": [
+            {
+              "word": "FORMAT",
+              "startFrame": 7910,
+              "endFrame": 7938
+            },
+            {
+              "word": "#4:",
+              "startFrame": 7938,
+              "endFrame": 7952
+            },
+            {
+              "word": "Karanlık",
+              "startFrame": 7952,
+              "endFrame": 7990
+            },
+            {
+              "word": "Tarih,",
+              "startFrame": 7990,
+              "endFrame": 8018
+            },
+            {
+              "word": "Gizem",
+              "startFrame": 8018,
+              "endFrame": 8042
+            },
+            {
+              "word": "&",
+              "startFrame": 8042,
+              "endFrame": 8051
+            },
+            {
+              "word": "İnsan",
+              "startFrame": 8051,
+              "endFrame": 8075
+            },
+            {
+              "word": "Psikolojisi",
+              "startFrame": 8075,
+              "endFrame": 8127
+            },
+            {
+              "word": "Belgeselleri",
+              "startFrame": 8127,
+              "endFrame": 8184
+            },
+            {
+              "word": "($4",
+              "startFrame": 8184,
+              "endFrame": 8198
+            },
+            {
+              "word": "–",
+              "startFrame": 8198,
+              "endFrame": 8207
+            },
+            {
+              "word": "$12",
+              "startFrame": 8207,
+              "endFrame": 8221
+            },
+            {
+              "word": "RPM).",
+              "startFrame": 8221,
+              "endFrame": 8247
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "25–45 yaş yetişkin kitle = Daha pahalı reklamlar ve yüksek RPM!",
+          "tts": "Bu kategoride izleyicilerin yaş ortalaması yirmi beş ile kırk beş arasındadır. Yetişkin kitle demek, bankaların, yazılım şirketlerinin ve büyük markaların videona daha pahalı reklam vermesi demektir.",
+          "startFrame": 8247,
+          "endFrame": 8609,
+          "words": [
+            {
+              "word": "25–45",
+              "startFrame": 8247,
+              "endFrame": 8281
+            },
+            {
+              "word": "yaş",
+              "startFrame": 8281,
+              "endFrame": 8301
+            },
+            {
+              "word": "yetişkin",
+              "startFrame": 8301,
+              "endFrame": 8355
+            },
+            {
+              "word": "kitle",
+              "startFrame": 8355,
+              "endFrame": 8389
+            },
+            {
+              "word": "=",
+              "startFrame": 8389,
+              "endFrame": 8402
+            },
+            {
+              "word": "Daha",
+              "startFrame": 8402,
+              "endFrame": 8429
+            },
+            {
+              "word": "pahalı",
+              "startFrame": 8429,
+              "endFrame": 8469
+            },
+            {
+              "word": "reklamlar",
+              "startFrame": 8469,
+              "endFrame": 8529
+            },
+            {
+              "word": "ve",
+              "startFrame": 8529,
+              "endFrame": 8542
+            },
+            {
+              "word": "yüksek",
+              "startFrame": 8542,
+              "endFrame": 8582
+            },
+            {
+              "word": "RPM!",
+              "startFrame": 8582,
+              "endFrame": 8609
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "FORMAT #5 (RPM KRALI): Yapay Zeka Araçları, Yazılım & Finans ($8 – $25+ RPM!).",
+          "tts": "Beşinci ve en yüksek gelirli kral format ise Yapay Zeka Araçları, Yazılım ve Dijital Finans eğitim kanallarıdır.",
+          "startFrame": 8609,
+          "endFrame": 8809,
+          "words": [
+            {
+              "word": "FORMAT",
+              "startFrame": 8609,
+              "endFrame": 8627
+            },
+            {
+              "word": "#5",
+              "startFrame": 8627,
+              "endFrame": 8633
+            },
+            {
+              "word": "(RPM",
+              "startFrame": 8633,
+              "endFrame": 8645
+            },
+            {
+              "word": "KRALI):",
+              "startFrame": 8645,
+              "endFrame": 8666
+            },
+            {
+              "word": "Yapay",
+              "startFrame": 8666,
+              "endFrame": 8681
+            },
+            {
+              "word": "Zeka",
+              "startFrame": 8681,
+              "endFrame": 8693
+            },
+            {
+              "word": "Araçları,",
+              "startFrame": 8693,
+              "endFrame": 8720
+            },
+            {
+              "word": "Yazılım",
+              "startFrame": 8720,
+              "endFrame": 8741
+            },
+            {
+              "word": "&",
+              "startFrame": 8741,
+              "endFrame": 8747
+            },
+            {
+              "word": "Finans",
+              "startFrame": 8747,
+              "endFrame": 8765
+            },
+            {
+              "word": "($8",
+              "startFrame": 8765,
+              "endFrame": 8774
+            },
+            {
+              "word": "–",
+              "startFrame": 8774,
+              "endFrame": 8780
+            },
+            {
+              "word": "$25+",
+              "startFrame": 8780,
+              "endFrame": 8792
+            },
+            {
+              "word": "RPM!).",
+              "startFrame": 8792,
+              "endFrame": 8809
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Yüksek RPM nişinde 100K izlenme ≈ Eğlence nişinde 1M izlenme geliri!",
+          "tts": "Bu alanda sadece yüz bin izlenen bir İngilizce uzun video, eğlence kategorisinde bir milyon izlenen bir videoyla neredeyse aynı parayı kazandırabilir.",
+          "startFrame": 8809,
+          "endFrame": 9079,
+          "words": [
+            {
+              "word": "Yüksek",
+              "startFrame": 8809,
+              "endFrame": 8836
+            },
+            {
+              "word": "RPM",
+              "startFrame": 8836,
+              "endFrame": 8850
+            },
+            {
+              "word": "nişinde",
+              "startFrame": 8850,
+              "endFrame": 8882
+            },
+            {
+              "word": "100K",
+              "startFrame": 8882,
+              "endFrame": 8900
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 8900,
+              "endFrame": 8932
+            },
+            {
+              "word": "≈",
+              "startFrame": 8932,
+              "endFrame": 8941
+            },
+            {
+              "word": "Eğlence",
+              "startFrame": 8941,
+              "endFrame": 8973
+            },
+            {
+              "word": "nişinde",
+              "startFrame": 8973,
+              "endFrame": 9005
+            },
+            {
+              "word": "1M",
+              "startFrame": 9005,
+              "endFrame": 9014
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 9014,
+              "endFrame": 9046
+            },
+            {
+              "word": "geliri!",
+              "startFrame": 9046,
+              "endFrame": 9079
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "Altın Formül: Eğlence Shorts ile kitle topla -> Uzun rehber & hikaye ile geliri katla!",
+          "tts": "En zeki strateji şudur. Eğlence ve üç boyutlu hikayelerle hızlı kitle topla, ardından eğitim, araç tanıtımı ve derin analiz uzun videolarıyla gelirini zirveye taşı.",
+          "startFrame": 9079,
+          "endFrame": 9372,
+          "words": [
+            {
+              "word": "Altın",
+              "startFrame": 9079,
+              "endFrame": 9099
+            },
+            {
+              "word": "Formül:",
+              "startFrame": 9099,
+              "endFrame": 9127
+            },
+            {
+              "word": "Eğlence",
+              "startFrame": 9127,
+              "endFrame": 9155
+            },
+            {
+              "word": "Shorts",
+              "startFrame": 9155,
+              "endFrame": 9179
+            },
+            {
+              "word": "ile",
+              "startFrame": 9179,
+              "endFrame": 9191
+            },
+            {
+              "word": "kitle",
+              "startFrame": 9191,
+              "endFrame": 9211
+            },
+            {
+              "word": "topla",
+              "startFrame": 9211,
+              "endFrame": 9231
+            },
+            {
+              "word": "->",
+              "startFrame": 9231,
+              "endFrame": 9239
+            },
+            {
+              "word": "Uzun",
+              "startFrame": 9239,
+              "endFrame": 9255
+            },
+            {
+              "word": "rehber",
+              "startFrame": 9255,
+              "endFrame": 9279
+            },
+            {
+              "word": "&",
+              "startFrame": 9279,
+              "endFrame": 9287
+            },
+            {
+              "word": "hikaye",
+              "startFrame": 9287,
+              "endFrame": 9311
+            },
+            {
+              "word": "ile",
+              "startFrame": 9311,
+              "endFrame": 9323
+            },
+            {
+              "word": "geliri",
+              "startFrame": 9323,
+              "endFrame": 9347
+            },
+            {
+              "word": "katla!",
+              "startFrame": 9347,
+              "endFrame": 9372
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch06_youtube_2026_policy",
+      "title": "06 • DİKKAT! YOUTUBE 2026 YAPAY ZEKA KURALI",
+      "startFrame": 9394,
+      "endFrame": 11247,
+      "durationSeconds": 61.78,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "DİKKAT! Yeni AI kanallarının %80'i tam bu adımda para kazanma reddi yiyor!",
+          "tts": "Şimdi dur ve burayı çok dikkatli dinle. Çünkü yeni başlayanların yüzde sekseni tam bu adımda para kazanma reddi yiyor.",
+          "startFrame": 9394,
+          "endFrame": 9612,
+          "words": [
+            {
+              "word": "DİKKAT!",
+              "startFrame": 9394,
+              "endFrame": 9418
+            },
+            {
+              "word": "Yeni",
+              "startFrame": 9418,
+              "endFrame": 9432
+            },
+            {
+              "word": "AI",
+              "startFrame": 9432,
+              "endFrame": 9439
+            },
+            {
+              "word": "kanallarının",
+              "startFrame": 9439,
+              "endFrame": 9481
+            },
+            {
+              "word": "%80'i",
+              "startFrame": 9481,
+              "endFrame": 9498
+            },
+            {
+              "word": "tam",
+              "startFrame": 9498,
+              "endFrame": 9508
+            },
+            {
+              "word": "bu",
+              "startFrame": 9508,
+              "endFrame": 9515
+            },
+            {
+              "word": "adımda",
+              "startFrame": 9515,
+              "endFrame": 9536
+            },
+            {
+              "word": "para",
+              "startFrame": 9536,
+              "endFrame": 9550
+            },
+            {
+              "word": "kazanma",
+              "startFrame": 9550,
+              "endFrame": 9574
+            },
+            {
+              "word": "reddi",
+              "startFrame": 9574,
+              "endFrame": 9591
+            },
+            {
+              "word": "yiyor!",
+              "startFrame": 9591,
+              "endFrame": 9612
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "YouTube 2026 Kuralı: 'Inauthentic Content' (Özgün Olmayan İçerik) filtresi!",
+          "tts": "YouTube, eski tekrar eden içerik politikasını güncelleyip artık Özgün Olmayan İçerik yani Inauthentic Content kuralını çok sert uyguluyor.",
+          "startFrame": 9612,
+          "endFrame": 9876,
+          "words": [
+            {
+              "word": "YouTube",
+              "startFrame": 9612,
+              "endFrame": 9640
+            },
+            {
+              "word": "2026",
+              "startFrame": 9640,
+              "endFrame": 9656
+            },
+            {
+              "word": "Kuralı:",
+              "startFrame": 9656,
+              "endFrame": 9684
+            },
+            {
+              "word": "'Inauthentic",
+              "startFrame": 9684,
+              "endFrame": 9731
+            },
+            {
+              "word": "Content'",
+              "startFrame": 9731,
+              "endFrame": 9763
+            },
+            {
+              "word": "(Özgün",
+              "startFrame": 9763,
+              "endFrame": 9787
+            },
+            {
+              "word": "Olmayan",
+              "startFrame": 9787,
+              "endFrame": 9815
+            },
+            {
+              "word": "İçerik)",
+              "startFrame": 9815,
+              "endFrame": 9843
+            },
+            {
+              "word": "filtresi!",
+              "startFrame": 9843,
+              "endFrame": 9876
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "AI YASAK DEĞİL! AI şeffaflık etiketi izlenmeyi veya geliri düşürmüyor.",
+          "tts": "Peki YouTube yapay zekayı yasakladı mı? Hayır, kesinlikle yasaklamadı. Hatta yüklerken yapay zeka şeffaflık etiketini işaretlemek izlenmeni veya gelirini düşürmüyor.",
+          "startFrame": 9876,
+          "endFrame": 10194,
+          "words": [
+            {
+              "word": "AI",
+              "startFrame": 9876,
+              "endFrame": 9886
+            },
+            {
+              "word": "YASAK",
+              "startFrame": 9886,
+              "endFrame": 9912
+            },
+            {
+              "word": "DEĞİL!",
+              "startFrame": 9912,
+              "endFrame": 9943
+            },
+            {
+              "word": "AI",
+              "startFrame": 9943,
+              "endFrame": 9953
+            },
+            {
+              "word": "şeffaflık",
+              "startFrame": 9953,
+              "endFrame": 10000
+            },
+            {
+              "word": "etiketi",
+              "startFrame": 10000,
+              "endFrame": 10036
+            },
+            {
+              "word": "izlenmeyi",
+              "startFrame": 10036,
+              "endFrame": 10083
+            },
+            {
+              "word": "veya",
+              "startFrame": 10083,
+              "endFrame": 10104
+            },
+            {
+              "word": "geliri",
+              "startFrame": 10104,
+              "endFrame": 10135
+            },
+            {
+              "word": "düşürmüyor.",
+              "startFrame": 10135,
+              "endFrame": 10194
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "REDDEDİLEN 3 HATA: 1) Otomatik AI slop slaytlar · 2) Filigranlı kopya klipler · 3) Monoton robot ses.",
+          "tts": "YouTube'un kapattığı kanallar şu üç ölümcül hatayı yapanlardır. Bir, hiçbir kurgu emeği olmayan otomatik slayt ve stok video fabrikaları. İki, köşesinde Dreamina veya başka araç filigranı kalan kopya klipler.",
+          "startFrame": 10194,
+          "endFrame": 10586,
+          "words": [
+            {
+              "word": "REDDEDİLEN",
+              "startFrame": 10194,
+              "endFrame": 10239
+            },
+            {
+              "word": "3",
+              "startFrame": 10239,
+              "endFrame": 10248
+            },
+            {
+              "word": "HATA:",
+              "startFrame": 10248,
+              "endFrame": 10271
+            },
+            {
+              "word": "1)",
+              "startFrame": 10271,
+              "endFrame": 10280
+            },
+            {
+              "word": "Otomatik",
+              "startFrame": 10280,
+              "endFrame": 10316
+            },
+            {
+              "word": "AI",
+              "startFrame": 10316,
+              "endFrame": 10325
+            },
+            {
+              "word": "slop",
+              "startFrame": 10325,
+              "endFrame": 10343
+            },
+            {
+              "word": "slaytlar",
+              "startFrame": 10343,
+              "endFrame": 10379
+            },
+            {
+              "word": "·",
+              "startFrame": 10379,
+              "endFrame": 10388
+            },
+            {
+              "word": "2)",
+              "startFrame": 10388,
+              "endFrame": 10397
+            },
+            {
+              "word": "Filigranlı",
+              "startFrame": 10397,
+              "endFrame": 10442
+            },
+            {
+              "word": "kopya",
+              "startFrame": 10442,
+              "endFrame": 10465
+            },
+            {
+              "word": "klipler",
+              "startFrame": 10465,
+              "endFrame": 10497
+            },
+            {
+              "word": "·",
+              "startFrame": 10497,
+              "endFrame": 10506
+            },
+            {
+              "word": "3)",
+              "startFrame": 10506,
+              "endFrame": 10515
+            },
+            {
+              "word": "Monoton",
+              "startFrame": 10515,
+              "endFrame": 10547
+            },
+            {
+              "word": "robot",
+              "startFrame": 10547,
+              "endFrame": 10570
+            },
+            {
+              "word": "ses.",
+              "startFrame": 10570,
+              "endFrame": 10586
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Kopyala-yapıştır senaryo + sıfır kurgu = Otomatik red!",
+          "tts": "Üçüncüsü ise internetteki hazır metinleri kopyalayıp duygusuz robot sesle okutan birbirinin aynısı videolar.",
+          "startFrame": 10586,
+          "endFrame": 10795,
+          "words": [
+            {
+              "word": "Kopyala-yapıştır",
+              "startFrame": 10586,
+              "endFrame": 10654
+            },
+            {
+              "word": "senaryo",
+              "startFrame": 10654,
+              "endFrame": 10684
+            },
+            {
+              "word": "+",
+              "startFrame": 10684,
+              "endFrame": 10693
+            },
+            {
+              "word": "sıfır",
+              "startFrame": 10693,
+              "endFrame": 10714
+            },
+            {
+              "word": "kurgu",
+              "startFrame": 10714,
+              "endFrame": 10735
+            },
+            {
+              "word": "=",
+              "startFrame": 10735,
+              "endFrame": 10744
+            },
+            {
+              "word": "Otomatik",
+              "startFrame": 10744,
+              "endFrame": 10778
+            },
+            {
+              "word": "red!",
+              "startFrame": 10778,
+              "endFrame": 10795
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "%100 ONAY FORMÜLÜ: Özgün senaryo + Özel 3D/Motion kurgu + İnsan dokunuşu!",
+          "tts": "Para kazanmayı yüzde yüz açtırmak için yapay zekayı tembellik değil hızlandırma aracı olarak kullan. Kendi özgün senaryonu yaz, özel üç boyutlu sahne ve kamera hareketleri kur, ses tonunu sahneye göre yönet ve izleyiciye gerçek bir hikaye sun.",
+          "startFrame": 10795,
+          "endFrame": 11247,
+          "words": [
+            {
+              "word": "%100",
+              "startFrame": 10795,
+              "endFrame": 10823
+            },
+            {
+              "word": "ONAY",
+              "startFrame": 10823,
+              "endFrame": 10851
+            },
+            {
+              "word": "FORMÜLÜ:",
+              "startFrame": 10851,
+              "endFrame": 10907
+            },
+            {
+              "word": "Özgün",
+              "startFrame": 10907,
+              "endFrame": 10942
+            },
+            {
+              "word": "senaryo",
+              "startFrame": 10942,
+              "endFrame": 10991
+            },
+            {
+              "word": "+",
+              "startFrame": 10991,
+              "endFrame": 11005
+            },
+            {
+              "word": "Özel",
+              "startFrame": 11005,
+              "endFrame": 11033
+            },
+            {
+              "word": "3D/Motion",
+              "startFrame": 11033,
+              "endFrame": 11097
+            },
+            {
+              "word": "kurgu",
+              "startFrame": 11097,
+              "endFrame": 11132
+            },
+            {
+              "word": "+",
+              "startFrame": 11132,
+              "endFrame": 11146
+            },
+            {
+              "word": "İnsan",
+              "startFrame": 11146,
+              "endFrame": 11181
+            },
+            {
+              "word": "dokunuşu!",
+              "startFrame": 11181,
+              "endFrame": 11247
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch07_production_pipeline",
+      "title": "07 • ADIM ADIM REMOTION 3D ÜRETİM FABRİKASI",
+      "startFrame": 11269,
+      "endFrame": 13349,
+      "durationSeconds": 69.35,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "İşte 5 adımlı Yapay Zeka + Remotion 3D Video Üretim Fabrikamız:",
+          "tts": "Peki şu an ekranda izlediğin bu kaliteyi sıfırdan nasıl kuruyoruz? İşte bizim beş adımlı yapay zeka ve Remotion üretim fabrikamız.",
+          "startFrame": 11269,
+          "endFrame": 11509,
+          "words": [
+            {
+              "word": "İşte",
+              "startFrame": 11269,
+              "endFrame": 11286
+            },
+            {
+              "word": "5",
+              "startFrame": 11286,
+              "endFrame": 11295
+            },
+            {
+              "word": "adımlı",
+              "startFrame": 11295,
+              "endFrame": 11321
+            },
+            {
+              "word": "Yapay",
+              "startFrame": 11321,
+              "endFrame": 11343
+            },
+            {
+              "word": "Zeka",
+              "startFrame": 11343,
+              "endFrame": 11360
+            },
+            {
+              "word": "+",
+              "startFrame": 11360,
+              "endFrame": 11369
+            },
+            {
+              "word": "Remotion",
+              "startFrame": 11369,
+              "endFrame": 11404
+            },
+            {
+              "word": "3D",
+              "startFrame": 11404,
+              "endFrame": 11413
+            },
+            {
+              "word": "Video",
+              "startFrame": 11413,
+              "endFrame": 11435
+            },
+            {
+              "word": "Üretim",
+              "startFrame": 11435,
+              "endFrame": 11461
+            },
+            {
+              "word": "Fabrikamız:",
+              "startFrame": 11461,
+              "endFrame": 11509
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "ADIM 1: Son 7 günde küçük kanallarda patlayan taze kuralları analiz et & özgün senaryo yaz.",
+          "tts": "Birinci adım, trend madenciliği. Eski videoları değil, son yedi günde küçük kanallarda patlamış taze fikirleri analiz edip kendi kültürümüze göre sıfırdan senaryo yazıyoruz.",
+          "startFrame": 11509,
+          "endFrame": 11835,
+          "words": [
+            {
+              "word": "ADIM",
+              "startFrame": 11509,
+              "endFrame": 11526
+            },
+            {
+              "word": "1:",
+              "startFrame": 11526,
+              "endFrame": 11534
+            },
+            {
+              "word": "Son",
+              "startFrame": 11534,
+              "endFrame": 11547
+            },
+            {
+              "word": "7",
+              "startFrame": 11547,
+              "endFrame": 11555
+            },
+            {
+              "word": "günde",
+              "startFrame": 11555,
+              "endFrame": 11576
+            },
+            {
+              "word": "küçük",
+              "startFrame": 11576,
+              "endFrame": 11597
+            },
+            {
+              "word": "kanallarda",
+              "startFrame": 11597,
+              "endFrame": 11639
+            },
+            {
+              "word": "patlayan",
+              "startFrame": 11639,
+              "endFrame": 11672
+            },
+            {
+              "word": "taze",
+              "startFrame": 11672,
+              "endFrame": 11689
+            },
+            {
+              "word": "kuralları",
+              "startFrame": 11689,
+              "endFrame": 11727
+            },
+            {
+              "word": "analiz",
+              "startFrame": 11727,
+              "endFrame": 11752
+            },
+            {
+              "word": "et",
+              "startFrame": 11752,
+              "endFrame": 11760
+            },
+            {
+              "word": "&",
+              "startFrame": 11760,
+              "endFrame": 11768
+            },
+            {
+              "word": "özgün",
+              "startFrame": 11768,
+              "endFrame": 11789
+            },
+            {
+              "word": "senaryo",
+              "startFrame": 11789,
+              "endFrame": 11818
+            },
+            {
+              "word": "yaz.",
+              "startFrame": 11818,
+              "endFrame": 11835
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "ADIM 2: İlk 3 saniyede canlı 3D dönüşüm + en az 2 hızlı kamera kesmesi.",
+          "tts": "İkinci adım, ilk üç saniye mühendisliği. Videonun ilk üç saniyesinde mutlaka canlı bir dönüşüm, ölçek şoku ve en az iki kamera kesmesi yerleştiriyoruz.",
+          "startFrame": 11835,
+          "endFrame": 12114,
+          "words": [
+            {
+              "word": "ADIM",
+              "startFrame": 11835,
+              "endFrame": 11854
+            },
+            {
+              "word": "2:",
+              "startFrame": 11854,
+              "endFrame": 11863
+            },
+            {
+              "word": "İlk",
+              "startFrame": 11863,
+              "endFrame": 11877
+            },
+            {
+              "word": "3",
+              "startFrame": 11877,
+              "endFrame": 11886
+            },
+            {
+              "word": "saniyede",
+              "startFrame": 11886,
+              "endFrame": 11923
+            },
+            {
+              "word": "canlı",
+              "startFrame": 11923,
+              "endFrame": 11946
+            },
+            {
+              "word": "3D",
+              "startFrame": 11946,
+              "endFrame": 11955
+            },
+            {
+              "word": "dönüşüm",
+              "startFrame": 11955,
+              "endFrame": 11988
+            },
+            {
+              "word": "+",
+              "startFrame": 11988,
+              "endFrame": 11997
+            },
+            {
+              "word": "en",
+              "startFrame": 11997,
+              "endFrame": 12006
+            },
+            {
+              "word": "az",
+              "startFrame": 12006,
+              "endFrame": 12015
+            },
+            {
+              "word": "2",
+              "startFrame": 12015,
+              "endFrame": 12024
+            },
+            {
+              "word": "hızlı",
+              "startFrame": 12024,
+              "endFrame": 12047
+            },
+            {
+              "word": "kamera",
+              "startFrame": 12047,
+              "endFrame": 12075
+            },
+            {
+              "word": "kesmesi.",
+              "startFrame": 12075,
+              "endFrame": 12114
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "ADIM 3: Bağırmayan doğal ses (-16 LUFS) + ikonik müzik + sub-bass & Foley ses tasarımı.",
+          "tts": "Üçüncü adım, profesyonel seslendirme ve miksaj. Bağırmayan, sıcak ekolayzırlı, eksi on altı lufs seviyesinde doğal bir seslendirme ve altına doğru müzik, sub-bass darbeleri ve sahneye özel ses efektleri ekliyoruz.",
+          "startFrame": 12114,
+          "endFrame": 12514,
+          "words": [
+            {
+              "word": "ADIM",
+              "startFrame": 12114,
+              "endFrame": 12135
+            },
+            {
+              "word": "3:",
+              "startFrame": 12135,
+              "endFrame": 12146
+            },
+            {
+              "word": "Bağırmayan",
+              "startFrame": 12146,
+              "endFrame": 12199
+            },
+            {
+              "word": "doğal",
+              "startFrame": 12199,
+              "endFrame": 12226
+            },
+            {
+              "word": "ses",
+              "startFrame": 12226,
+              "endFrame": 12242
+            },
+            {
+              "word": "(-16",
+              "startFrame": 12242,
+              "endFrame": 12263
+            },
+            {
+              "word": "LUFS)",
+              "startFrame": 12263,
+              "endFrame": 12290
+            },
+            {
+              "word": "+",
+              "startFrame": 12290,
+              "endFrame": 12301
+            },
+            {
+              "word": "ikonik",
+              "startFrame": 12301,
+              "endFrame": 12333
+            },
+            {
+              "word": "müzik",
+              "startFrame": 12333,
+              "endFrame": 12360
+            },
+            {
+              "word": "+",
+              "startFrame": 12360,
+              "endFrame": 12371
+            },
+            {
+              "word": "sub-bass",
+              "startFrame": 12371,
+              "endFrame": 12414
+            },
+            {
+              "word": "&",
+              "startFrame": 12414,
+              "endFrame": 12425
+            },
+            {
+              "word": "Foley",
+              "startFrame": 12425,
+              "endFrame": 12452
+            },
+            {
+              "word": "ses",
+              "startFrame": 12452,
+              "endFrame": 12468
+            },
+            {
+              "word": "tasarımı.",
+              "startFrame": 12468,
+              "endFrame": 12514
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "ADIM 4: Remotion + Three.js kod tabanlı 3D sahneler, dinamik kamera & kelime-senkron altyazı!",
+          "tts": "Dördüncü adım, Remotion ve Three J S sihri. Her videoyu tek tek elle kurgulamak yerine, kod tabanlı üç boyutlu karakterler, kapalı mekanlar, dinamik kameralar ve otomatik kelime senkronlu altyazılarla altmış kare kalitesinde üretiyoruz.",
+          "startFrame": 12514,
+          "endFrame": 12955,
+          "words": [
+            {
+              "word": "ADIM",
+              "startFrame": 12514,
+              "endFrame": 12536
+            },
+            {
+              "word": "4:",
+              "startFrame": 12536,
+              "endFrame": 12547
+            },
+            {
+              "word": "Remotion",
+              "startFrame": 12547,
+              "endFrame": 12590
+            },
+            {
+              "word": "+",
+              "startFrame": 12590,
+              "endFrame": 12601
+            },
+            {
+              "word": "Three.js",
+              "startFrame": 12601,
+              "endFrame": 12644
+            },
+            {
+              "word": "kod",
+              "startFrame": 12644,
+              "endFrame": 12660
+            },
+            {
+              "word": "tabanlı",
+              "startFrame": 12660,
+              "endFrame": 12698
+            },
+            {
+              "word": "3D",
+              "startFrame": 12698,
+              "endFrame": 12709
+            },
+            {
+              "word": "sahneler,",
+              "startFrame": 12709,
+              "endFrame": 12757
+            },
+            {
+              "word": "dinamik",
+              "startFrame": 12757,
+              "endFrame": 12795
+            },
+            {
+              "word": "kamera",
+              "startFrame": 12795,
+              "endFrame": 12827
+            },
+            {
+              "word": "&",
+              "startFrame": 12827,
+              "endFrame": 12838
+            },
+            {
+              "word": "kelime-senkron",
+              "startFrame": 12838,
+              "endFrame": 12913
+            },
+            {
+              "word": "altyazı!",
+              "startFrame": 12913,
+              "endFrame": 12955
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cap": "ADIM 5: Final render öncesi çoklu kare denetimi + YouTube Shorts güvenli alan kontrolü!",
+          "tts": "Beşinci adım ise görsel hata denetimi. Final çıktıyı almadan önce tüm kritik sahnelerden kareler çekip çakışan yazıları, ekran butonlarının altında kalan bölgeleri ve animasyon hatalarını tek tek temizliyoruz.",
+          "startFrame": 12955,
+          "endFrame": 13349,
+          "words": [
+            {
+              "word": "ADIM",
+              "startFrame": 12955,
+              "endFrame": 12976
+            },
+            {
+              "word": "5:",
+              "startFrame": 12976,
+              "endFrame": 12987
+            },
+            {
+              "word": "Final",
+              "startFrame": 12987,
+              "endFrame": 13013
+            },
+            {
+              "word": "render",
+              "startFrame": 13013,
+              "endFrame": 13045
+            },
+            {
+              "word": "öncesi",
+              "startFrame": 13045,
+              "endFrame": 13077
+            },
+            {
+              "word": "çoklu",
+              "startFrame": 13077,
+              "endFrame": 13103
+            },
+            {
+              "word": "kare",
+              "startFrame": 13103,
+              "endFrame": 13124
+            },
+            {
+              "word": "denetimi",
+              "startFrame": 13124,
+              "endFrame": 13166
+            },
+            {
+              "word": "+",
+              "startFrame": 13166,
+              "endFrame": 13177
+            },
+            {
+              "word": "YouTube",
+              "startFrame": 13177,
+              "endFrame": 13214
+            },
+            {
+              "word": "Shorts",
+              "startFrame": 13214,
+              "endFrame": 13246
+            },
+            {
+              "word": "güvenli",
+              "startFrame": 13246,
+              "endFrame": 13283
+            },
+            {
+              "word": "alan",
+              "startFrame": 13283,
+              "endFrame": 13304
+            },
+            {
+              "word": "kontrolü!",
+              "startFrame": 13304,
+              "endFrame": 13349
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch08_algorithm_3000_subs",
+      "title": "08 • 1.200 DUVARINI KIRIP 3.000 ABONEYE ÇIKMAK",
+      "startFrame": 13371,
+      "endFrame": 15197,
+      "durationSeconds": 60.86,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "1.200 izlenme duvarını kırıp en hızlı 3.000 aboneye çıkmanın 4 kuralı:",
+          "tts": "Harika bir video yaptın ama neden bin iki yüz izlenmede duruyor? Şimdi algoritmanın kilidini kırıp en hızlı şekilde üç bin aboneye çıkmanın dört net kuralına bakalım.",
+          "startFrame": 13371,
+          "endFrame": 13672,
+          "words": [
+            {
+              "word": "1.200",
+              "startFrame": 13371,
+              "endFrame": 13396
+            },
+            {
+              "word": "izlenme",
+              "startFrame": 13396,
+              "endFrame": 13431
+            },
+            {
+              "word": "duvarını",
+              "startFrame": 13431,
+              "endFrame": 13470
+            },
+            {
+              "word": "kırıp",
+              "startFrame": 13470,
+              "endFrame": 13495
+            },
+            {
+              "word": "en",
+              "startFrame": 13495,
+              "endFrame": 13505
+            },
+            {
+              "word": "hızlı",
+              "startFrame": 13505,
+              "endFrame": 13530
+            },
+            {
+              "word": "3.000",
+              "startFrame": 13530,
+              "endFrame": 13555
+            },
+            {
+              "word": "aboneye",
+              "startFrame": 13555,
+              "endFrame": 13590
+            },
+            {
+              "word": "çıkmanın",
+              "startFrame": 13590,
+              "endFrame": 13629
+            },
+            {
+              "word": "4",
+              "startFrame": 13629,
+              "endFrame": 13639
+            },
+            {
+              "word": "kuralı:",
+              "startFrame": 13639,
+              "endFrame": 13672
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "KURAL 1: Tek kanal = Tek net niş! Alakasız konu atmak ilk test kitlesini bozar.",
+          "tts": "Birinci kural, kanal nişini asla kirletme. Roblox hikaye kanalına alakasız bir konu atarsan, YouTube ilk test kitlesini şaşırtır ve videon elli izlenmede çakılır. Her kanalın tek ve net bir kimliği olmalı.",
+          "startFrame": 13672,
+          "endFrame": 14046,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 13672,
+              "endFrame": 13700
+            },
+            {
+              "word": "1:",
+              "startFrame": 13700,
+              "endFrame": 13711
+            },
+            {
+              "word": "Tek",
+              "startFrame": 13711,
+              "endFrame": 13728
+            },
+            {
+              "word": "kanal",
+              "startFrame": 13728,
+              "endFrame": 13756
+            },
+            {
+              "word": "=",
+              "startFrame": 13756,
+              "endFrame": 13767
+            },
+            {
+              "word": "Tek",
+              "startFrame": 13767,
+              "endFrame": 13784
+            },
+            {
+              "word": "net",
+              "startFrame": 13784,
+              "endFrame": 13801
+            },
+            {
+              "word": "niş!",
+              "startFrame": 13801,
+              "endFrame": 13824
+            },
+            {
+              "word": "Alakasız",
+              "startFrame": 13824,
+              "endFrame": 13869
+            },
+            {
+              "word": "konu",
+              "startFrame": 13869,
+              "endFrame": 13892
+            },
+            {
+              "word": "atmak",
+              "startFrame": 13892,
+              "endFrame": 13920
+            },
+            {
+              "word": "ilk",
+              "startFrame": 13920,
+              "endFrame": 13937
+            },
+            {
+              "word": "test",
+              "startFrame": 13937,
+              "endFrame": 13960
+            },
+            {
+              "word": "kitlesini",
+              "startFrame": 13960,
+              "endFrame": 14011
+            },
+            {
+              "word": "bozar.",
+              "startFrame": 14011,
+              "endFrame": 14046
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "KURAL 2: İlk 3.000 aboneye kadar 25–38 sn turbo Shorts = %100+ APV = 50K+ havuzu!",
+          "tts": "İkinci kural, ilk üç bin aboneye kadar Shorts süreni yirmi beş ile otuz sekiz saniye arasında tut. Kısa, sıfır boşluklu bir videoda yüzde yüz izlenme oranını yakalayıp elli bin havuzuna sıçramak çok daha kolaydır.",
+          "startFrame": 14046,
+          "endFrame": 14430,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 14046,
+              "endFrame": 14074
+            },
+            {
+              "word": "2:",
+              "startFrame": 14074,
+              "endFrame": 14085
+            },
+            {
+              "word": "İlk",
+              "startFrame": 14085,
+              "endFrame": 14102
+            },
+            {
+              "word": "3.000",
+              "startFrame": 14102,
+              "endFrame": 14130
+            },
+            {
+              "word": "aboneye",
+              "startFrame": 14130,
+              "endFrame": 14170
+            },
+            {
+              "word": "kadar",
+              "startFrame": 14170,
+              "endFrame": 14198
+            },
+            {
+              "word": "25–38",
+              "startFrame": 14198,
+              "endFrame": 14226
+            },
+            {
+              "word": "sn",
+              "startFrame": 14226,
+              "endFrame": 14237
+            },
+            {
+              "word": "turbo",
+              "startFrame": 14237,
+              "endFrame": 14265
+            },
+            {
+              "word": "Shorts",
+              "startFrame": 14265,
+              "endFrame": 14299
+            },
+            {
+              "word": "=",
+              "startFrame": 14299,
+              "endFrame": 14310
+            },
+            {
+              "word": "%100+",
+              "startFrame": 14310,
+              "endFrame": 14338
+            },
+            {
+              "word": "APV",
+              "startFrame": 14338,
+              "endFrame": 14355
+            },
+            {
+              "word": "=",
+              "startFrame": 14355,
+              "endFrame": 14366
+            },
+            {
+              "word": "50K+",
+              "startFrame": 14366,
+              "endFrame": 14389
+            },
+            {
+              "word": "havuzu!",
+              "startFrame": 14389,
+              "endFrame": 14430
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "KURAL 3: Profil uyumu + 'Bölüm 2' devam serisi -> Abone dönüşümünü 6x artırır!",
+          "tts": "Üçüncü kural, abone kaçağını kapat. Kanal fotoğrafın, banner'ın ve açıklaman mutlaka yüklediğin videolarla birebir uyumlu olsun. Ayrıca tutan her videonun hemen Bölüm İki devamını çek.",
+          "startFrame": 14430,
+          "endFrame": 14772,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 14430,
+              "endFrame": 14456
+            },
+            {
+              "word": "3:",
+              "startFrame": 14456,
+              "endFrame": 14466
+            },
+            {
+              "word": "Profil",
+              "startFrame": 14466,
+              "endFrame": 14497
+            },
+            {
+              "word": "uyumu",
+              "startFrame": 14497,
+              "endFrame": 14523
+            },
+            {
+              "word": "+",
+              "startFrame": 14523,
+              "endFrame": 14533
+            },
+            {
+              "word": "'Bölüm",
+              "startFrame": 14533,
+              "endFrame": 14564
+            },
+            {
+              "word": "2'",
+              "startFrame": 14564,
+              "endFrame": 14574
+            },
+            {
+              "word": "devam",
+              "startFrame": 14574,
+              "endFrame": 14600
+            },
+            {
+              "word": "serisi",
+              "startFrame": 14600,
+              "endFrame": 14631
+            },
+            {
+              "word": "->",
+              "startFrame": 14631,
+              "endFrame": 14641
+            },
+            {
+              "word": "Abone",
+              "startFrame": 14641,
+              "endFrame": 14667
+            },
+            {
+              "word": "dönüşümünü",
+              "startFrame": 14667,
+              "endFrame": 14719
+            },
+            {
+              "word": "6x",
+              "startFrame": 14719,
+              "endFrame": 14729
+            },
+            {
+              "word": "artırır!",
+              "startFrame": 14729,
+              "endFrame": 14772
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "KURAL 4: Taraf seçtiren son soru + Sabit yorum + Uzun videoya ilgili video köprüsü!",
+          "tts": "Dördüncü kural, yorum motoru ve köprü stratejisi. Videonun son iki saniyesinde izleyiciyi taraf seçmeye zorlayan bir soru sor, ilk yorumu sen sabitle ve ilgili video bağlantısıyla izleyiciyi sekiz dakikalık uzun videona yönlendir.",
+          "startFrame": 14772,
+          "endFrame": 15197,
+          "words": [
+            {
+              "word": "KURAL",
+              "startFrame": 14772,
+              "endFrame": 14802
+            },
+            {
+              "word": "4:",
+              "startFrame": 14802,
+              "endFrame": 14814
+            },
+            {
+              "word": "Taraf",
+              "startFrame": 14814,
+              "endFrame": 14844
+            },
+            {
+              "word": "seçtiren",
+              "startFrame": 14844,
+              "endFrame": 14892
+            },
+            {
+              "word": "son",
+              "startFrame": 14892,
+              "endFrame": 14910
+            },
+            {
+              "word": "soru",
+              "startFrame": 14910,
+              "endFrame": 14934
+            },
+            {
+              "word": "+",
+              "startFrame": 14934,
+              "endFrame": 14946
+            },
+            {
+              "word": "Sabit",
+              "startFrame": 14946,
+              "endFrame": 14976
+            },
+            {
+              "word": "yorum",
+              "startFrame": 14976,
+              "endFrame": 15006
+            },
+            {
+              "word": "+",
+              "startFrame": 15006,
+              "endFrame": 15018
+            },
+            {
+              "word": "Uzun",
+              "startFrame": 15018,
+              "endFrame": 15042
+            },
+            {
+              "word": "videoya",
+              "startFrame": 15042,
+              "endFrame": 15084
+            },
+            {
+              "word": "ilgili",
+              "startFrame": 15084,
+              "endFrame": 15120
+            },
+            {
+              "word": "video",
+              "startFrame": 15120,
+              "endFrame": 15150
+            },
+            {
+              "word": "köprüsü!",
+              "startFrame": 15150,
+              "endFrame": 15197
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch09_extra_income_giveaway",
+      "title": "09 • EK GELİR KAPILARI & ÇEKİLİŞ ŞİFRESİ",
+      "startFrame": 15219,
+      "endFrame": 17043,
+      "durationSeconds": 60.79,
+      "beats": [
+        {
+          "index": 0,
+          "cap": "SON SIR: YouTube AdSense geliri bu işin sadece %40'ıdır!",
+          "tts": "Son olarak çoğu kişinin unuttuğu en büyük gelir sırrını paylaşayım. YouTube reklam geliri bu işin sadece yüzde kırkıdır.",
+          "startFrame": 15219,
+          "endFrame": 15436,
+          "words": [
+            {
+              "word": "SON",
+              "startFrame": 15219,
+              "endFrame": 15233
+            },
+            {
+              "word": "SIR:",
+              "startFrame": 15233,
+              "endFrame": 15251
+            },
+            {
+              "word": "YouTube",
+              "startFrame": 15251,
+              "endFrame": 15283
+            },
+            {
+              "word": "AdSense",
+              "startFrame": 15283,
+              "endFrame": 15315
+            },
+            {
+              "word": "geliri",
+              "startFrame": 15315,
+              "endFrame": 15342
+            },
+            {
+              "word": "bu",
+              "startFrame": 15342,
+              "endFrame": 15351
+            },
+            {
+              "word": "işin",
+              "startFrame": 15351,
+              "endFrame": 15369
+            },
+            {
+              "word": "sadece",
+              "startFrame": 15369,
+              "endFrame": 15396
+            },
+            {
+              "word": "%40'ıdır!",
+              "startFrame": 15396,
+              "endFrame": 15436
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cap": "1. Çift Kanal Stratejisi: Aynı 3D sahneyle hem TR hem ABD/İngilizce dolar kanalı!",
+          "tts": "Aynı üç boyutlu sahne altyapısını kullanarak hem Türkçe hem İngilizce iki ayrı kanal yürütebilir, bir taşla hem Türkiye kitlesi hem de dolar geliri kazanabilirsin.",
+          "startFrame": 15436,
+          "endFrame": 15732,
+          "words": [
+            {
+              "word": "1.",
+              "startFrame": 15436,
+              "endFrame": 15445
+            },
+            {
+              "word": "Çift",
+              "startFrame": 15445,
+              "endFrame": 15462
+            },
+            {
+              "word": "Kanal",
+              "startFrame": 15462,
+              "endFrame": 15483
+            },
+            {
+              "word": "Stratejisi:",
+              "startFrame": 15483,
+              "endFrame": 15530
+            },
+            {
+              "word": "Aynı",
+              "startFrame": 15530,
+              "endFrame": 15547
+            },
+            {
+              "word": "3D",
+              "startFrame": 15547,
+              "endFrame": 15556
+            },
+            {
+              "word": "sahneyle",
+              "startFrame": 15556,
+              "endFrame": 15590
+            },
+            {
+              "word": "hem",
+              "startFrame": 15590,
+              "endFrame": 15603
+            },
+            {
+              "word": "TR",
+              "startFrame": 15603,
+              "endFrame": 15612
+            },
+            {
+              "word": "hem",
+              "startFrame": 15612,
+              "endFrame": 15625
+            },
+            {
+              "word": "ABD/İngilizce",
+              "startFrame": 15625,
+              "endFrame": 15681
+            },
+            {
+              "word": "dolar",
+              "startFrame": 15681,
+              "endFrame": 15702
+            },
+            {
+              "word": "kanalı!",
+              "startFrame": 15702,
+              "endFrame": 15732
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cap": "2. Affiliate komisyonları + Sponsorluk + Dijital şablon satışı = 1.000 abonede bile gelir!",
+          "tts": "Bunun yanında yapay zeka araçlarından satış ortaklığı yani affiliate komisyonları, marka sponsorlukları ve kendi video şablonlarını dijital ürün olarak satarak ilk bin abonede bile gelir üretmeye başlayabilirsin.",
+          "startFrame": 15732,
+          "endFrame": 16125,
+          "words": [
+            {
+              "word": "2.",
+              "startFrame": 15732,
+              "endFrame": 15742
+            },
+            {
+              "word": "Affiliate",
+              "startFrame": 15742,
+              "endFrame": 15786
+            },
+            {
+              "word": "komisyonları",
+              "startFrame": 15786,
+              "endFrame": 15845
+            },
+            {
+              "word": "+",
+              "startFrame": 15845,
+              "endFrame": 15855
+            },
+            {
+              "word": "Sponsorluk",
+              "startFrame": 15855,
+              "endFrame": 15904
+            },
+            {
+              "word": "+",
+              "startFrame": 15904,
+              "endFrame": 15914
+            },
+            {
+              "word": "Dijital",
+              "startFrame": 15914,
+              "endFrame": 15948
+            },
+            {
+              "word": "şablon",
+              "startFrame": 15948,
+              "endFrame": 15977
+            },
+            {
+              "word": "satışı",
+              "startFrame": 15977,
+              "endFrame": 16006
+            },
+            {
+              "word": "=",
+              "startFrame": 16006,
+              "endFrame": 16016
+            },
+            {
+              "word": "1.000",
+              "startFrame": 16016,
+              "endFrame": 16041
+            },
+            {
+              "word": "abonede",
+              "startFrame": 16041,
+              "endFrame": 16075
+            },
+            {
+              "word": "bile",
+              "startFrame": 16075,
+              "endFrame": 16095
+            },
+            {
+              "word": "gelir!",
+              "startFrame": 16095,
+              "endFrame": 16125
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cap": "🎁 ÇEKİLİŞ ŞİFRESİ: ABONE OL + BEĞEN + Yoruma 'REMOTION' ve açacağın nişi yaz!",
+          "tts": "Şimdi videonun başında söz verdiğim büyük çekilişin şifresini veriyorum. Bu özel Remotion üç boyutlu video paketini kazanmak için kanala abone ol, videoyu beğen ve yorumlara büyük harflerle REMOTION yazıp hangi alanda kanal açmak istediğini belirt.",
+          "startFrame": 16125,
+          "endFrame": 16577,
+          "words": [
+            {
+              "word": "🎁",
+              "startFrame": 16125,
+              "endFrame": 16138
+            },
+            {
+              "word": "ÇEKİLİŞ",
+              "startFrame": 16138,
+              "endFrame": 16185
+            },
+            {
+              "word": "ŞİFRESİ:",
+              "startFrame": 16185,
+              "endFrame": 16239
+            },
+            {
+              "word": "ABONE",
+              "startFrame": 16239,
+              "endFrame": 16273
+            },
+            {
+              "word": "OL",
+              "startFrame": 16273,
+              "endFrame": 16286
+            },
+            {
+              "word": "+",
+              "startFrame": 16286,
+              "endFrame": 16299
+            },
+            {
+              "word": "BEĞEN",
+              "startFrame": 16299,
+              "endFrame": 16333
+            },
+            {
+              "word": "+",
+              "startFrame": 16333,
+              "endFrame": 16346
+            },
+            {
+              "word": "Yoruma",
+              "startFrame": 16346,
+              "endFrame": 16386
+            },
+            {
+              "word": "'REMOTION'",
+              "startFrame": 16386,
+              "endFrame": 16453
+            },
+            {
+              "word": "ve",
+              "startFrame": 16453,
+              "endFrame": 16466
+            },
+            {
+              "word": "açacağın",
+              "startFrame": 16466,
+              "endFrame": 16520
+            },
+            {
+              "word": "nişi",
+              "startFrame": 16520,
+              "endFrame": 16547
+            },
+            {
+              "word": "yaz!",
+              "startFrame": 16547,
+              "endFrame": 16577
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cap": "Kazanan sabit yorumda açıklanacak! Yeni rehberler & 3D hikayeler için bildirimleri aç!",
+          "tts": "Kazanan kişiyi yorumlar arasından seçip sabit yorumda ve topluluk sekmesinde açıklayacağım. Eğer bu tarz üç boyutlu yapay zeka rehberlerinin ve yeni kasaba hikayelerinin devamı gelsin istiyorsan bildirimleri açmayı unutma. Bir sonraki videoda görüşürüz.",
+          "startFrame": 16577,
+          "endFrame": 17043,
+          "words": [
+            {
+              "word": "Kazanan",
+              "startFrame": 16577,
+              "endFrame": 16620
+            },
+            {
+              "word": "sabit",
+              "startFrame": 16620,
+              "endFrame": 16651
+            },
+            {
+              "word": "yorumda",
+              "startFrame": 16651,
+              "endFrame": 16694
+            },
+            {
+              "word": "açıklanacak!",
+              "startFrame": 16694,
+              "endFrame": 16768
+            },
+            {
+              "word": "Yeni",
+              "startFrame": 16768,
+              "endFrame": 16793
+            },
+            {
+              "word": "rehberler",
+              "startFrame": 16793,
+              "endFrame": 16848
+            },
+            {
+              "word": "&",
+              "startFrame": 16848,
+              "endFrame": 16860
+            },
+            {
+              "word": "3D",
+              "startFrame": 16860,
+              "endFrame": 16872
+            },
+            {
+              "word": "hikayeler",
+              "startFrame": 16872,
+              "endFrame": 16927
+            },
+            {
+              "word": "için",
+              "startFrame": 16927,
+              "endFrame": 16952
+            },
+            {
+              "word": "bildirimleri",
+              "startFrame": 16952,
+              "endFrame": 17026
+            },
+            {
+              "word": "aç!",
+              "startFrame": 17026,
+              "endFrame": 17043
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "Short01_CekilisVe3DGelir",
+      "title": "3D AI Videolarıyla Para Kazan + ÜCRETSİZ Remotion Paketi Çekilişi!",
+      "chapterId": "ch01_hook_giveaway",
+      "sourceStartFrame": 18,
+      "sourceEndFrame": 1065,
+      "durationFrames": 1085,
+      "hudLabel": "ÜCRETSİZ ÇEKİLİŞ",
+      "hudValue": "REMOTION 3D",
+      "hudAccent": "#facc15",
+      "ctaText": "TAM 9 DK REHBER + ÇEKİLİŞ PROFİLDE 👇",
+      "voFile": "audio/ai_money_doc_v26/Short01_CekilisVe3DGelir_vo.wav"
+    },
+    {
+      "id": "Short02_10KatDolarRPM",
+      "title": "Türkiye vs ABD AI Video Geliri: Aynı Videoya 10 KAT Fazla Dolar!",
+      "chapterId": "ch02_rpm_math",
+      "sourceStartFrame": 2267,
+      "sourceEndFrame": 3318,
+      "durationFrames": 1089,
+      "hudLabel": "ABD vs TR RPM",
+      "hudValue": "10x DOLAR!!",
+      "hudAccent": "#22c55e",
+      "ctaText": "5 GİZLİ NİŞİN TAMAMI UZUN VİDEODA 👇",
+      "voFile": "audio/ai_money_doc_v26/Short02_10KatDolarRPM_vo.wav"
+    },
+    {
+      "id": "Short03_YouTube2026AIKurali",
+      "title": "YouTube 2026 AI Kuralı! Bu 3 Hatayı Yapan Kanallar REDDEDİLİYOR!",
+      "chapterId": "ch06_youtube_2026_policy",
+      "sourceStartFrame": 9394,
+      "sourceEndFrame": 10586,
+      "durationFrames": 1230,
+      "hudLabel": "YOUTUBE 2026",
+      "hudValue": "%80 RET TUZAĞI",
+      "hudAccent": "#ef4444",
+      "ctaText": "%100 ONAY FORMÜLÜ UZUN VİDEODA 👇",
+      "voFile": "audio/ai_money_doc_v26/Short03_YouTube2026AIKurali_vo.wav"
+    }
+  ]
+}

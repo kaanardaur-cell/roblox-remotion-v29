@@ -1,0 +1,82 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "duration": 3.4859,
+      "frames": 210,
+      "text": "Bu kasabada herkes 24 saat Manifest dinleyip koreografi yapıyor. Ben hariç."
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "duration": 3.962,
+      "frames": 238,
+      "text": "Komşu Berk yeşil ışıkta arabanın üstüne çıkıp nakaratta koreografi patlattı, trafik kilitlendi."
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "duration": 3.6008,
+      "frames": 217,
+      "text": "Gül Teyze pazarda dev hoparlör açtı, domatesler bile ritimle dans etmeye başladı."
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "duration": 4.01,
+      "frames": 241,
+      "text": "Muhtar Remzi belediye hoparlöründen konser verdi, papyonlu güvercin sahnede moonwalk yaptı."
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "duration": 3.7252,
+      "frames": 224,
+      "text": "Ben mi? Kulaklığımı takarım, sıfır dans, sıfır gürültü, sadece çay ve huzur."
+    },
+    {
+      "id": "vo_06a",
+      "speaker": "narrator",
+      "duration": 0.5467,
+      "frames": 33,
+      "text": "Arda güldü:"
+    },
+    {
+      "id": "vo_06b",
+      "speaker": "arda",
+      "duration": 4.1599,
+      "frames": 250,
+      "text": "Kanka, bütün kasaba koreografiyi ezberledi, sen hâlâ taş devrinde sessizce çay içiyorsun!"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "duration": 4.1356,
+      "frames": 249,
+      "text": "Sonra Arda son seste üçlü koreografi denedi, dönmekten pembe hortuma dönüşüp uzaya uçtu."
+    },
+    {
+      "id": "vo_08",
+      "speaker": "narrator",
+      "duration": 2.3115,
+      "frames": 139,
+      "text": "Artık bu kasabada dans etmeyen tek normal insan benim."
+    },
+    {
+      "id": "vo_09",
+      "speaker": "narrator",
+      "duration": 3.0904,
+      "frames": 186,
+      "text": "Tamam. Sadece bir saniyeliğine kulaklığı çıkarayım, sanki ne olacak?"
+    },
+    {
+      "id": "vo_10",
+      "speaker": "narrator",
+      "duration": 3.8332,
+      "frames": 230,
+      "text": "2 saniye sonra ayağım kendiliğinden oynadı, papyonlu güvercinle meydanda baş dansçı oldum."
+    }
+  ],
+  "vo01BenHaricLocalFrame": 175
+}

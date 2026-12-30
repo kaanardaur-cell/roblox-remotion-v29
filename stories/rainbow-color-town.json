@@ -1,0 +1,71 @@
+{
+  "title": "Rainbow Color Magic in Roblox Town",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every color has a magic surprise!",
+      "sfx": "chime"
+    },
+    {
+      "id": "mix1_a",
+      "scene": "mix1",
+      "speaker": "kid_a",
+      "text": "Look! Red and yellow are jumping together!",
+      "sfx": "pop"
+    },
+    {
+      "id": "mix1_b",
+      "scene": "mix1_reveal",
+      "speaker": "narrator",
+      "text": "POP! Red and yellow make bright ORANGE!",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "mix2_a",
+      "scene": "mix2",
+      "speaker": "kid_b",
+      "text": "Now watch blue and yellow spin around!",
+      "sfx": "pop"
+    },
+    {
+      "id": "mix2_b",
+      "scene": "mix2_reveal",
+      "speaker": "narrator",
+      "text": "WOAH! Blue and yellow turn into shiny GREEN!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "mix3_a",
+      "scene": "mix3",
+      "speaker": "kid_a",
+      "text": "Wait! What do red and blue make together?",
+      "sfx": "tick"
+    },
+    {
+      "id": "mix3_b",
+      "scene": "mix3_reveal",
+      "speaker": "narrator",
+      "text": "MAGIC! Red and blue make royal PURPLE!",
+      "sfx": "chime",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Every color makes our town brighter and happier!",
+      "sfx": "finale_swell"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "kid_b",
+      "text": "Yay! Which rainbow color is your favorite?",
+      "sfx": "chime"
+    }
+  ]
+}

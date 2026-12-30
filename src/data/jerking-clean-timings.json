@@ -1,0 +1,214 @@
+{
+  "rateUsed": "+54%",
+  "atempo": 1,
+  "minGapSec": 0.153,
+  "hussPockets": [
+    {
+      "index": 1,
+      "afterLine": 5,
+      "startSec": 15.5,
+      "endSec": 16.35,
+      "startFrame": 930,
+      "endFrame": 981
+    },
+    {
+      "index": 2,
+      "afterLine": 6,
+      "startSec": 18.92,
+      "endSec": 19.77,
+      "startFrame": 1135,
+      "endFrame": 1186
+    },
+    {
+      "index": 3,
+      "afterLine": 8,
+      "startSec": 23.8,
+      "endSec": 24.65,
+      "startFrame": 1428,
+      "endFrame": 1479
+    },
+    {
+      "index": 4,
+      "afterLine": 11,
+      "startSec": 30.8,
+      "endSec": 31.65,
+      "startFrame": 1848,
+      "endFrame": 1899
+    },
+    {
+      "index": 5,
+      "afterLine": 15,
+      "startSec": 40.9,
+      "endSec": 41.75,
+      "startFrame": 2454,
+      "endFrame": 2505
+    }
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "text": "In this town, everyone is jerking except me. They chug turbo-espresso and glitch out while I lock in.",
+      "file": "audio/jerking_clean/vo_01.wav",
+      "startSec": 0.1,
+      "endSec": 3.362,
+      "durSec": 3.262,
+      "startFrame": 6,
+      "endFrame": 202,
+      "gapBeforeSec": 0.1
+    },
+    {
+      "id": 2,
+      "text": "Watch this, bro! Fifty shots at the crosswalk, full glitch!",
+      "file": "audio/jerking_clean/vo_02.wav",
+      "startSec": 4.6,
+      "endSec": 6.752,
+      "durSec": 2.152,
+      "startFrame": 276,
+      "endFrame": 405,
+      "gapBeforeSec": 1.238
+    },
+    {
+      "id": 3,
+      "text": "My neighbor Dave built a literal pyramid out of giant ketchup bottles.",
+      "file": "audio/jerking_clean/vo_03.wav",
+      "startSec": 7,
+      "endSec": 9.2,
+      "durSec": 2.2,
+      "startFrame": 420,
+      "endFrame": 552,
+      "gapBeforeSec": 0.248
+    },
+    {
+      "id": 4,
+      "text": "Mayor Barnaby keeps jerking a fishing rod into the emergency siren.",
+      "file": "audio/jerking_clean/vo_04.wav",
+      "startSec": 9.9,
+      "endSec": 12.133,
+      "durSec": 2.233,
+      "startFrame": 594,
+      "endFrame": 728,
+      "gapBeforeSec": 0.7
+    },
+    {
+      "id": 5,
+      "text": "And Grandpa Gus is levitating on a park bench doing the Jerk dance.",
+      "file": "audio/jerking_clean/vo_05.wav",
+      "startSec": 13,
+      "endSec": 15.286,
+      "durSec": 2.286,
+      "startFrame": 780,
+      "endFrame": 917,
+      "gapBeforeSec": 0.867
+    },
+    {
+      "id": 6,
+      "text": "Zero caffeine, pure brain. Filing taxes at light speed.",
+      "file": "audio/jerking_clean/vo_06.wav",
+      "startSec": 16.5,
+      "endSec": 18.759,
+      "durSec": 2.259,
+      "startFrame": 990,
+      "endFrame": 1126,
+      "gapBeforeSec": 1.214
+    },
+    {
+      "id": 7,
+      "text": "Playing chess against a pigeon. Ten times smarter.",
+      "file": "audio/jerking_clean/vo_07.wav",
+      "startSec": 19.92,
+      "endSec": 21.656,
+      "durSec": 1.736,
+      "startFrame": 1195,
+      "endFrame": 1299,
+      "gapBeforeSec": 1.161
+    },
+    {
+      "id": 8,
+      "text": "Ha! Who needs a brain when you got fifty shots?",
+      "file": "audio/jerking_clean/vo_08.wav",
+      "startSec": 21.85,
+      "endSec": 23.559,
+      "durSec": 1.709,
+      "startFrame": 1311,
+      "endFrame": 1414,
+      "gapBeforeSec": 0.194
+    },
+    {
+      "id": 9,
+      "text": "Toby wrote fish for two plus two, I won Mayor fifty-zero!",
+      "file": "audio/jerking_clean/vo_09.wav",
+      "startSec": 24.8,
+      "endSec": 26.847,
+      "durSec": 2.047,
+      "startFrame": 1488,
+      "endFrame": 1611,
+      "gapBeforeSec": 1.241
+    },
+    {
+      "id": 10,
+      "text": "While you were glitching, I locked in.",
+      "file": "audio/jerking_clean/vo_10.wav",
+      "startSec": 27,
+      "endSec": 27.916,
+      "durSec": 0.916,
+      "startFrame": 1620,
+      "endFrame": 1675,
+      "gapBeforeSec": 0.153
+    },
+    {
+      "id": 11,
+      "text": "Next night, the whole street finally switched to water.",
+      "file": "audio/jerking_clean/vo_11.wav",
+      "startSec": 28.35,
+      "endSec": 30.073,
+      "durSec": 1.723,
+      "startFrame": 1701,
+      "endFrame": 1804,
+      "gapBeforeSec": 0.434
+    },
+    {
+      "id": 12,
+      "text": "Toby read upside down, and Gus played chess with a plant!",
+      "file": "audio/jerking_clean/vo_12.wav",
+      "startSec": 31.8,
+      "endSec": 33.561,
+      "durSec": 1.761,
+      "startFrame": 1908,
+      "endFrame": 2014,
+      "gapBeforeSec": 1.727
+    },
+    {
+      "id": 13,
+      "text": "Nobody's twitching? Guess I can try one tiny espresso.",
+      "file": "audio/jerking_clean/vo_13.wav",
+      "startSec": 33.72,
+      "endSec": 35.773,
+      "durSec": 2.053,
+      "startFrame": 2023,
+      "endFrame": 2146,
+      "gapBeforeSec": 0.159
+    },
+    {
+      "id": 14,
+      "text": "Two minutes later, a coffee tornado ate my golden crown.",
+      "file": "audio/jerking_clean/vo_14.wav",
+      "startSec": 35.95,
+      "endSec": 37.98,
+      "durSec": 2.03,
+      "startFrame": 2157,
+      "endFrame": 2279,
+      "gapBeforeSec": 0.177
+    },
+    {
+      "id": 15,
+      "text": "One giant lag spike, then a deadpan camera wink.",
+      "file": "audio/jerking_clean/vo_15.wav",
+      "startSec": 38.9,
+      "endSec": 40.639,
+      "durSec": 1.739,
+      "startFrame": 2334,
+      "endFrame": 2438,
+      "gapBeforeSec": 0.92
+    }
+  ]
+}

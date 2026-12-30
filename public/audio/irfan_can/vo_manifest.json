@@ -1,0 +1,185 @@
+{
+  "fps": 60,
+  "durationFrames": 2924,
+  "durationSec": 48.73,
+  "markers": {
+    "podcastStart": 2,
+    "podcastIrfanCut": 159,
+    "podcastLaughCut": 261,
+    "benHaricZoomFrame": 582,
+    "irfanRekorFrame": 887,
+    "s2MascotKickFrame": 1029,
+    "s2MascotGoalFrame": 1075,
+    "s3RovesataKickFrame": 1477,
+    "s3RovesataGoalFrame": 1519,
+    "s3CoffeeSipFrame": 1738,
+    "s4DribbleSpinFrame": 1838,
+    "s4CoolWaveFrame": 1998,
+    "recordScratchFrame": 2090,
+    "s5MascotKickFrame": 2301,
+    "s5MascotGoalFrame": 2353,
+    "tripleHuss1Frame": 2672,
+    "tripleHuss2Frame": 2717,
+    "tripleHuss3Frame": 2762,
+    "winkFrame": 2832,
+    "fadeOutStartFrame": 2878
+  },
+  "hussHits": [
+    {
+      "frame": 2672,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 42,
+      "hasBoom": false,
+      "label": "HUSS!"
+    },
+    {
+      "frame": 2717,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 42,
+      "hasBoom": false,
+      "label": "HUSS!!"
+    },
+    {
+      "frame": 2762,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 44,
+      "hasBoom": true,
+      "label": "HUSS!!!"
+    }
+  ],
+  "scenes": {
+    "s0PodcastHook": {
+      "start": 0,
+      "end": 319
+    },
+    "s1TownIntro": {
+      "start": 319,
+      "end": 626
+    },
+    "s2FreeKickRekor": {
+      "start": 626,
+      "end": 1200
+    },
+    "s3AtleticoRovesata": {
+      "start": 1200,
+      "end": 1804
+    },
+    "s4CoolWaveDribble": {
+      "start": 1804,
+      "end": 2090
+    },
+    "s5CoffeeFreeKick": {
+      "start": 2090,
+      "end": 2672
+    },
+    "s6TripleHussWink": {
+      "start": 2672,
+      "end": 2924
+    }
+  },
+  "lines": [
+    {
+      "id": "podcast_intro_a",
+      "file": "audio/irfan_can/podcast_intro.wav",
+      "startFrame": 2,
+      "endFrame": 157,
+      "durationSec": 2.583,
+      "text": "Sabah erken maçlar biliyorsun, saat 5'te 7'de...",
+      "speaker": "merih",
+      "audioMuted": false,
+      "isMasterPodcastAudio": true,
+      "audioDurationFrames": 317
+    },
+    {
+      "id": "podcast_intro_b",
+      "file": "audio/irfan_can/podcast_intro.wav",
+      "startFrame": 159,
+      "endFrame": 259,
+      "durationSec": 1.667,
+      "text": "Golle uyandırmak istiyorum onları ya.",
+      "speaker": "irfan",
+      "audioMuted": true
+    },
+    {
+      "id": "vo_01",
+      "file": "audio/irfan_can/vo_01.wav",
+      "startFrame": 325,
+      "endFrame": 616,
+      "durationSec": 4.848,
+      "text": "Bu kasabada herkes İrfan Can Kahveci, bütün mahalle sabah beşte kahve içip şut çekiyor. Ben hariç.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_02",
+      "file": "audio/irfan_can/vo_02.wav",
+      "startFrame": 632,
+      "endFrame": 881,
+      "durationSec": 4.153,
+      "text": "Tam sakin sakin frikik atacaktım ki, yan taraftan bir İrfan Can omzuma yaslanıp bağırdı:",
+      "speaker": "narrator"
+    },
+    {
+      "id": "irfan_rekor",
+      "file": "audio/irfan_can/irfan_rekor.wav",
+      "startFrame": 887,
+      "endFrame": 993,
+      "durationSec": 1.76,
+      "text": "Hadi ulan, benim rekoru kıracaksın!",
+      "speaker": "irfan"
+    },
+    {
+      "id": "vo_03",
+      "file": "audio/irfan_can/vo_03.wav",
+      "startFrame": 1001,
+      "endFrame": 1188,
+      "durationSec": 3.114,
+      "text": "Aldırmadım, sol ayağımla doksana öyle bir astım ki baraj dondu kaldı!",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_04",
+      "file": "audio/irfan_can/vo_04.wav",
+      "startFrame": 1206,
+      "endFrame": 1543,
+      "durationSec": 5.617,
+      "text": "Ama durmadılar! Şampiyonlar Ligi'nde Atletico Madrid yedi sıfır öndeyken, bir İrfan Can havada röveşatayla doksana çaktı!",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_05",
+      "file": "audio/irfan_can/vo_05.wav",
+      "startFrame": 1551,
+      "endFrame": 1792,
+      "durationSec": 4.015,
+      "text": "Skor hâlâ yedi bir ama sanki kupayı almış gibi karşımızda keyifle Türk kahvesini yudumladı!",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_06",
+      "file": "audio/irfan_can/vo_06.wav",
+      "startFrame": 1810,
+      "endFrame": 2076,
+      "durationSec": 4.432,
+      "text": "Yetmedi, kayarak gelen rakibi çimlere oturtup kameraya dönerek o meşhur rahat el hareketini çekti!",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_07",
+      "file": "audio/irfan_can/vo_07.wav",
+      "startFrame": 2112,
+      "endFrame": 2293,
+      "durationSec": 3.021,
+      "text": "Tamam... Ben de şu bomboş kaleye rahatça vurayım, ne olabilir ki?",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_08",
+      "file": "audio/irfan_can/vo_08.wav",
+      "startFrame": 2361,
+      "endFrame": 2658,
+      "durationSec": 4.944,
+      "text": "Boş kaleye kaçırdığım an bizzat Kerem Aktürkoğlu'na dönüştüm! İrfan Can'la kol kola girip kasabayı kapattık!",
+      "speaker": "narrator"
+    }
+  ]
+}

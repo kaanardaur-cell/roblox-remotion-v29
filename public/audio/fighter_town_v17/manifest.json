@@ -1,0 +1,177 @@
+{
+  "fps": 60,
+  "totalFrames": 1959,
+  "totalSec": 32.65,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/vo_01_v2.wav",
+      "durationSec": 4.6576,
+      "frames60": 280,
+      "startFrame": 0,
+      "endFrame": 279,
+      "text": "I was just walking with my girlfriend, when Mike Tyson slapped her ass\u2014so I snapped!"
+    },
+    {
+      "id": "huss_combo_tyson",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/huss_triple_clean.wav",
+      "durationSec": 0.507,
+      "frames60": 31,
+      "startFrame": 283,
+      "endFrame": 313,
+      "text": "HUSS! HUSS! HUSS!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/vo_02_v2.wav",
+      "durationSec": 4.9177,
+      "frames60": 296,
+      "startFrame": 355,
+      "endFrame": 650,
+      "text": "He didn't even blink\u2014he just smiled, knocked me out COLD in one hit, and carried my girl away!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/fighter_town_v17/vo_03_v2.wav",
+      "durationSec": 3.0635,
+      "frames60": 184,
+      "startFrame": 651,
+      "endFrame": 834,
+      "text": "Because in this town, EVERYONE is a pro fighter\u2014except me!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/fighter_town_v17/vo_04_v2.wav",
+      "durationSec": 4.556,
+      "frames60": 274,
+      "startFrame": 876,
+      "endFrame": 1149,
+      "text": "The next day I was walking with my grandma, and Conor McGregor strutted right up and slapped her ass!"
+    },
+    {
+      "id": "huss_combo_mcgregor",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/huss_triple_clean.wav",
+      "durationSec": 0.507,
+      "frames60": 31,
+      "startFrame": 1153,
+      "endFrame": 1183,
+      "text": "HUSS! HUSS! HUSS!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/vo_05_v2.wav",
+      "durationSec": 3.7006,
+      "frames60": 223,
+      "startFrame": 1225,
+      "endFrame": 1447,
+      "text": "Bro literally LAUGHED in my face and beat me up right in front of my grandma!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/vo_06_v2.wav",
+      "durationSec": 4.6698,
+      "frames60": 281,
+      "startFrame": 1489,
+      "endFrame": 1769,
+      "text": "So the next day I went out completely ALONE\u2014then I saw Khamzat Chimaev staring straight at me..."
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/fighter_town_v17/vo_07_v2.wav",
+      "durationSec": 0.6639,
+      "frames60": 40,
+      "startFrame": 1800,
+      "endFrame": 1839,
+      "text": "YEAH NOPE, I'M OUT!!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 283,
+      "endFrame": 313,
+      "afterLine": "vo_01",
+      "fast": true,
+      "combo": "tyson"
+    },
+    {
+      "startFrame": 838,
+      "endFrame": 868,
+      "afterLine": "vo_03",
+      "fast": false
+    },
+    {
+      "startFrame": 1153,
+      "endFrame": 1183,
+      "afterLine": "vo_04",
+      "fast": true,
+      "combo": "mcgregor"
+    },
+    {
+      "startFrame": 1451,
+      "endFrame": 1481,
+      "afterLine": "vo_05",
+      "fast": false
+    },
+    {
+      "startFrame": 1843,
+      "endFrame": 1873,
+      "afterLine": "vo_07",
+      "fast": false
+    }
+  ],
+  "triplePunchEvents": [
+    {
+      "combo": "tyson",
+      "startFrame": 283,
+      "endFrame": 313,
+      "punches": [
+        {
+          "punchIndex": 0,
+          "startFrame": 283,
+          "endFrame": 294
+        },
+        {
+          "punchIndex": 1,
+          "startFrame": 295,
+          "endFrame": 305
+        },
+        {
+          "punchIndex": 2,
+          "startFrame": 306,
+          "endFrame": 313
+        }
+      ]
+    },
+    {
+      "combo": "mcgregor",
+      "startFrame": 1153,
+      "endFrame": 1183,
+      "punches": [
+        {
+          "punchIndex": 0,
+          "startFrame": 1153,
+          "endFrame": 1164
+        },
+        {
+          "punchIndex": 1,
+          "startFrame": 1165,
+          "endFrame": 1175
+        },
+        {
+          "punchIndex": 2,
+          "startFrame": 1176,
+          "endFrame": 1183
+        }
+      ]
+    }
+  ]
+}

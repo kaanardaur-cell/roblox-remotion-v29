@@ -1,0 +1,109 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 4.21,
+  "durationInFrames": 127,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "c1",
+      "scene": "slide",
+      "speaker": "narrator",
+      "text": "Red!",
+      "startFrame": 5,
+      "endFrame": 16,
+      "startSec": 0.16,
+      "endSec": 0.547
+    },
+    {
+      "id": "c2",
+      "scene": "slide",
+      "speaker": "narrator",
+      "text": "Yellow!",
+      "startFrame": 19,
+      "endFrame": 32,
+      "startSec": 0.622,
+      "endSec": 1.052
+    },
+    {
+      "id": "c3",
+      "scene": "slide",
+      "speaker": "narrator",
+      "text": "Blue!",
+      "startFrame": 34,
+      "endFrame": 46,
+      "startSec": 1.127,
+      "endSec": 1.528
+    },
+    {
+      "id": "c4",
+      "scene": "slide",
+      "speaker": "narrator",
+      "text": "Green!",
+      "startFrame": 48,
+      "endFrame": 62,
+      "startSec": 1.603,
+      "endSec": 2.066
+    },
+    {
+      "id": "c5",
+      "scene": "slide",
+      "speaker": "narrator",
+      "text": "Purple!",
+      "startFrame": 64,
+      "endFrame": 78,
+      "startSec": 2.141,
+      "endSec": 2.595
+    },
+    {
+      "id": "fin",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Yay! Rainbow!",
+      "startFrame": 80,
+      "endFrame": 100,
+      "startSec": 2.67,
+      "endSec": 3.335
+    }
+  ],
+  "captions": [
+    {
+      "text": "Red!",
+      "startFrame": 5,
+      "endFrame": 16,
+      "highlight": false
+    },
+    {
+      "text": "Yellow!",
+      "startFrame": 19,
+      "endFrame": 32,
+      "highlight": false
+    },
+    {
+      "text": "Blue!",
+      "startFrame": 34,
+      "endFrame": 46,
+      "highlight": false
+    },
+    {
+      "text": "Green!",
+      "startFrame": 48,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "Purple!",
+      "startFrame": 64,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "Yay! Rainbow!",
+      "startFrame": 80,
+      "endFrame": 100,
+      "highlight": false
+    }
+  ]
+}

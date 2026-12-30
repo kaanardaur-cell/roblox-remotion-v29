@@ -1,0 +1,142 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "duration": 3.5441,
+      "frames": 213,
+      "text": "Bu kasabada her HUSS seni bambaşka bir ütopyaya ışınlıyor. Ben hariç.",
+      "inlineSfx": [
+        {
+          "kind": "hussSingle",
+          "localStartSec": 0.7596,
+          "localStartFrame": 46,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "duration": 4.8539,
+      "frames": 292,
+      "text": "Komşu Berk kahvaltıda yanlışlıkla bir HUSS kaçırdı, kendini dev çikolata şelalesinin ortasında buldu.",
+      "inlineSfx": [
+        {
+          "kind": "hussSingle",
+          "localStartSec": 1.7148,
+          "localStartFrame": 103,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "duration": 4.8329,
+      "frames": 290,
+      "text": "Hülya Teyze çayını üflerken iki kez HUSS HUSS dedi, her şeyin bedava olduğu altın bulut şehrine uçtu.",
+      "inlineSfx": [
+        {
+          "kind": "hussDouble",
+          "localStartSec": 1.7541,
+          "localStartFrame": 105,
+          "durationFrames": 34
+        }
+      ]
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "duration": 4.6785,
+      "frames": 281,
+      "text": "Emir şov yapıp üçlü HUSS bastı, sınırsız internetli dev neon oyun gezegenine ışınlandı.",
+      "inlineSfx": [
+        {
+          "kind": "hussTriple",
+          "localStartSec": 0.9944,
+          "localStartFrame": 60,
+          "durationFrames": 44
+        }
+      ]
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "duration": 6.0235,
+      "frames": 362,
+      "text": "Ben mi? Ağzımdan tek bir HUSS çıkmaz. Herkes ütopyada keyif çatarken ben 2026’da sessizce çayımı içiyorum.",
+      "inlineSfx": [
+        {
+          "kind": "hussSingle",
+          "localStartSec": 1.5092,
+          "localStartFrame": 91,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_06a",
+      "speaker": "narrator",
+      "duration": 0.5919,
+      "frames": 36,
+      "text": "Arda güldü:",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_06b",
+      "speaker": "arda",
+      "duration": 2.6623,
+      "frames": 160,
+      "text": "Kanka, gerçek dünyada takılan tek dinozor sensin!",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "duration": 6.4034,
+      "frames": 385,
+      "text": "Sonra Arda en kusursuz ütopya için dev bir HUSS patlattı, evren fazla mükemmel olunca bembeyaz bekleme odasına sıkıştı.",
+      "inlineSfx": [
+        {
+          "kind": "hussMega",
+          "localStartSec": 2.139,
+          "localStartFrame": 128,
+          "durationFrames": 48
+        }
+      ]
+    },
+    {
+      "id": "vo_08",
+      "speaker": "narrator",
+      "duration": 2.218,
+      "frames": 134,
+      "text": "Artık 2026’nın tek ve gerçek kralıyım.",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_09",
+      "speaker": "narrator",
+      "duration": 3.6613,
+      "frames": 220,
+      "text": "Tamam. Sadece şu odanın ortasından tek bir adım atayım, hiç ses çıkarmam.",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_10",
+      "speaker": "narrator",
+      "duration": 6.5524,
+      "frames": 394,
+      "text": "Ayağım bloğa basınca yanlışlıkla minik bir HUSS kaçtı. İki saniye sonra sonsuz Pazartesi ve dev matematik sınavı ütopyasında kaldım.",
+      "inlineSfx": [
+        {
+          "kind": "hussSingle",
+          "localStartSec": 1.8215,
+          "localStartFrame": 109,
+          "durationFrames": 22
+        }
+      ]
+    }
+  ],
+  "vo01BenHaricLocalFrame": 176
+}

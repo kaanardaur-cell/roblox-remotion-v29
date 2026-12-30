@@ -1,0 +1,11 @@
+{
+  "title": "Learn Colors with 3D Color Balls Machine",
+  "beats": [
+    {"id": "c1", "scene": "slide", "speaker": "narrator", "text": "Red!", "sfx": "pop"},
+    {"id": "c2", "scene": "slide", "speaker": "narrator", "text": "Yellow!", "sfx": "pop"},
+    {"id": "c3", "scene": "slide", "speaker": "narrator", "text": "Blue!", "sfx": "pop"},
+    {"id": "c4", "scene": "slide", "speaker": "narrator", "text": "Green!", "sfx": "chime"},
+    {"id": "c5", "scene": "slide", "speaker": "narrator", "text": "Purple!", "sfx": "chime"},
+    {"id": "fin", "scene": "finale", "speaker": "narrator", "text": "Yay! Rainbow!", "sfx": "finale_swell"}
+  ]
+}

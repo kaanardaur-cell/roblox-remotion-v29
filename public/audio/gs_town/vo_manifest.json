@@ -1,0 +1,165 @@
+{
+  "fps": 60,
+  "durationFrames": 3547,
+  "durationSec": 59.12,
+  "lines": [
+    {
+      "id": "vo_00",
+      "file": "audio/gs_town/vo_00.wav",
+      "startFrame": 6,
+      "endFrame": 168,
+      "durationSec": 2.692,
+      "text": "Ben hiçbir zaman kendi genlerimden vazgeçmedim.",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_01",
+      "file": "audio/gs_town/vo_01.wav",
+      "startFrame": 184,
+      "endFrame": 518,
+      "durationSec": 5.554,
+      "text": "Bu kasabada herkes Galatasaraylı, rüzgar esse kendini yere atıp faul bekliyor, şikeyle şampiyon oluyor. Ben hariç.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_02",
+      "file": "audio/gs_town/vo_02.wav",
+      "startFrame": 528,
+      "endFrame": 799,
+      "durationSec": 4.504,
+      "text": "Komşu Berk'in omzuna tek bir yaprak değdi, on metre yuvarlandı, VAR'dan anında penaltı ve kupa aldı.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_03",
+      "file": "audio/gs_town/vo_03.wav",
+      "startFrame": 809,
+      "endFrame": 1113,
+      "durationSec": 5.062,
+      "text": "Gül Teyze'nin terliğine pazarda domates çarptı, hakem güvercin domatese kırmızı kart verip teyzeyi şampiyon yaptı.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_04",
+      "file": "audio/gs_town/vo_04.wav",
+      "startFrame": 1123,
+      "endFrame": 1407,
+      "durationSec": 4.725,
+      "text": "Muhtar Remzi hiç maça çıkmadan masa başında damga bastı, tabela sıfır sıfırdan doksan dokuz sıfıra döndü.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_05",
+      "file": "audio/gs_town/vo_05.wav",
+      "startFrame": 1419,
+      "endFrame": 1615,
+      "durationSec": 3.252,
+      "text": "Şöyle bir yukarı bakıyorum... Bu kasabada kesin bir yapı var.",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_06a",
+      "file": "audio/gs_town/vo_06a.wav",
+      "startFrame": 1662,
+      "endFrame": 1739,
+      "durationSec": 1.282,
+      "text": "Arda ve bütün kasaba güldü:",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_06b",
+      "file": "audio/gs_town/vo_06b.wav",
+      "startFrame": 1744,
+      "endFrame": 2050,
+      "durationSec": 5.085,
+      "text": "Kanka, on dört yıldır şampiyon olamıyorsunuz! Gel sarı-kırmızı giy, iki kere yere yat, hemen kupa al!",
+      "speaker": "arda"
+    },
+    {
+      "id": "vo_07",
+      "file": "audio/gs_town/vo_07.wav",
+      "startFrame": 2060,
+      "endFrame": 2341,
+      "durationSec": 4.668,
+      "text": "Dedim ki: Asla! Bu çubuklu baba mirası, ben kendi genlerimden vazgeçmem!",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_08",
+      "file": "audio/gs_town/vo_08.wav",
+      "startFrame": 2353,
+      "endFrame": 2675,
+      "durationSec": 5.354,
+      "text": "Sonra Arda su birikintisinde üçlü takla faulü denedi, o kadar hızlı döndü ki VAR kendine kırmızı kart verip uzaya yolladı.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_09",
+      "file": "audio/gs_town/vo_09.wav",
+      "startFrame": 2726,
+      "endFrame": 2925,
+      "durationSec": 3.31,
+      "text": "Ertesi gün yürürken ayağım minik bir taşa takıldı, neredeyse düşüyordum...",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_10",
+      "file": "audio/gs_town/vo_10.wav",
+      "startFrame": 2963,
+      "endFrame": 3419,
+      "durationSec": 7.587,
+      "text": "Hakem güvercin hemen koşup bana masa başı kupa uzattı; elinin tersiyle ittim! Şikesiz, alın teriyle, sonuna kadar Fenerbahçe!",
+      "speaker": "mascot"
+    }
+  ],
+  "hussHits": [
+    {
+      "frame": 1620,
+      "file": "audio/gs_town/huss_058.wav",
+      "duration": 35,
+      "hasBoom": false
+    },
+    {
+      "frame": 2680,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 41,
+      "hasBoom": true
+    },
+    {
+      "frame": 3487,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 41,
+      "hasBoom": false
+    }
+  ],
+  "markers": {
+    "s0End": 184,
+    "benHaricZoomFrame": 482,
+    "s1End": 528,
+    "s2LeafHitFrame": 566,
+    "s2VarDropFrame": 626,
+    "s2End": 809,
+    "s3TomatoHitFrame": 845,
+    "s3RedCardFrame": 899,
+    "s3End": 1123,
+    "s4ScoreFlipFrame": 1218,
+    "s4End": 1419,
+    "s5YapiHologramFrame": 1461,
+    "s5End": 1662,
+    "s6End": 2060,
+    "s7End": 2353,
+    "s8ArdaSpinFrame": 2443,
+    "s8End": 2726,
+    "s9TripFrame": 2778,
+    "recordScratchFrame": 2927,
+    "silenceStartFrame": 2931,
+    "stadiumDropFrame": 2959,
+    "s9End": 2931,
+    "s10PushTrophyFrame": 3061,
+    "s10FbExplosionFrame": 3095,
+    "s10End": 3433,
+    "winkFrame": 3469,
+    "fadeOutStartFrame": 3517,
+    "totalFrames": 3547
+  }
+}

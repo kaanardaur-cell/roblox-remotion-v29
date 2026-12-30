@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "file": "audio/huss_phonk_tr/vo_01.wav",
+    "durationSec": 2.8015,
+    "frames60": 169,
+    "text": "Bu kasabada herkes durmadan HUSS phonk açıyor... ben hariç."
+  },
+  {
+    "id": "vo_02",
+    "speaker": "mascot",
+    "file": "audio/huss_phonk_tr/vo_02.wav",
+    "durationSec": 3.4764,
+    "frames60": 209,
+    "text": "Çayım döküldü. Tamam, gerçek edit nasıl olur izle."
+  },
+  {
+    "id": "vo_03",
+    "speaker": "mascot",
+    "file": "audio/huss_phonk_tr/vo_03.wav",
+    "durationSec": 1.1815,
+    "frames60": 71,
+    "text": "Bir dahakine sessiz olun."
+  }
+]

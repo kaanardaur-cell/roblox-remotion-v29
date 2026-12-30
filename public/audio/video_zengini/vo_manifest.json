@@ -1,0 +1,89 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "duration": 3.72,
+      "frames": 224,
+      "text": "Bu kasabada herkes 'Bu kasabada' videosu çekip milyonlar kazanıyor. Ben hariç."
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "duration": 4.14,
+      "frames": 249,
+      "text": "Komşu Berk kamerayı yamuk bir patatese çevirip 3 saniye video attı, ertesi gün altın villa dikti."
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "duration": 3.331,
+      "frames": 200,
+      "text": "Gül Teyze tost makinesinden video yükledi, algoritmayı kırıp altın limuzin aldı."
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "duration": 3.7168,
+      "frames": 224,
+      "text": "Muhtar Remzi papyonlu güvercini çekip attı, kasabaya altın helikopterle iniş yaptı."
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "duration": 3.5076,
+      "frames": 211,
+      "text": "Ben mi? 14 saat 3D animasyon, ışık, ses, montaj yaparım."
+    },
+    {
+      "id": "vo_06",
+      "speaker": "narrator",
+      "duration": 2.6881,
+      "frames": 162,
+      "text": "Sıfır ucuz numara, saf kalite. Param yok ama vizyonum var."
+    },
+    {
+      "id": "vo_07a",
+      "speaker": "narrator",
+      "duration": 0.5467,
+      "frames": 33,
+      "text": "Arda güldü:"
+    },
+    {
+      "id": "vo_07b",
+      "speaker": "arda",
+      "duration": 3.9002,
+      "frames": 235,
+      "text": "Kanka, millet 2 saniyelik video ile ada alıyor, sen hâlâ kare kare render alıyorsun!"
+    },
+    {
+      "id": "vo_08",
+      "speaker": "narrator",
+      "duration": 3.984,
+      "frames": 240,
+      "text": "Sonra Arda aynı anda 10 video atıp algoritmayı kandırmaya çalıştı. Hesabı sıfırlandı."
+    },
+    {
+      "id": "vo_09",
+      "speaker": "narrator",
+      "duration": 2.0441,
+      "frames": 123,
+      "text": "Artık kasabanın tek gerçek içerik üreticisi benim."
+    },
+    {
+      "id": "vo_10",
+      "speaker": "narrator",
+      "duration": 4.0813,
+      "frames": 245,
+      "text": "Tamam. Sadece bir kere şu boş duvara bakıp 'Bu kasabada' videosu atayım, ne kaybederim?"
+    },
+    {
+      "id": "vo_11",
+      "speaker": "narrator",
+      "duration": 5.2636,
+      "frames": 316,
+      "text": "2 saniye sonra benim videoyu kimse izlemedi, papyonlu güvercin boş duvarımı çekip 50 milyon izlenmeyle bilgisayarımı aldı."
+    }
+  ],
+  "vo01BenHaricLocalFrame": 190
+}

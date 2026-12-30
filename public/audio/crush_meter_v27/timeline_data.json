@@ -1,0 +1,638 @@
+{
+  "fps": 60,
+  "totalFrames": 2151,
+  "totalSeconds": 35.85,
+  "durations": {
+    "vo_01_hook": 5.073,
+    "vo_02_bro": 2.467,
+    "vo_03_bro_punch": 1.671,
+    "vo_04_barista": 2.997,
+    "vo_05_crush_flex": 6.23,
+    "vo_06_walkup": 1.989,
+    "vo_07_crush_cold": 2.563,
+    "vo_08_twist": 4.312,
+    "vo_09_crush_panic": 2.584,
+    "vo_10_fourth_wall": 3.568
+  },
+  "frames": {
+    "vo_01_hook_start": 4,
+    "vo_01_hook_end": 309,
+    "vo_02_bro_start": 313,
+    "vo_02_bro_end": 462,
+    "boom12_f": 464,
+    "vo_03_bro_punch_start": 480,
+    "vo_03_bro_punch_end": 581,
+    "vo_04_barista_start": 591,
+    "vo_04_barista_end": 771,
+    "baristaDrop_f": 691,
+    "vo_05_crush_flex_start": 779,
+    "vo_05_crush_flex_end": 1153,
+    "richFlex_f": 906,
+    "richFail_f": 1048,
+    "vo_06_walkup_start": 1161,
+    "vo_06_walkup_end": 1281,
+    "heartbeat_f": 1165,
+    "vo_07_crush_cold_start": 1291,
+    "vo_07_crush_cold_end": 1445,
+    "bgmMuteStart": 1441,
+    "gasp_f": 1447,
+    "vo_08_twist_start": 1469,
+    "vo_08_twist_end": 1728,
+    "glitchStart_f": 1471,
+    "shatter_f": 1577,
+    "bgmMuteEnd": 1579,
+    "vo_09_crush_panic_start": 1734,
+    "vo_09_crush_panic_end": 1890,
+    "vo_10_fourth_wall_start": 1904,
+    "vo_10_fourth_wall_end": 2119,
+    "sunglassesGlint_f": 1922,
+    "viewerMeterPop_f": 1981
+  },
+  "clips": [
+    {
+      "id": "vo_01_hook",
+      "text": "In this town, a glowing meter floats above everyone's head\u2014showing how much they actually like you.",
+      "startFrame": 4,
+      "endFrame": 309,
+      "words": [
+        {
+          "word": "In",
+          "startFrame": 4,
+          "endFrame": 11
+        },
+        {
+          "word": "this",
+          "startFrame": 11,
+          "endFrame": 26
+        },
+        {
+          "word": "town,",
+          "startFrame": 26,
+          "endFrame": 41
+        },
+        {
+          "word": "a",
+          "startFrame": 41,
+          "endFrame": 48
+        },
+        {
+          "word": "glowing",
+          "startFrame": 48,
+          "endFrame": 74
+        },
+        {
+          "word": "meter",
+          "startFrame": 74,
+          "endFrame": 92
+        },
+        {
+          "word": "floats",
+          "startFrame": 92,
+          "endFrame": 114
+        },
+        {
+          "word": "above",
+          "startFrame": 114,
+          "endFrame": 132
+        },
+        {
+          "word": "everyone's",
+          "startFrame": 132,
+          "endFrame": 169
+        },
+        {
+          "word": "head\u2014showing",
+          "startFrame": 169,
+          "endFrame": 213
+        },
+        {
+          "word": "how",
+          "startFrame": 213,
+          "endFrame": 224
+        },
+        {
+          "word": "much",
+          "startFrame": 224,
+          "endFrame": 239
+        },
+        {
+          "word": "they",
+          "startFrame": 239,
+          "endFrame": 254
+        },
+        {
+          "word": "actually",
+          "startFrame": 254,
+          "endFrame": 283
+        },
+        {
+          "word": "like",
+          "startFrame": 283,
+          "endFrame": 298
+        },
+        {
+          "word": "you.",
+          "startFrame": 298,
+          "endFrame": 309
+        }
+      ]
+    },
+    {
+      "id": "vo_02_bro",
+      "text": "Bro! You are literally my day one!",
+      "startFrame": 313,
+      "endFrame": 462,
+      "words": [
+        {
+          "word": "Bro!",
+          "startFrame": 313,
+          "endFrame": 330
+        },
+        {
+          "word": "You",
+          "startFrame": 330,
+          "endFrame": 347
+        },
+        {
+          "word": "are",
+          "startFrame": 347,
+          "endFrame": 364
+        },
+        {
+          "word": "literally",
+          "startFrame": 364,
+          "endFrame": 416
+        },
+        {
+          "word": "my",
+          "startFrame": 416,
+          "endFrame": 427
+        },
+        {
+          "word": "day",
+          "startFrame": 427,
+          "endFrame": 444
+        },
+        {
+          "word": "one!",
+          "startFrame": 444,
+          "endFrame": 462
+        }
+      ]
+    },
+    {
+      "id": "vo_03_bro_punch",
+      "text": "Yeah... twelve percent.",
+      "startFrame": 480,
+      "endFrame": 581,
+      "words": [
+        {
+          "word": "Yeah...",
+          "startFrame": 480,
+          "endFrame": 504
+        },
+        {
+          "word": "twelve",
+          "startFrame": 504,
+          "endFrame": 540
+        },
+        {
+          "word": "percent.",
+          "startFrame": 540,
+          "endFrame": 581
+        }
+      ]
+    },
+    {
+      "id": "vo_04_barista",
+      "text": "Even the coffee guy who just smiled at me dropped to negative four percent.",
+      "startFrame": 591,
+      "endFrame": 771,
+      "words": [
+        {
+          "word": "Even",
+          "startFrame": 591,
+          "endFrame": 603
+        },
+        {
+          "word": "the",
+          "startFrame": 603,
+          "endFrame": 612
+        },
+        {
+          "word": "coffee",
+          "startFrame": 612,
+          "endFrame": 630
+        },
+        {
+          "word": "guy",
+          "startFrame": 630,
+          "endFrame": 639
+        },
+        {
+          "word": "who",
+          "startFrame": 639,
+          "endFrame": 648
+        },
+        {
+          "word": "just",
+          "startFrame": 648,
+          "endFrame": 660
+        },
+        {
+          "word": "smiled",
+          "startFrame": 660,
+          "endFrame": 678
+        },
+        {
+          "word": "at",
+          "startFrame": 678,
+          "endFrame": 684
+        },
+        {
+          "word": "me",
+          "startFrame": 684,
+          "endFrame": 690
+        },
+        {
+          "word": "dropped",
+          "startFrame": 690,
+          "endFrame": 711
+        },
+        {
+          "word": "to",
+          "startFrame": 711,
+          "endFrame": 717
+        },
+        {
+          "word": "negative",
+          "startFrame": 717,
+          "endFrame": 741
+        },
+        {
+          "word": "four",
+          "startFrame": 741,
+          "endFrame": 753
+        },
+        {
+          "word": "percent.",
+          "startFrame": 753,
+          "endFrame": 771
+        }
+      ]
+    },
+    {
+      "id": "vo_05_crush_flex",
+      "text": "Then I spotted my crush. Some rich guy flexed a giant gold chain on her\u2014and her meter said three percent.",
+      "startFrame": 779,
+      "endFrame": 1153,
+      "words": [
+        {
+          "word": "Then",
+          "startFrame": 779,
+          "endFrame": 796
+        },
+        {
+          "word": "I",
+          "startFrame": 796,
+          "endFrame": 805
+        },
+        {
+          "word": "spotted",
+          "startFrame": 805,
+          "endFrame": 835
+        },
+        {
+          "word": "my",
+          "startFrame": 835,
+          "endFrame": 844
+        },
+        {
+          "word": "crush.",
+          "startFrame": 844,
+          "endFrame": 866
+        },
+        {
+          "word": "Some",
+          "startFrame": 866,
+          "endFrame": 883
+        },
+        {
+          "word": "rich",
+          "startFrame": 883,
+          "endFrame": 900
+        },
+        {
+          "word": "guy",
+          "startFrame": 900,
+          "endFrame": 913
+        },
+        {
+          "word": "flexed",
+          "startFrame": 913,
+          "endFrame": 939
+        },
+        {
+          "word": "a",
+          "startFrame": 939,
+          "endFrame": 948
+        },
+        {
+          "word": "giant",
+          "startFrame": 948,
+          "endFrame": 970
+        },
+        {
+          "word": "gold",
+          "startFrame": 970,
+          "endFrame": 987
+        },
+        {
+          "word": "chain",
+          "startFrame": 987,
+          "endFrame": 1009
+        },
+        {
+          "word": "on",
+          "startFrame": 1009,
+          "endFrame": 1018
+        },
+        {
+          "word": "her\u2014and",
+          "startFrame": 1018,
+          "endFrame": 1048
+        },
+        {
+          "word": "her",
+          "startFrame": 1048,
+          "endFrame": 1061
+        },
+        {
+          "word": "meter",
+          "startFrame": 1061,
+          "endFrame": 1083
+        },
+        {
+          "word": "said",
+          "startFrame": 1083,
+          "endFrame": 1100
+        },
+        {
+          "word": "three",
+          "startFrame": 1100,
+          "endFrame": 1122
+        },
+        {
+          "word": "percent.",
+          "startFrame": 1122,
+          "endFrame": 1153
+        }
+      ]
+    },
+    {
+      "id": "vo_06_walkup",
+      "text": "My heart stopped when I walked up to her.",
+      "startFrame": 1161,
+      "endFrame": 1281,
+      "words": [
+        {
+          "word": "My",
+          "startFrame": 1161,
+          "endFrame": 1168
+        },
+        {
+          "word": "heart",
+          "startFrame": 1168,
+          "endFrame": 1186
+        },
+        {
+          "word": "stopped",
+          "startFrame": 1186,
+          "endFrame": 1211
+        },
+        {
+          "word": "when",
+          "startFrame": 1211,
+          "endFrame": 1226
+        },
+        {
+          "word": "I",
+          "startFrame": 1226,
+          "endFrame": 1233
+        },
+        {
+          "word": "walked",
+          "startFrame": 1233,
+          "endFrame": 1255
+        },
+        {
+          "word": "up",
+          "startFrame": 1255,
+          "endFrame": 1262
+        },
+        {
+          "word": "to",
+          "startFrame": 1262,
+          "endFrame": 1269
+        },
+        {
+          "word": "her.",
+          "startFrame": 1269,
+          "endFrame": 1281
+        }
+      ]
+    },
+    {
+      "id": "vo_07_crush_cold",
+      "text": "Ugh, move. You're blocking my light.",
+      "startFrame": 1291,
+      "endFrame": 1445,
+      "words": [
+        {
+          "word": "Ugh,",
+          "startFrame": 1291,
+          "endFrame": 1307
+        },
+        {
+          "word": "move.",
+          "startFrame": 1307,
+          "endFrame": 1329
+        },
+        {
+          "word": "You're",
+          "startFrame": 1329,
+          "endFrame": 1362
+        },
+        {
+          "word": "blocking",
+          "startFrame": 1362,
+          "endFrame": 1406
+        },
+        {
+          "word": "my",
+          "startFrame": 1406,
+          "endFrame": 1417
+        },
+        {
+          "word": "light.",
+          "startFrame": 1417,
+          "endFrame": 1445
+        }
+      ]
+    },
+    {
+      "id": "vo_08_twist",
+      "text": "Wait\u2014her meter started glitching! Nine hundred ninety-nine thousand percent?!",
+      "startFrame": 1469,
+      "endFrame": 1728,
+      "words": [
+        {
+          "word": "Wait\u2014her",
+          "startFrame": 1469,
+          "endFrame": 1500
+        },
+        {
+          "word": "meter",
+          "startFrame": 1500,
+          "endFrame": 1520
+        },
+        {
+          "word": "started",
+          "startFrame": 1520,
+          "endFrame": 1547
+        },
+        {
+          "word": "glitching!",
+          "startFrame": 1547,
+          "endFrame": 1582
+        },
+        {
+          "word": "Nine",
+          "startFrame": 1582,
+          "endFrame": 1598
+        },
+        {
+          "word": "hundred",
+          "startFrame": 1598,
+          "endFrame": 1625
+        },
+        {
+          "word": "ninety-nine",
+          "startFrame": 1625,
+          "endFrame": 1668
+        },
+        {
+          "word": "thousand",
+          "startFrame": 1668,
+          "endFrame": 1699
+        },
+        {
+          "word": "percent?!",
+          "startFrame": 1699,
+          "endFrame": 1728
+        }
+      ]
+    },
+    {
+      "id": "vo_09_crush_panic",
+      "text": "Hey! Don't look at it!!",
+      "startFrame": 1734,
+      "endFrame": 1890,
+      "words": [
+        {
+          "word": "Hey!",
+          "startFrame": 1734,
+          "endFrame": 1763
+        },
+        {
+          "word": "Don't",
+          "startFrame": 1763,
+          "endFrame": 1812
+        },
+        {
+          "word": "look",
+          "startFrame": 1812,
+          "endFrame": 1851
+        },
+        {
+          "word": "at",
+          "startFrame": 1851,
+          "endFrame": 1871
+        },
+        {
+          "word": "it!!",
+          "startFrame": 1871,
+          "endFrame": 1890
+        }
+      ]
+    },
+    {
+      "id": "vo_10_fourth_wall",
+      "text": "Hold on... why is YOUR meter at one hundred percent right now?",
+      "startFrame": 1904,
+      "endFrame": 2119,
+      "words": [
+        {
+          "word": "Hold",
+          "startFrame": 1904,
+          "endFrame": 1922
+        },
+        {
+          "word": "on...",
+          "startFrame": 1922,
+          "endFrame": 1931
+        },
+        {
+          "word": "why",
+          "startFrame": 1931,
+          "endFrame": 1945
+        },
+        {
+          "word": "is",
+          "startFrame": 1945,
+          "endFrame": 1954
+        },
+        {
+          "word": "YOUR",
+          "startFrame": 1954,
+          "endFrame": 1972
+        },
+        {
+          "word": "meter",
+          "startFrame": 1972,
+          "endFrame": 1995
+        },
+        {
+          "word": "at",
+          "startFrame": 1995,
+          "endFrame": 2004
+        },
+        {
+          "word": "one",
+          "startFrame": 2004,
+          "endFrame": 2018
+        },
+        {
+          "word": "hundred",
+          "startFrame": 2018,
+          "endFrame": 2050
+        },
+        {
+          "word": "percent",
+          "startFrame": 2050,
+          "endFrame": 2082
+        },
+        {
+          "word": "right",
+          "startFrame": 2082,
+          "endFrame": 2105
+        },
+        {
+          "word": "now?",
+          "startFrame": 2105,
+          "endFrame": 2119
+        }
+      ]
+    }
+  ]
+}

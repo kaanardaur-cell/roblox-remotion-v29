@@ -1,0 +1,167 @@
+{
+  "fps": 60,
+  "totalSec": 69.743,
+  "totalFrames": 4185,
+  "segments": [
+    {
+      "id": "s01_intro",
+      "text": "Bu kasabada herkes aynı ayakkabının içinde yaşıyor! Tam elli bin kişi!",
+      "startSec": 0.0,
+      "endSec": 3.0445,
+      "startFrame": 0,
+      "endFrame": 183
+    },
+    {
+      "id": "s02_history",
+      "text": "Üç yüz yıl önce burada sadece altı kişi yaşıyordu. Sonra çocukları oldu, onların da çocukları oldu...",
+      "startSec": 3.0845,
+      "endSec": 7.457,
+      "startFrame": 185,
+      "endFrame": 447
+    },
+    {
+      "id": "s03_traffic",
+      "text": "Ve şimdi ayakkabı bağcığında trafik sıkışıklığı yaşıyoruz!",
+      "startSec": 7.497,
+      "endSec": 9.88,
+      "startFrame": 450,
+      "endFrame": 593
+    },
+    {
+      "id": "s04_roof",
+      "text": "Şu yukarıdaki evi görüyor musun? Eskiden orası sadece bir çatıydı!",
+      "startSec": 9.92,
+      "endSec": 12.8188,
+      "startFrame": 595,
+      "endFrame": 769
+    },
+    {
+      "id": "s05_emir",
+      "text": "Benim adım Emir, ailemle birlikte topuk kısmında yaşıyoruz.",
+      "startSec": 12.8588,
+      "endSec": 15.4007,
+      "startFrame": 772,
+      "endFrame": 924
+    },
+    {
+      "id": "s06_rich",
+      "text": "Zenginler en tepede yaşıyor. Onlara taze hava ve güneş ışığı var...",
+      "startSec": 15.4407,
+      "endSec": 18.3109,
+      "startFrame": 926,
+      "endFrame": 1099
+    },
+    {
+      "id": "s07_stink",
+      "text": "Aşağıda ise her yer ayak kokuyor! Üç yüz yıl geçti, hâlâ ayak kokuyor!",
+      "startSec": 18.3509,
+      "endSec": 21.5415,
+      "startFrame": 1101,
+      "endFrame": 1292
+    },
+    {
+      "id": "s08_nine",
+      "text": "Bu da Nine. Kaç yaşında olduğunu kimse bilmiyor ama görünüşe göre hepimiz onun torunlarıyız!",
+      "startSec": 21.5815,
+      "endSec": 25.324,
+      "startFrame": 1295,
+      "endFrame": 1519
+    },
+    {
+      "id": "s09_soup",
+      "text": "Her sabah koca bir ev büyüklüğündeki kazanda hepimize çorba yapıyor!",
+      "startSec": 25.364,
+      "endSec": 28.0649,
+      "startFrame": 1522,
+      "endFrame": 1684
+    },
+    {
+      "id": "s10_rule",
+      "text": "Bu kasabada tek bir kural var: Ayakkabıdan asla çıkma!",
+      "startSec": 28.1049,
+      "endSec": 30.4868,
+      "startFrame": 1686,
+      "endFrame": 1829
+    },
+    {
+      "id": "s11_photo",
+      "text": "Ta ki bir gün garip bir şey bulana kadar... Eski bir fotoğraf! Ve o fotoğrafta iki tane ayakkabı vardı!",
+      "startSec": 30.5268,
+      "endSec": 34.7487,
+      "startFrame": 1832,
+      "endFrame": 2085
+    },
+    {
+      "id": "s12_lock",
+      "text": "Nine'ye gösterdim; elimden kapıp hemen dolaba kilitledi!",
+      "startSec": 34.7887,
+      "endSec": 37.1094,
+      "startFrame": 2087,
+      "endFrame": 2227
+    },
+    {
+      "id": "s13_window",
+      "text": "Ama arka plandaki dağı tanımıştım! Kendi yatak odamın penceresinden görünüyordu!",
+      "startSec": 37.1494,
+      "endSec": 40.4152,
+      "startFrame": 2229,
+      "endFrame": 2425
+    },
+    {
+      "id": "s14_escape",
+      "text": "Ertesi sabah bağcık deliğinden dışarı tırmandım! Hayatımda ilk kez çimenlere basıyordum... İnanılmaz güzeldi!",
+      "startSec": 40.4552,
+      "endSec": 45.0436,
+      "startFrame": 2427,
+      "endFrame": 2703
+    },
+    {
+      "id": "s15_second",
+      "text": "Dağı aşıp yürüdüm ve işte oradaydı! Tıpkı bizimkine benzeyen ikinci bir dev ayakkabı!",
+      "startSec": 45.0836,
+      "endSec": 48.5889,
+      "startFrame": 2705,
+      "endFrame": 2915
+    },
+    {
+      "id": "s16_empty",
+      "text": "Ama içinde tek bir ev bile yoktu! Tek bir insan, bir merdiven bile... Kasabadaki her aileye yetecek kadar yer vardı!",
+      "startSec": 48.6289,
+      "endSec": 53.4628,
+      "startFrame": 2918,
+      "endFrame": 3208
+    },
+    {
+      "id": "s17_confess",
+      "text": "Koşarak dönüp Nine'ye anlattım. Hiç şaşırmadı, en başından beri biliyormuş! Taşınırsak onu unutacağımızdan korkmuş.",
+      "startSec": 53.5028,
+      "endSec": 58.4472,
+      "startFrame": 3210,
+      "endFrame": 3507
+    },
+    {
+      "id": "s18_bridge",
+      "text": "Biz de iki ayakkabının arasına dev bir köprü inşa ettik! Ve tam ortasına Nine için yepyeni bir ev yaptık!",
+      "startSec": 58.4872,
+      "endSec": 62.7425,
+      "startFrame": 3509,
+      "endFrame": 3765
+    },
+    {
+      "id": "s19_visitors",
+      "text": "Artık her gün iki kasabadan da ziyaretçileri geliyor!",
+      "startSec": 62.7825,
+      "endSec": 65.0459,
+      "startFrame": 3767,
+      "endFrame": 3903
+    },
+    {
+      "id": "s20_finale",
+      "text": "Ailemin sonunda bir bahçesi oldu! Ve en güzel yanı, yeni ayakkabımız hiç ayak kokmuyor... Şimdilik!",
+      "startSec": 65.0859,
+      "endSec": 69.3535,
+      "startFrame": 3905,
+      "endFrame": 4161
+    }
+  ]
+}

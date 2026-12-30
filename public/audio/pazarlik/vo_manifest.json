@@ -1,0 +1,80 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "duration": 2.8541,
+    "text": "Bu kasabada herkes her şeyle pazarlık yapıyor. Ben hariç."
+  },
+  {
+    "id": "vo_02",
+    "speaker": "narrator",
+    "duration": 2.9966,
+    "text": "Komşu Berke yerçekimiyle pazarlık yapıp yarı fiyatına havada uçtu."
+  },
+  {
+    "id": "vo_03",
+    "speaker": "narrator",
+    "duration": 2.774,
+    "text": "Gül Teyze güneşle pazarlık etti, gece saat üçte güneş açtı."
+  },
+  {
+    "id": "vo_04",
+    "speaker": "narrator",
+    "duration": 2.6135,
+    "text": "Muhtar Remzi pazarlık ederken kasabayı güvercine sattı."
+  },
+  {
+    "id": "vo_05",
+    "speaker": "narrator",
+    "duration": 3.0338,
+    "text": "Ben mi? Pazarlık yapmam. Etiket neyse onu öder, kilitlenirim."
+  },
+  {
+    "id": "vo_06",
+    "speaker": "narrator",
+    "duration": 3.0714,
+    "text": "Sıfır pazarlık, saf odak. Çayımı zamlı fiyattan içip kitap okuyorum."
+  },
+  {
+    "id": "vo_07",
+    "speaker": "narrator",
+    "duration": 2.4711,
+    "text": "Papyonlu güvercinle sabit fiyattan satranç oynuyorum."
+  },
+  {
+    "id": "vo_08a",
+    "speaker": "narrator",
+    "duration": 0.6521,
+    "text": "Berke güldü:"
+  },
+  {
+    "id": "vo_08b",
+    "speaker": "berke",
+    "duration": 1.6601,
+    "text": "Kanka, tam fiyat ödeyen enayidir!"
+  },
+  {
+    "id": "vo_09",
+    "speaker": "narrator",
+    "duration": 2.4338,
+    "text": "Sonra Berke oksijenle pazarlık yaptı. Hava bitti."
+  },
+  {
+    "id": "vo_10",
+    "speaker": "narrator",
+    "duration": 1.8145,
+    "text": "Artık kasabanın sabit fiyatlı kralıyım."
+  },
+  {
+    "id": "vo_11",
+    "speaker": "narrator",
+    "duration": 2.6029,
+    "text": "Tamam. Sadece şu çorap için bir kere pazarlık yapayım."
+  },
+  {
+    "id": "vo_12",
+    "speaker": "narrator",
+    "duration": 2.7418,
+    "text": "İki saniye sonra pazarlık yüzünden evimi güvercine kaybettim."
+  }
+]

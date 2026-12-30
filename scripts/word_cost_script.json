@@ -1,0 +1,63 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "pitch": "+1Hz",
+  "minGapSec": 0.24,
+  "startOffsetSec": 0.12,
+  "lines": [
+    {
+      "id": "intro_rule",
+      "text": "In this town, every single word you speak costs one thousand dollars."
+    },
+    {
+      "id": "chad_setup",
+      "text": "In class, Chad bragged:"
+    },
+    {
+      "id": "chad_quote",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-6Hz",
+      "text": "Relax bro, I'm literally too rich to ever go broke!"
+    },
+    {
+      "id": "chad_jail",
+      "text": "Ten words later, police threw him straight into jail.",
+      "hussAfter": true
+    },
+    {
+      "id": "grandma_mart",
+      "text": "At Blox Mart, Grandma politely asked for bananas and lost her house."
+    },
+    {
+      "id": "hero_lockin",
+      "text": "Me? Zero words. Pure silence. I locked in.",
+      "hussAfter": true
+    },
+    {
+      "id": "court_rant",
+      "text": "Chad tried suing me in court and ranted nonstop for twenty seconds."
+    },
+    {
+      "id": "court_verdict",
+      "text": "The judge slammed his hammer. Chad owed fifty thousand and got yeeted!",
+      "hussAfter": true
+    },
+    {
+      "id": "mansion_win",
+      "text": "I won the Silent Billionaire prize. Golden mansion. Golden supercar."
+    },
+    {
+      "id": "untouchable",
+      "text": "Not one single word spoken. Completely untouchable."
+    },
+    {
+      "id": "toe_stub",
+      "text": "Then I stubbed my pinky toe on the solid gold door."
+    },
+    {
+      "id": "bank_zero",
+      "text": "One giant scream later, my bank hit zero.",
+      "hussAfter": true
+    }
+  ]
+}

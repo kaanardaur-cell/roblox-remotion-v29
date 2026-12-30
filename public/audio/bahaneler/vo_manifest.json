@@ -1,0 +1,96 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "duration": 3.5179,
+      "frames": 212,
+      "text": "Bu kasabada herkesin uydurduğu bahaneler anında gerçek oluyor. Ben hariç."
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "duration": 3.6314,
+      "frames": 218,
+      "text": "Komşu Kerem işe gitmemek için yolda dinozor var dedi, sokağa dev T-Rex indi."
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "duration": 3.8579,
+      "frames": 232,
+      "text": "Zeynep Abla misafirden kaçmak için evim uçtu dedi, apartmanı bulutlara çıktı."
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "duration": 3.8038,
+      "frames": 229,
+      "text": "Berber Hüseyin telefonum denize düştü dedi, dükkanın ortasında okyanus açıldı."
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "duration": 3.3726,
+      "frames": 203,
+      "text": "Ben mi? Asla bahane uydurmam. İşim varsa giderim, kilitlenirim."
+    },
+    {
+      "id": "vo_06",
+      "speaker": "narrator",
+      "duration": 4.1941,
+      "frames": 252,
+      "text": "Sıfır yalan, saf dürüstlük. Yağmurda şemsiyesiz yürüyüp tam saatinde çayımı içiyorum."
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "duration": 2.8279,
+      "frames": 170,
+      "text": "Müdüre bile canım istemedi deyip gözümü kırpmadan selam veriyorum."
+    },
+    {
+      "id": "vo_08a",
+      "speaker": "narrator",
+      "duration": 0.5755,
+      "frames": 35,
+      "text": "Kerem güldü:"
+    },
+    {
+      "id": "vo_08b",
+      "speaker": "kerem",
+      "duration": 1.8082,
+      "frames": 109,
+      "text": "Kanka, dürüst yaşayan boşa yorulur!"
+    },
+    {
+      "id": "vo_09",
+      "speaker": "narrator",
+      "duration": 3.6602,
+      "frames": 220,
+      "text": "Sonra Kerem faturadan kaçmak için ben aslında yokum dedi. Anında silindi."
+    },
+    {
+      "id": "vo_10",
+      "speaker": "narrator",
+      "duration": 1.6438,
+      "frames": 99,
+      "text": "Artık kasabanın en dürüst kralıyım."
+    },
+    {
+      "id": "vo_11",
+      "speaker": "narrator",
+      "duration": 3.6306,
+      "frames": 218,
+      "text": "Tamam. Sadece şu sıkıcı toplantıdan kaçmak için bir kere bahane uydurayım."
+    },
+    {
+      "id": "vo_12",
+      "speaker": "narrator",
+      "duration": 3.4197,
+      "frames": 206,
+      "text": "İki saniye sonra turuncu kedi güneş gözlüğü takıp arabamla önümden drift attı."
+    }
+  ],
+  "vo01BenHaricLocalFrame": 174
+}

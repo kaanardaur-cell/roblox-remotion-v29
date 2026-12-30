@@ -1,0 +1,134 @@
+{
+  "fps": 60,
+  "totalFrames": 2803,
+  "totalSec": 46.7167,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/rainbow_town_v3/vo_01.wav",
+      "durationSec": 3.4468,
+      "frames60": 207,
+      "startFrame": 0,
+      "endFrame": 206,
+      "text": "They literally knocked on my door to do my makeup and make me gay\u2014I slammed it shut and said NO!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_02.wav",
+      "durationSec": 1.8392,
+      "frames60": 111,
+      "startFrame": 250,
+      "endFrame": 360,
+      "text": "Because in this town, literally everyone is gay!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_03.wav",
+      "durationSec": 5.9017,
+      "frames60": 355,
+      "startFrame": 361,
+      "endFrame": 715,
+      "text": "First stop Slay Cafe where every single table is packed with gym bros sipping pink iced lattes and rating pop albums before nine A.M.!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_04.wav",
+      "durationSec": 7.0652,
+      "frames60": 424,
+      "startFrame": 759,
+      "endFrame": 1182,
+      "text": "Walk one block down and it is a whole street of gay bars! Rainbow Bar, Disco Lounge, Slay Club\u2014packed with neon lights, velvet ropes, and huge bodyguards at every door!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_05.wav",
+      "durationSec": 5.5972,
+      "frames60": 336,
+      "startFrame": 1269,
+      "endFrame": 1604,
+      "text": "If your outfit does not match, the fashion police pull up in a disco cruiser, spin the mirror ball siren, and upgrade your whole fit right on the sidewalk!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_06.wav",
+      "durationSec": 4.2647,
+      "frames60": 256,
+      "startFrame": 1648,
+      "endFrame": 1903,
+      "text": "Even crossing the street is a full fashion runway with sidewalk judges holding up ten out of ten scorecards!"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town_v3/vo_07.wav",
+      "durationSec": 4.9266,
+      "frames60": 296,
+      "startFrame": 1904,
+      "endFrame": 2199,
+      "text": "Except me! I am still wearing the exact same plain grey hoodie every single day watching the neon bars glow from my window."
+    },
+    {
+      "id": "vo_08",
+      "speaker": "mascot",
+      "file": "audio/rainbow_town_v3/vo_08.wav",
+      "durationSec": 4.2363,
+      "frames60": 255,
+      "startFrame": 2200,
+      "endFrame": 2454,
+      "text": "They came back with free iced coffee for life and VIP entry past every single bodyguard\u2014okay, fine, deal!"
+    },
+    {
+      "id": "vo_09",
+      "speaker": "mascot",
+      "file": "audio/rainbow_town_v3/vo_09.wav",
+      "durationSec": 4.1515,
+      "frames60": 250,
+      "startFrame": 2498,
+      "endFrame": 2747,
+      "text": "Now catch me walking the rainbow runway every Friday night winning Best Dressed while the whole town goes wild!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 208,
+      "endFrame": 249,
+      "afterLine": "vo_01"
+    },
+    {
+      "startFrame": 717,
+      "endFrame": 758,
+      "afterLine": "vo_03"
+    },
+    {
+      "startFrame": 1184,
+      "endFrame": 1225,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1227,
+      "endFrame": 1268,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1606,
+      "endFrame": 1647,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 2456,
+      "endFrame": 2497,
+      "afterLine": "vo_08"
+    },
+    {
+      "startFrame": 2749,
+      "endFrame": 2790,
+      "afterLine": "vo_09"
+    }
+  ]
+}

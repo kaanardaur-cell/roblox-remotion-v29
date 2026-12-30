@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "file": "audio/patrick_town/vo_01.wav",
+    "durationSec": 3.117,
+    "frames60": 188,
+    "text": "In this town, everyone worships a giant rabbit named Patrick!"
+  },
+  {
+    "id": "vo_02",
+    "speaker": "stan",
+    "file": "audio/patrick_town/vo_02.wav",
+    "durationSec": 3.4662,
+    "frames60": 208,
+    "text": "Patrick! Look! Fresh kapustuchka!"
+  },
+  {
+    "id": "vo_03",
+    "speaker": "narrator",
+    "file": "audio/patrick_town/vo_03.wav",
+    "durationSec": 2.315,
+    "frames60": 139,
+    "text": "He ignores the cabbage... until the beat drops!"
+  },
+  {
+    "id": "chant_patrick",
+    "speaker": "hype",
+    "file": "audio/patrick_town/chant_patrick.wav",
+    "durationSec": 0.2457,
+    "frames60": 15,
+    "text": "PATRICK!"
+  },
+  {
+    "id": "chant_du_da",
+    "speaker": "hype",
+    "file": "audio/patrick_town/chant_du_da.wav",
+    "durationSec": 1.2705,
+    "frames60": 77,
+    "text": "DU! DA!"
+  },
+  {
+    "id": "chant_kapustuchka",
+    "speaker": "hype",
+    "file": "audio/patrick_town/chant_kapustuchka.wav",
+    "durationSec": 0.764,
+    "frames60": 46,
+    "text": "KAPUSTUCHKA!"
+  },
+  {
+    "id": "vo_04",
+    "speaker": "narrator",
+    "file": "audio/patrick_town/vo_04.wav",
+    "durationSec": 2.0525,
+    "frames60": 124,
+    "text": "Now the entire town is dancing with Patrick!"
+  },
+  {
+    "id": "vo_05",
+    "speaker": "mascot",
+    "file": "audio/patrick_town/vo_05.wav",
+    "durationSec": 1.7535,
+    "frames60": 106,
+    "text": "In this town, Patrick owns the street!"
+  }
+]

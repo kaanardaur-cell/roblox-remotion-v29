@@ -1,0 +1,115 @@
+{
+  "fps": 60,
+  "totalSec": 29.404,
+  "totalFrames": 1765,
+  "segments": [
+    {
+      "id": "sinan_moralim",
+      "kind": "sinan_3d",
+      "text": "Moralim çok bozuk, konuşmak istemiyorum.",
+      "startSec": 0.0,
+      "endSec": 1.5972,
+      "startFrame": 0,
+      "endFrame": 96
+    },
+    {
+      "id": "vo_01",
+      "kind": "narrator",
+      "text": "Bu kasabada herkes Sinan Engin! Ben hariç.",
+      "startSec": 1.5972,
+      "endSec": 3.4978,
+      "startFrame": 96,
+      "endFrame": 210
+    },
+    {
+      "id": "vo_02",
+      "kind": "narrator",
+      "text": "Sabah sadece günaydın dedim, adam telefonunu çıkardı!",
+      "startSec": 3.4978,
+      "endSec": 5.6796,
+      "startFrame": 210,
+      "endFrame": 341
+    },
+    {
+      "id": "sinan_engellendin",
+      "kind": "sinan_3d",
+      "text": "Hemen engellendin koçum!",
+      "startSec": 5.6796,
+      "endSec": 6.8302,
+      "startFrame": 341,
+      "endFrame": 410
+    },
+    {
+      "id": "vo_03",
+      "kind": "narrator",
+      "text": "Sokakta engellendim! Kaçıp kafeye girdim, garson da Sinan Engin çıktı. Bir kahve istedim, çıldırdı!",
+      "startSec": 6.8302,
+      "endSec": 10.8133,
+      "startFrame": 410,
+      "endFrame": 649
+    },
+    {
+      "id": "sinan_yaziklar",
+      "kind": "sinan_3d",
+      "text": "Ya yazıklar olsun ya! Harbiden sana yazıklar olsun ya!",
+      "startSec": 10.8133,
+      "endSec": 14.0811,
+      "startFrame": 649,
+      "endFrame": 845
+    },
+    {
+      "id": "vo_04",
+      "kind": "narrator",
+      "text": "Kafeden kaçıp karlı meydana çıktım, Belediye Başkanına şikayet ettim. Bana baktı ve...",
+      "startSec": 14.0811,
+      "endSec": 17.1742,
+      "startFrame": 845,
+      "endFrame": 1030
+    },
+    {
+      "id": "sinan_yorumyok",
+      "kind": "sinan_3d",
+      "text": "Yorum yok... Konuşursam çok ağır konuşurum.",
+      "startSec": 17.1742,
+      "endSec": 20.7724,
+      "startFrame": 1030,
+      "endFrame": 1246
+    },
+    {
+      "id": "vo_05",
+      "kind": "narrator",
+      "text": "Dayanamadım, bu kasaba niye böyle diye bağırdım! Bütün Sinan Enginler bana döndü!",
+      "startSec": 20.7724,
+      "endSec": 23.9053,
+      "startFrame": 1246,
+      "endFrame": 1434
+    },
+    {
+      "id": "sinan_kimulan",
+      "kind": "sinan_3d",
+      "text": "Kim ulan bu?!",
+      "startSec": 23.9053,
+      "endSec": 24.4046,
+      "startFrame": 1434,
+      "endFrame": 1464
+    },
+    {
+      "id": "sinan_uyuz",
+      "kind": "sinan_3d",
+      "text": "Evet... sana uyuz oluyorum.",
+      "startSec": 24.4046,
+      "endSec": 25.5176,
+      "startFrame": 1464,
+      "endFrame": 1531
+    },
+    {
+      "id": "vo_06",
+      "kind": "narrator",
+      "text": "Sonunda ben de dayanamadım, Sinan Engin oldum! Sen olsan ilk kimi engellerdin, yoruma yaz!",
+      "startSec": 25.5176,
+      "endSec": 29.2244,
+      "startFrame": 1531,
+      "endFrame": 1753
+    }
+  ]
+}

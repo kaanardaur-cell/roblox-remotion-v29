@@ -1,0 +1,150 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "duration": 3.9939,
+      "frames": 240,
+      "text": "Bu kasabada her ISSS sesi dünyayı yüzlerce yıl geçmişe götürüyor. Ben hariç.",
+      "inlineSfx": [
+        {
+          "kind": "issSingle",
+          "localStartSec": 0.7594,
+          "localStartFrame": 46,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "duration": 3.1766,
+      "frames": 191,
+      "text": "Komşu Mert sıcak kahvesini höpürdetip yanlışlıkla bir ISSS yaptı.",
+      "inlineSfx": [
+        {
+          "kind": "issSingle",
+          "localStartSec": 2.3868,
+          "localStartFrame": 143,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "duration": 4.2893,
+      "frames": 258,
+      "text": "Sokağın ortasında Osmanlı pazarı açıldı, baharatçılar ve kavuklu dedeler etrafımızı sardı.",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "duration": 5.1358,
+      "frames": 309,
+      "text": "Zeynep Teyze çayını üflerken bir ISS ISS daha kaçırdı, mahalle komple Antik Mısır piramitlerine ışınlandı.",
+      "inlineSfx": [
+        {
+          "kind": "issDouble",
+          "localStartSec": 1.5663,
+          "localStartFrame": 94,
+          "durationFrames": 29
+        }
+      ]
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "duration": 4.6558,
+      "frames": 280,
+      "text": "Kerem şov yapmak için üçlü ISS bastı, sokağı dev T-Rexler ve patlayan volkanlar bastı.",
+      "inlineSfx": [
+        {
+          "kind": "issTriple",
+          "localStartSec": 1.3194,
+          "localStartFrame": 79,
+          "durationFrames": 30
+        }
+      ]
+    },
+    {
+      "id": "vo_06",
+      "speaker": "narrator",
+      "duration": 5.8792,
+      "frames": 353,
+      "text": "Ben mi? Ağzımdan tek bir ISSS çıkmaz. Herkes dinozordan kaçarken ben 2026da sessizce çayımı içiyorum.",
+      "inlineSfx": [
+        {
+          "kind": "issSingle",
+          "localStartSec": 1.5088,
+          "localStartFrame": 91,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "vo_07a",
+      "speaker": "narrator",
+      "duration": 0.5656,
+      "frames": 34,
+      "text": "Kerem güldü:",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_07b",
+      "speaker": "kerem",
+      "duration": 2.2372,
+      "frames": 135,
+      "text": "Kanka, geçmişe gitmeden tarih öğrenilmez!",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_08",
+      "speaker": "narrator",
+      "duration": 4.6258,
+      "frames": 278,
+      "text": "Sonra Kerem dev bir üçlü ISSSS patlattı, dünya daha oluşmadan boş uzayda tek başına kaldı.",
+      "inlineSfx": [
+        {
+          "kind": "issTripleHype",
+          "localStartSec": 1.299,
+          "localStartFrame": 78,
+          "durationFrames": 27
+        }
+      ]
+    },
+    {
+      "id": "vo_09",
+      "speaker": "narrator",
+      "duration": 2.2144,
+      "frames": 133,
+      "text": "Artık 2026nın tek ve sessiz kralıyım.",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_10",
+      "speaker": "narrator",
+      "duration": 3.6881,
+      "frames": 222,
+      "text": "Tamam. Sadece şu kaynar çaydan küçük bir yudum alayım, hiç ses çıkarmam.",
+      "inlineSfx": []
+    },
+    {
+      "id": "vo_11",
+      "speaker": "narrator",
+      "duration": 5.8921,
+      "frames": 354,
+      "text": "Ağzımdan yanlışlıkla tek bir ISSS kaçtı. İki saniye sonra Osmanlı pazarında fesli T-Rexe çay satarken buldum kendimi.",
+      "inlineSfx": [
+        {
+          "kind": "issSingle",
+          "localStartSec": 1.3484,
+          "localStartFrame": 81,
+          "durationFrames": 22
+        }
+      ]
+    }
+  ],
+  "vo01BenHaricLocalFrame": 207
+}

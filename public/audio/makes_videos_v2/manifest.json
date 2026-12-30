@@ -1,0 +1,114 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_01.wav",
+    "durationSec": 2.1367,
+    "frames60": 129,
+    "text": "In this town, everyone makes In This Town videos!"
+  },
+  {
+    "id": "vo_02",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_02.wav",
+    "durationSec": 3.2045,
+    "frames60": 193,
+    "text": "Every street is a film set, everyone's getting rich... except me."
+  },
+  {
+    "id": "vo_03",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_03.wav",
+    "durationSec": 4.8041,
+    "frames60": 289,
+    "text": "Dave filmed ten seconds in his bedroom\u2014boom, fifty million views and a marble mansion!"
+  },
+  {
+    "id": "vo_04",
+    "speaker": "dave",
+    "file": "audio/makes_videos_v2/vo_04.wav",
+    "durationSec": 3.3229,
+    "frames60": 200,
+    "text": "Smash subscribe, bro! This gold car paid itself off in five minutes!"
+  },
+  {
+    "id": "vo_05",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_05.wav",
+    "durationSec": 4.4091,
+    "frames60": 265,
+    "text": "Toby filmed his breakfast toast in his kitchen\u2014boom, three luxury mansions before lunch!"
+  },
+  {
+    "id": "vo_06",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_06.wav",
+    "durationSec": 3.644,
+    "frames60": 219,
+    "text": "Even Grandma Rose launched a drone in her living room and retired on a rooftop resort!"
+  },
+  {
+    "id": "vo_07",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_07.wav",
+    "durationSec": 3.0772,
+    "frames60": 185,
+    "text": "Me? I'm honestly so sick of this trend! I refuse to sell out."
+  },
+  {
+    "id": "vo_08",
+    "speaker": "chad",
+    "file": "audio/makes_videos_v2/vo_08.wav",
+    "durationSec": 2.2577,
+    "frames60": 136,
+    "text": "Haha! Enjoy your tiny room, bro!"
+  },
+  {
+    "id": "vo_09",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_09.wav",
+    "durationSec": 3.4155,
+    "frames60": 205,
+    "text": "Okay... I have forty-seven cents and rent is due in ten minutes."
+  },
+  {
+    "id": "vo_10",
+    "speaker": "mascot",
+    "file": "audio/makes_videos_v2/vo_10.wav",
+    "durationSec": 3.1156,
+    "frames60": 187,
+    "text": "Alright, fine! Rent wins. Watch me make ONE video."
+  },
+  {
+    "id": "vo_11",
+    "speaker": "mascot",
+    "file": "audio/makes_videos_v2/vo_11.wav",
+    "durationSec": 4.5994,
+    "frames60": 276,
+    "text": "In this town, everyone makes In This Town videos... except me. Wait\u2014did I just create a paradox?"
+  },
+  {
+    "id": "vo_12",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_12.wav",
+    "durationSec": 4.5224,
+    "frames60": 272,
+    "text": "Two seconds later, I broke the algorithm! One billion views and cash raining everywhere!"
+  },
+  {
+    "id": "vo_13",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_13.wav",
+    "durationSec": 2.5449,
+    "frames60": 153,
+    "text": "Now I own the penthouse, the diamond plaque, and half the town."
+  },
+  {
+    "id": "vo_14",
+    "speaker": "narrator",
+    "file": "audio/makes_videos_v2/vo_14.wav",
+    "durationSec": 2.2631,
+    "frames60": 136,
+    "text": "Still sick of this trend... right after part two tomorrow."
+  }
+]

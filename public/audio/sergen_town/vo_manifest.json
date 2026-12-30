@@ -1,0 +1,115 @@
+{
+  "fps": 60,
+  "totalFrames": 2070,
+  "totalSeconds": 34.5,
+  "durations": {
+    "yapma_balta": 1.82,
+    "vo_01": 3.794708,
+    "vo_02": 3.546375,
+    "vo_03": 2.140208,
+    "vo_04": 3.206167,
+    "vo_05": 4.721333,
+    "vo_06": 3.241375,
+    "vo_07": 3.224208
+  },
+  "scenes": {
+    "s0DenizliHook": {
+      "start": 0,
+      "end": 138
+    },
+    "s1TownIntro": {
+      "start": 138,
+      "end": 384
+    },
+    "s2MascotStepsUp": {
+      "start": 384,
+      "end": 615
+    },
+    "s3YapmaBalta": {
+      "start": 615,
+      "end": 878
+    },
+    "s4MascotGoal": {
+      "start": 878,
+      "end": 1122
+    },
+    "s5SergenDenizli": {
+      "start": 1122,
+      "end": 1495
+    },
+    "s6MascotDenizli": {
+      "start": 1495,
+      "end": 1938
+    },
+    "s7WinkFinale": {
+      "start": 1938,
+      "end": 2070
+    }
+  },
+  "events": {
+    "huss1": {
+      "start": 1082,
+      "end": 1122
+    },
+    "sergenKick": 1415,
+    "huss2": {
+      "start": 1451,
+      "end": 1495
+    },
+    "winkFrame": 1956,
+    "huss3": {
+      "start": 1988,
+      "end": 2028
+    }
+  },
+  "vo": {
+    "vo_01": {
+      "start": 144,
+      "end": 372,
+      "text": "Bu kasabada herkes Sergen Yalçın, bütün mahalle frikik çekiyor. Ben hariç.",
+      "speaker": "narrator"
+    },
+    "vo_02": {
+      "start": 390,
+      "end": 603,
+      "text": "Mahalleli doksana takmaya çalışırken, ben sakin sakin topun başına geçtim.",
+      "speaker": "narrator"
+    },
+    "vo_03": {
+      "start": 621,
+      "end": 749,
+      "text": "Tam vuracaktım ki yan taraftaki Sergen bağırdı:",
+      "speaker": "narrator"
+    },
+    "yapma_balta": {
+      "start": 755,
+      "end": 864,
+      "text": "Yapma balta, yapma! Sen onu yapamazsın!",
+      "speaker": "sergen"
+    },
+    "vo_04": {
+      "start": 884,
+      "end": 1076,
+      "text": "Aldırmadım. Sol ayağımla doksana öyle bir astım ki baraj dondu kaldı.",
+      "speaker": "narrator"
+    },
+    "vo_05": {
+      "start": 1128,
+      "end": 1411,
+      "text": "İyi şut ama sen bir de benim Denizli'ye attığım frikik golünü gör! Top kadrajdan çıkıp geri giriyor!",
+      "speaker": "sergen"
+    },
+    "vo_06": {
+      "start": 1521,
+      "end": 1715,
+      "text": "Artık dayanamadım. Gözlüğü düzelttim, Denizli deplasmanına çıktım!",
+      "speaker": "narrator"
+    },
+    "vo_07": {
+      "start": 1729,
+      "end": 1922,
+      "text": "Kadrajdan çıkarıp doksana çaktım! Bütün Sergenler ayakta alkışladı.",
+      "speaker": "narrator"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "title": "In This Town, Everybody Is Farting Except Me",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, everybody is farting except me.",
+      "sfx": "pop"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "While they rip green clouds in the street, I wear a nose clip and grind.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "toby",
+      "text": "Watch this, bro! Baked beans at the crosswalk, FULL BLAST!",
+      "sfx": "boom"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "marge",
+      "text": "My neighbor Marge even uses a giant megaphone for MAXIMUM volume!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even Mayor Barnaby plays a golden trumpet on stage while blasting clouds into the crowd!",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_4",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "And Grandpa Gus literally turbo-jetpacks over the park every single Tuesday.",
+      "sfx": "chime"
+    },
+    {
+      "id": "grind_1",
+      "scene": "grind",
+      "speaker": "protag",
+      "text": "Pure air, pure grind! Zero distractions, just heavy curls!",
+      "sfx": "thud"
+    },
+    {
+      "id": "grind_2",
+      "scene": "grind",
+      "speaker": "protag",
+      "text": "Every single push-up and barbell rep, I get ten times stronger!",
+      "sfx": "thud"
+    },
+    {
+      "id": "finals_1",
+      "scene": "finals",
+      "speaker": "toby",
+      "text": "HA! You think breathing clean air wins the Summer Finals?!",
+      "sfx": "pop"
+    },
+    {
+      "id": "finals_2",
+      "scene": "finals",
+      "speaker": "narrator",
+      "text": "Everybody laughed until I launched from the free-throw line for a FIFTY TO ZERO dunk!",
+      "sfx": "boom"
+    },
+    {
+      "id": "silence_1",
+      "scene": "silence",
+      "speaker": "protag",
+      "text": "While you were ripping it, I was grinding.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The next night, the whole street smelled suspiciously clean.",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "I peeked through the windows and caught Toby, Marge, and Gus secretly working out!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "burrito_1",
+      "scene": "finale",
+      "speaker": "protag",
+      "text": "Wait, if nobody else is farting, I can finally eat this MEGA BURRITO!",
+      "sfx": "pop"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Two minutes later, my pigeon Sir Coo-a-Lot was breakdancing under a disco ball!",
+      "sfx": "chime"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "He let out ONE tiny squeaker and winked straight at the camera!",
+      "sfx": "finale_swell"
+    }
+  ]
+}

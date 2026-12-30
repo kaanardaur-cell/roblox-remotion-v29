@@ -1,0 +1,148 @@
+{
+  "fps": 60,
+  "durationFrames": 2764,
+  "durationSec": 46.07,
+  "lines": [
+    {
+      "id": "vo_01",
+      "file": "audio/tek_erkek/vo_01.wav",
+      "startFrame": 6,
+      "endFrame": 242,
+      "durationSec": 3.933,
+      "text": "Bu kasabada tek erkek benim... Daha sabah uyanır uyanmaz kasabanın kızları kapımı zorluyor.",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_02",
+      "file": "audio/tek_erkek/vo_02.wav",
+      "startFrame": 254,
+      "endFrame": 569,
+      "durationSec": 5.234,
+      "text": "Dışarı çıktığım an bütün sokak peşime takılıyor; çiçekler, hediyeler, pankartlar... Ama ben kimseye aşık olmam.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_03",
+      "file": "audio/tek_erkek/vo_03.wav",
+      "startFrame": 581,
+      "endFrame": 820,
+      "durationSec": 3.967,
+      "text": "Selin fırının önünde yolumu kesip dev çiçek buketi uzattı, ekmeğimi alıp dümdüz yürüdüm.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_04",
+      "file": "audio/tek_erkek/vo_04.wav",
+      "startFrame": 830,
+      "endFrame": 1074,
+      "durationSec": 4.064,
+      "text": "Defne ve Zeynep meydanda konfeti patlatıp hediye yağdırdı, ben sadece çayımı içip geçtim.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_05",
+      "file": "audio/tek_erkek/vo_05.wav",
+      "startFrame": 1121,
+      "endFrame": 1370,
+      "durationSec": 4.14,
+      "text": "Bütün kasaba peşimde ama kalbim taş gibi... Ta ki sokağın köşesindeki o gotik kızı görene kadar.",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_06",
+      "file": "audio/tek_erkek/vo_06.wav",
+      "startFrame": 1404,
+      "endFrame": 1708,
+      "durationSec": 5.063,
+      "text": "Diğerleri gibi peşimden koşmuyordu bile, tek başına siyah kahvesini içiyordu. Anında aşık oldum.",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_07",
+      "file": "audio/tek_erkek/vo_07.wav",
+      "startFrame": 1720,
+      "endFrame": 2031,
+      "durationSec": 5.169,
+      "text": "Hemen karşısına geçtim, derin bir nefes aldım ve bütün kaslarımı sıkarak efsane hareketimi patlattım:",
+      "speaker": "mascot"
+    },
+    {
+      "id": "vo_08",
+      "file": "audio/tek_erkek/vo_08.wav",
+      "startFrame": 2157,
+      "endFrame": 2398,
+      "durationSec": 4.006,
+      "text": "Üçüncü huss pozunda gotik kızın buzları anında eridi, gözlerinden mor kalpler fışkırdı!",
+      "speaker": "narrator"
+    },
+    {
+      "id": "vo_09",
+      "file": "audio/tek_erkek/vo_09.wav",
+      "startFrame": 2408,
+      "endFrame": 2652,
+      "durationSec": 4.057,
+      "text": "Artık kasabanın geri kalanı şokta izliyor, biz gotik kızla kahvemizi alıp havalıca yürüyoruz.",
+      "speaker": "narrator"
+    }
+  ],
+  "hussHits": [
+    {
+      "frame": 1079,
+      "file": "audio/tek_erkek/huss_058.wav",
+      "duration": 35,
+      "hasBoom": false,
+      "label": "HUSS!"
+    },
+    {
+      "frame": 2037,
+      "file": "audio/tek_erkek/huss_058.wav",
+      "duration": 33,
+      "hasBoom": false,
+      "label": "HUSS!"
+    },
+    {
+      "frame": 2073,
+      "file": "audio/tek_erkek/huss_058.wav",
+      "duration": 33,
+      "hasBoom": false,
+      "label": "HUSS!!"
+    },
+    {
+      "frame": 2109,
+      "file": "audio/tek_erkek/huss_068.wav",
+      "duration": 41,
+      "hasBoom": true,
+      "label": "HUSS!!!"
+    },
+    {
+      "frame": 2706,
+      "file": "audio/tek_erkek/huss_068.wav",
+      "duration": 41,
+      "hasBoom": false,
+      "label": "HUSS!"
+    }
+  ],
+  "markers": {
+    "s1DoorOutsideFrame": 151,
+    "s1End": 254,
+    "noLoveZoomFrame": 505,
+    "s2End": 581,
+    "s3End": 830,
+    "s4End": 1121,
+    "gothSpotFrame": 1312,
+    "recordScratchFrame": 1372,
+    "silenceStartFrame": 1376,
+    "s5End": 1404,
+    "gothHeartFirstFrame": 1664,
+    "s6End": 1720,
+    "tripleHussStart": 2037,
+    "tripleHuss2": 2073,
+    "tripleHuss3": 2109,
+    "s7End": 2157,
+    "s8End": 2408,
+    "s9End": 2664,
+    "winkFrame": 2686,
+    "fadeOutStartFrame": 2736,
+    "totalFrames": 2764
+  }
+}

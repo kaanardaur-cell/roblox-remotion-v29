@@ -1,0 +1,103 @@
+{
+  "fps": 60,
+  "totalFrames": 2077,
+  "totalSeconds": 34.617,
+  "durations": {
+    "vo_01": 4.927792,
+    "vo_02": 3.94425,
+    "vo_03": 3.751292,
+    "vo_04": 3.447667,
+    "vo_05": 3.508542,
+    "vo_06": 2.963958,
+    "vo_07": 3.659833
+  },
+  "scenes": {
+    "s1KeremHook": {
+      "start": 0,
+      "end": 316
+    },
+    "s2TorreiraDive": {
+      "start": 316,
+      "end": 575
+    },
+    "s3BarisSpaceKick": {
+      "start": 575,
+      "end": 822
+    },
+    "s4LukakuBurger": {
+      "start": 822,
+      "end": 1051
+    },
+    "s5MascotResist": {
+      "start": 1051,
+      "end": 1317
+    },
+    "s6MascotToSergen": {
+      "start": 1317,
+      "end": 1843
+    },
+    "s7TripleHussWink": {
+      "start": 1843,
+      "end": 2077
+    }
+  },
+  "events": {
+    "keremMiss": 34,
+    "keremTransform": 74,
+    "mascotCut": 138,
+    "benHaricZoom": 270,
+    "torreiraDive": 370,
+    "torreiraTransform": 438,
+    "barisKick": 621,
+    "barisTransform": 701,
+    "lukakuInflate": 878,
+    "lukakuTransform": 944,
+    "huss1": 1276,
+    "recordScratch": 1317,
+    "mascotKick": 1531,
+    "mascotGoal": 1595,
+    "sergenTransform": 1653,
+    "tripleHuss1": 1843,
+    "tripleHuss2": 1879,
+    "tripleHuss3": 1915,
+    "winkFrame": 1983,
+    "fadeOutStart": 2031
+  },
+  "vo": {
+    "vo_01": {
+      "start": 6,
+      "end": 302,
+      "text": "Biri boş kaleye kaçırıp Kerem Aktürkoğlu'na dönüştü! Bu kasabada herkes futbolcuya dönüşüyor. Ben hariç."
+    },
+    "vo_02": {
+      "start": 322,
+      "end": 559,
+      "text": "Komşu Berk'in omzuna minik bir rüzgar esti, kendini yere atınca anında Torreira'ya dönüştü."
+    },
+    "vo_03": {
+      "start": 581,
+      "end": 806,
+      "text": "Fırıncı Cem topu kaleye değil uzaya vurdu, bir saniyede Barış Alper Yılmaz'a dönüştü."
+    },
+    "vo_04": {
+      "start": 828,
+      "end": 1035,
+      "text": "Bakkal Mahmut üçüncü burgeri yiyip kilo alınca gözümüzün önünde Lukaku'ya dönüştü."
+    },
+    "vo_05": {
+      "start": 1057,
+      "end": 1268,
+      "text": "Ben mi? Hiçbir futbolcuya dönüşmem. Normal halimle sakince kilitlenirim."
+    },
+    "vo_06": {
+      "start": 1343,
+      "end": 1521,
+      "text": "Tamam... Sadece bir kere şu frikiği çekeyim, ne olabilir ki?"
+    },
+    "vo_07": {
+      "start": 1605,
+      "end": 1825,
+      "text": "Doksana astığım an siyah-beyaz ışık patladı, bizzat Sergen Yalçın'a dönüştüm!"
+    }
+  }
+}

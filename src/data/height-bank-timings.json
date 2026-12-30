@@ -1,0 +1,170 @@
+{
+  "rateUsed": "+22%",
+  "chadVoice": "en-US-ChristopherNeural (-8Hz, +6%)",
+  "atempo": 1,
+  "minGapSec": 0.22,
+  "hussPockets": [
+    {
+      "index": 1,
+      "startSec": 15,
+      "endSec": 15.85,
+      "startFrame": 900,
+      "endFrame": 951
+    },
+    {
+      "index": 2,
+      "startSec": 21.6,
+      "endSec": 22.45,
+      "startFrame": 1296,
+      "endFrame": 1347
+    },
+    {
+      "index": 3,
+      "startSec": 28.2,
+      "endSec": 29.05,
+      "startFrame": 1692,
+      "endFrame": 1743
+    },
+    {
+      "index": 4,
+      "startSec": 37.5,
+      "endSec": 38.35,
+      "startFrame": 2250,
+      "endFrame": 2301
+    }
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "text": "In this town, your height equals your bank account.",
+      "file": "audio/height_bank/vo_01.wav",
+      "startSec": 0.2,
+      "endSec": 1.901,
+      "durSec": 1.701,
+      "startFrame": 12,
+      "endFrame": 114,
+      "gapBeforeSec": 0.2
+    },
+    {
+      "id": 2,
+      "text": "Elon-wannabe Chad is taller than the clock tower.",
+      "file": "audio/height_bank/vo_02.wav",
+      "startSec": 3.63,
+      "endSec": 5.661,
+      "durSec": 2.031,
+      "startFrame": 218,
+      "endFrame": 340,
+      "gapBeforeSec": 1.729
+    },
+    {
+      "id": 3,
+      "text": "Grandma Rose won the lottery and got stuck in the clouds.",
+      "file": "audio/height_bank/vo_03.wav",
+      "startSec": 5.881,
+      "endSec": 8.181,
+      "durSec": 2.3,
+      "startFrame": 353,
+      "endFrame": 491,
+      "gapBeforeSec": 0.22
+    },
+    {
+      "id": 4,
+      "text": "And Toby spent his rent on a gaming chair. He's now a bug.",
+      "file": "audio/height_bank/vo_04.wav",
+      "startSec": 8.401,
+      "endSec": 11.06,
+      "durSec": 2.659,
+      "startFrame": 504,
+      "endFrame": 664,
+      "gapBeforeSec": 0.22
+    },
+    {
+      "id": 5,
+      "text": "Me? I'm 0.3 feet tall. Broke. But I lock in.",
+      "file": "audio/height_bank/vo_05.wav",
+      "startSec": 11.28,
+      "endSec": 14.8,
+      "durSec": 3.52,
+      "startFrame": 677,
+      "endFrame": 888,
+      "gapBeforeSec": 0.22
+    },
+    {
+      "id": 6,
+      "text": "Day one: lemonade stand. Plus two dollars.",
+      "file": "audio/height_bank/vo_06.wav",
+      "startSec": 16,
+      "endSec": 18.313,
+      "durSec": 2.313,
+      "startFrame": 960,
+      "endFrame": 1099,
+      "gapBeforeSec": 1.2
+    },
+    {
+      "id": 7,
+      "text": "Day thirty: I sold NFTs of my own shadow.",
+      "file": "audio/height_bank/vo_07.wav",
+      "startSec": 18.8,
+      "endSec": 20.969,
+      "durSec": 2.169,
+      "startFrame": 1128,
+      "endFrame": 1258,
+      "gapBeforeSec": 0.487
+    },
+    {
+      "id": 8,
+      "text": "Chad laughed: Bro, you'll never be taller than me.",
+      "file": "audio/height_bank/vo_08.wav",
+      "startSec": 22.6,
+      "endSec": 25.027,
+      "durSec": 2.427,
+      "startFrame": 1356,
+      "endFrame": 1502,
+      "gapBeforeSec": 1.631
+    },
+    {
+      "id": 9,
+      "text": "Then Chad's crypto crashed. Live. On stream.",
+      "file": "audio/height_bank/vo_09.wav",
+      "startSec": 25.4,
+      "endSec": 27.607,
+      "durSec": 2.207,
+      "startFrame": 1524,
+      "endFrame": 1656,
+      "gapBeforeSec": 0.373
+    },
+    {
+      "id": 10,
+      "text": "Now I'm the tallest man in town.",
+      "file": "audio/height_bank/vo_10.wav",
+      "startSec": 29.2,
+      "endSec": 30.432,
+      "durSec": 1.232,
+      "startFrame": 1752,
+      "endFrame": 1826,
+      "gapBeforeSec": 1.593
+    },
+    {
+      "id": 11,
+      "text": "Okay. One small treat. I earned it.",
+      "file": "audio/height_bank/vo_11.wav",
+      "startSec": 31.631,
+      "endSec": 33.78,
+      "durSec": 2.149,
+      "startFrame": 1898,
+      "endFrame": 2027,
+      "gapBeforeSec": 1.199
+    },
+    {
+      "id": 12,
+      "text": "Two seconds later, I was shorter than the car's keychain.",
+      "file": "audio/height_bank/vo_12.wav",
+      "startSec": 34,
+      "endSec": 36.054,
+      "durSec": 2.054,
+      "startFrame": 2040,
+      "endFrame": 2163,
+      "gapBeforeSec": 0.22
+    }
+  ]
+}

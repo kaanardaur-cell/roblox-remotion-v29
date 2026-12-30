@@ -1,0 +1,126 @@
+{
+  "fps": 60,
+  "totalFrames": 2036,
+  "totalSec": 33.9333,
+  "phonkStartFrame": 708,
+  "phonkEndFrame": 1356,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/gta6_v15/vo_01.wav",
+      "durationSec": 3.4665,
+      "frames60": 208,
+      "startFrame": 0,
+      "endFrame": 207,
+      "text": "I said GTA 6 looks mid and they literally fired a MISSILE at my house\u2014HELP!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/gta6_v15/vo_02.wav",
+      "durationSec": 2.8621,
+      "frames60": 172,
+      "startFrame": 251,
+      "endFrame": 422,
+      "text": "Because in this town, EVERYONE is playing GTA 6\u2014except ME!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/gta6_v15/vo_03.wav",
+      "durationSec": 4.0264,
+      "frames60": 242,
+      "startFrame": 423,
+      "endFrame": 664,
+      "text": "I walked into the game store for Mario Kart\u2014they tackled me straight to the floor and jumped me with controllers!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/gta6_v15/vo_04.wav",
+      "durationSec": 4.7489,
+      "frames60": 285,
+      "startFrame": 708,
+      "endFrame": 992,
+      "text": "Nobody works, nobody sleeps\u2014even my eighty-year-old grandma is running five-star police chases in her living room!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/gta6_v15/vo_05.wav",
+      "durationSec": 3.8964,
+      "frames60": 234,
+      "startFrame": 1036,
+      "endFrame": 1269,
+      "text": "I called the cops for help, and the police pulled up playing GTA 6 on their dashboard yelling why aren't you online?!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/gta6_v15/vo_06.wav",
+      "durationSec": 2.447,
+      "frames60": 147,
+      "startFrame": 1356,
+      "endFrame": 1502,
+      "text": "Fine! I ran home and tried installing it on my ten-year-old laptop\u2014"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "file": "audio/gta6_v15/vo_07.wav",
+      "durationSec": 2.7803,
+      "frames60": 167,
+      "startFrame": 1503,
+      "endFrame": 1669,
+      "text": "and it instantly turned into a jet engine and blasted straight through my roof!"
+    },
+    {
+      "id": "vo_08",
+      "speaker": "mascot",
+      "file": "audio/gta6_v15/vo_08.wav",
+      "durationSec": 4.4502,
+      "frames60": 268,
+      "startFrame": 1713,
+      "endFrame": 1980,
+      "text": "So the whole town bought me a brand new console\u2014five minutes later I quit my job and I'm never going outside again!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 209,
+      "endFrame": 250,
+      "afterLine": "vo_01"
+    },
+    {
+      "startFrame": 666,
+      "endFrame": 707,
+      "afterLine": "vo_03"
+    },
+    {
+      "startFrame": 994,
+      "endFrame": 1035,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1271,
+      "endFrame": 1312,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1314,
+      "endFrame": 1355,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1671,
+      "endFrame": 1712,
+      "afterLine": "vo_07"
+    },
+    {
+      "startFrame": 1982,
+      "endFrame": 2023,
+      "afterLine": "vo_08"
+    }
+  ]
+}

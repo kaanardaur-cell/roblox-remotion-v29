@@ -1,0 +1,87 @@
+{
+  "fps": 60,
+  "totalFrames": 1574,
+  "totalSec": 26.2333,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "file": "audio/horror_town/vo_01.wav",
+      "durationSec": 2.2171,
+      "frames60": 134,
+      "text": "In this town, everyone is a horror movie character!",
+      "startFrame": 0,
+      "endFrame": 133
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/horror_town/vo_02.wav",
+      "durationSec": 3.3142,
+      "frames60": 199,
+      "text": "That's Timmy down by the storm drain\u2014he won't stop handing out red balloons to the mailman.",
+      "startFrame": 136,
+      "endFrame": 334
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/horror_town/vo_03.wav",
+      "durationSec": 4.8898,
+      "frames60": 294,
+      "text": "At the corner store, the haunted doll is arguing over coupons while a vampire buys garlic-free smoothies.",
+      "startFrame": 337,
+      "endFrame": 630
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/horror_town/vo_04.wav",
+      "durationSec": 4.1693,
+      "frames60": 251,
+      "text": "My neighbor in the hockey mask borrows sugar at midnight, and the guy in the black cloak runs the HOA.",
+      "startFrame": 633,
+      "endFrame": 883
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/horror_town/vo_05.wav",
+      "durationSec": 0.3772,
+      "frames60": 23,
+      "text": "Except me.",
+      "startFrame": 886,
+      "endFrame": 908
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/horror_town/vo_06.wav",
+      "durationSec": 1.928,
+      "frames60": 116,
+      "text": "I'm literally just a normal guy trying to relax.",
+      "startFrame": 915,
+      "endFrame": 1030
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/horror_town/vo_07.wav",
+      "durationSec": 3.7373,
+      "frames60": 225,
+      "text": "Every night they kick my door down trying to scare me... until I tell them I just mopped the floor.",
+      "startFrame": 1033,
+      "endFrame": 1257
+    },
+    {
+      "id": "vo_08",
+      "speaker": "mascot",
+      "file": "audio/horror_town/vo_08.wav",
+      "durationSec": 5.153,
+      "frames60": 310,
+      "text": "Suddenly they're taking their boots off and whispering sorry. Turns out even monsters fear a freshly mopped floor.",
+      "startFrame": 1260,
+      "endFrame": 1569
+    }
+  ]
+}

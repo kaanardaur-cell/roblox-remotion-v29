@@ -1,0 +1,135 @@
+{
+  "fps": 60,
+  "totalSec": 32.881,
+  "totalFrames": 1973,
+  "cuts": {
+    "s1cTownIntro": 6.923,
+    "s2aCanStreet": 9.49,
+    "s2bOkanimBench": 12.093,
+    "s3aMahmutStreet": 14.101,
+    "s3bParanoid": 18.436,
+    "s3bPoint": 20.696,
+    "s3cInnocentCut": 23.046,
+    "s4aHeroHuss": 24.716,
+    "heroNotif": 29.358,
+    "s4bFinalOkanim": 30.208
+  },
+  "hussHits": [
+    {
+      "frame": 1620,
+      "sec": 27.008,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 42,
+      "hasBoom": false,
+      "label": "HUSS!"
+    },
+    {
+      "frame": 1665,
+      "sec": 27.758,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 42,
+      "hasBoom": false,
+      "label": "HUSS!!"
+    },
+    {
+      "frame": 1710,
+      "sec": 28.508,
+      "file": "audio/gs_town/huss_068.wav",
+      "duration": 44,
+      "hasBoom": true,
+      "label": "HUSS!!!"
+    }
+  ],
+  "lines": [
+    {
+      "id": "meme_kanimiz_full",
+      "file": "audio/herkes_meme/meme_kanimiz_full.wav",
+      "speaker": "kanimiz",
+      "caption": "KANIMIZ DONDU! KANIMIZ DONDU!",
+      "startSec": 0.0,
+      "endSec": 6.873,
+      "startFrame": 0,
+      "endFrame": 412
+    },
+    {
+      "id": "line_02_bu_kasabada",
+      "file": "audio/herkes_meme/line_02_bu_kasabada.wav",
+      "speaker": "narrator",
+      "caption": "Bu kasabada herkes bir anda MEME'e dönüşüyor!",
+      "startSec": 7.033,
+      "endSec": 9.35,
+      "startFrame": 422,
+      "endFrame": 561
+    },
+    {
+      "id": "line_03_can_mesaj",
+      "file": "audio/herkes_meme/line_03_can_mesaj.wav",
+      "speaker": "narrator",
+      "caption": "Gece 03:14'te eski sevgilisi Can'a mesaj attı...",
+      "startSec": 9.57,
+      "endSec": 11.873,
+      "startFrame": 574,
+      "endFrame": 712
+    },
+    {
+      "id": "line_04_gec_oldu_okanim",
+      "file": "audio/herkes_meme/line_04_gec_oldu_okanim.wav",
+      "speaker": "can",
+      "caption": "Geç oldu Okanım...",
+      "startSec": 12.293,
+      "endSec": 13.881,
+      "startFrame": 738,
+      "endFrame": 833
+    },
+    {
+      "id": "line_05_mahmut_intro",
+      "file": "audio/herkes_meme/line_05_mahmut_intro.wav",
+      "speaker": "narrator",
+      "caption": "Karşısından iki kişi gelince saldıracaklarını sanan Mahmut da meme'e dönüştü!",
+      "startSec": 14.181,
+      "endSec": 18.276,
+      "startFrame": 851,
+      "endFrame": 1097
+    },
+    {
+      "id": "meme_deli_mi_oluyom",
+      "file": "audio/herkes_meme/meme_deli_mi_oluyom.wav",
+      "speaker": "mahmut",
+      "caption": "Deli mi oluyom lan yoksa ben?!",
+      "startSec": 18.556,
+      "endSec": 20.616,
+      "startFrame": 1113,
+      "endFrame": 1237
+    },
+    {
+      "id": "meme_tezgah_kurmasin",
+      "file": "audio/herkes_meme/meme_tezgah_kurmasin.wav",
+      "speaker": "mahmut",
+      "caption": "Lan kardeş bunlar tezgah kurmasın bizi düşürmek için!",
+      "startSec": 20.796,
+      "endSec": 24.496,
+      "startFrame": 1248,
+      "endFrame": 1470
+    },
+    {
+      "id": "line_06_hero_normal",
+      "file": "audio/herkes_meme/line_06_hero_normal.wav",
+      "speaker": "hero",
+      "caption": "Dedim ki bu kasabada tek normal benim!",
+      "startSec": 24.836,
+      "endSec": 26.828,
+      "startFrame": 1490,
+      "endFrame": 1610
+    },
+    {
+      "id": "line_07_final_okanim",
+      "file": "audio/herkes_meme/line_07_final_okanim.wav",
+      "speaker": "hero",
+      "caption": "...Geç oldu Okanım.",
+      "startSec": 30.528,
+      "endSec": 32.131,
+      "startFrame": 1832,
+      "endFrame": 1928
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "fps": 60,
+  "totalFrames": 2026,
+  "totalSec": 33.7667,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/marry_me_v14/vo_01.wav",
+      "durationSec": 2.5971,
+      "frames60": 156,
+      "startFrame": 0,
+      "endFrame": 155,
+      "text": "Right now every single girl in this entire town is chasing me\u2014HELP!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/marry_me_v14/vo_02.wav",
+      "durationSec": 1.8151,
+      "frames60": 109,
+      "startFrame": 199,
+      "endFrame": 307,
+      "text": "Because in this town, everyone is trying to marry me!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/marry_me_v14/vo_03.wav",
+      "durationSec": 4.2367,
+      "frames60": 255,
+      "startFrame": 308,
+      "endFrame": 562,
+      "text": "I literally walked out to buy bread and the cashier vaulted the counter with a diamond ring while five brides rushed the door!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/marry_me_v14/vo_04.wav",
+      "durationSec": 4.0102,
+      "frames60": 241,
+      "startFrame": 606,
+      "endFrame": 846,
+      "text": "No matter which street I turn down, girls in wedding dresses jump out of every front yard yelling put a ring on it!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/marry_me_v14/vo_05.wav",
+      "durationSec": 4.8351,
+      "frames60": 291,
+      "startFrame": 890,
+      "endFrame": 1180,
+      "text": "The town jeweler ran out of rings and even the wedding officiant is chasing me down the boulevard in a decorated wedding car!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/marry_me_v14/vo_06.wav",
+      "durationSec": 2.7698,
+      "frames60": 167,
+      "startFrame": 1267,
+      "endFrame": 1433,
+      "text": "I finally sprinted inside my house, locked the door, and thought I was safe\u2014"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "narrator",
+      "file": "audio/marry_me_v14/vo_07.wav",
+      "durationSec": 4.8396,
+      "frames60": 291,
+      "startFrame": 1434,
+      "endFrame": 1724,
+      "text": "until the richest girl in town pulled up with keys to a five-story mansion and a solid gold sports car saying just say yes!"
+    },
+    {
+      "id": "vo_08",
+      "speaker": "mascot",
+      "file": "audio/marry_me_v14/vo_08.wav",
+      "durationSec": 3.3712,
+      "frames60": 203,
+      "startFrame": 1768,
+      "endFrame": 1970,
+      "text": "Five minutes later I put the tuxedo on\u2014turns out getting married is actually not that bad!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 157,
+      "endFrame": 198,
+      "afterLine": "vo_01"
+    },
+    {
+      "startFrame": 564,
+      "endFrame": 605,
+      "afterLine": "vo_03"
+    },
+    {
+      "startFrame": 848,
+      "endFrame": 889,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1182,
+      "endFrame": 1223,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1225,
+      "endFrame": 1266,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1726,
+      "endFrame": 1767,
+      "afterLine": "vo_07"
+    },
+    {
+      "startFrame": 1972,
+      "endFrame": 2013,
+      "afterLine": "vo_08"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "fps": 60,
+  "totalFrames": 2513,
+  "totalSec": 41.8833,
+  "phonkStartFrame": -1,
+  "phonkEndFrame": -1,
+  "siuuuEvents": [
+    {
+      "startFrame": 2165,
+      "endFrame": 2277,
+      "label": "finale_siuuu"
+    }
+  ],
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/messi_vs_ronaldo_v16/vo_01.wav",
+      "durationSec": 4.0459,
+      "frames60": 243,
+      "startFrame": 0,
+      "endFrame": 242,
+      "text": "Like if you're Team Messi, follow if you're Team Ronaldo\u2014because THIS town is about to start a WAR!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/messi_vs_ronaldo_v16/vo_02.wav",
+      "durationSec": 4.3114,
+      "frames60": 259,
+      "startFrame": 288,
+      "endFrame": 546,
+      "text": "Because in this town, EVERYONE is either a Messi fan or a Ronaldo fan\u2014and they NEVER stop fighting!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/messi_vs_ronaldo_v16/vo_03.wav",
+      "durationSec": 5.5098,
+      "frames60": 331,
+      "startFrame": 547,
+      "endFrame": 877,
+      "text": "I walked into the barber shop and the Ronaldo barber threw a soccer ball at a Messi fan's head while six guys brawled with golden trophies!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/messi_vs_ronaldo_v16/vo_04.wav",
+      "durationSec": 7.2722,
+      "frames60": 437,
+      "startFrame": 923,
+      "endFrame": 1359,
+      "text": "Half the street built a giant Messi World Cup statue, the other half built a giant Ronaldo statue, and now even the grandmas are throwing hands!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/messi_vs_ronaldo_v16/vo_05.wav",
+      "durationSec": 6.2349,
+      "frames60": 375,
+      "startFrame": 1405,
+      "endFrame": 1779,
+      "text": "Even the stadium turned into WWE\u2014the referee tried giving EVERYONE a red card and got dropkicked by BOTH teams at the exact same time!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/messi_vs_ronaldo_v16/vo_06.wav",
+      "durationSec": 4.8437,
+      "frames60": 291,
+      "startFrame": 1870,
+      "endFrame": 2160,
+      "text": "Everyone asked me who's the real GOAT\u2014I just hit ONE celebration and watched the whole town destroy itself!"
+    },
+    {
+      "id": "siuuu_final",
+      "speaker": "mascot",
+      "file": "audio/messi_vs_ronaldo_v16/siuuu_clean.wav",
+      "durationSec": 1.8773,
+      "frames60": 113,
+      "startFrame": 2165,
+      "endFrame": 2277,
+      "text": "SIIIUUU!!"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/messi_vs_ronaldo_v16/vo_07.wav",
+      "durationSec": 2.7063,
+      "frames60": 163,
+      "startFrame": 2287,
+      "endFrame": 2449,
+      "text": "Like for Messi, follow for Ronaldo\u2014let's see who wins the war!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 245,
+      "endFrame": 286,
+      "afterLine": "vo_01"
+    },
+    {
+      "startFrame": 880,
+      "endFrame": 921,
+      "afterLine": "vo_03"
+    },
+    {
+      "startFrame": 1362,
+      "endFrame": 1403,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1782,
+      "endFrame": 1823,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1827,
+      "endFrame": 1868,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 2452,
+      "endFrame": 2493,
+      "afterLine": "vo_07"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "fps": 60,
+  "totalFrames": 2256,
+  "totalSec": 37.6,
+  "phonkStartFrame": 947,
+  "phonkEndFrame": 1651,
+  "siuuuEvents": [
+    {
+      "startFrame": 0,
+      "endFrame": 112,
+      "label": "opening"
+    },
+    {
+      "startFrame": 1876,
+      "endFrame": 1988,
+      "label": "stadium_climax"
+    }
+  ],
+  "lines": [
+    {
+      "id": "siuuu_00",
+      "speaker": "mascot",
+      "file": "audio/messi_town_v16/siuuu_punch.wav",
+      "durationSec": 1.8773,
+      "frames60": 113,
+      "startFrame": 0,
+      "endFrame": 112,
+      "text": "SIIIUUU!!"
+    },
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/messi_town_v16/vo_01.wav",
+      "durationSec": 4.7348,
+      "frames60": 285,
+      "startFrame": 125,
+      "endFrame": 409,
+      "text": "I hit ONE Ronaldo celebration in the town square and now the ENTIRE town is attacking me\u2014HELP!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/messi_town_v16/vo_02.wav",
+      "durationSec": 2.5035,
+      "frames60": 151,
+      "startFrame": 453,
+      "endFrame": 603,
+      "text": "Because in this town, EVERYONE is a Messi fan\u2014except ME!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/messi_town_v16/vo_03.wav",
+      "durationSec": 4.9977,
+      "frames60": 300,
+      "startFrame": 604,
+      "endFrame": 903,
+      "text": "I went to the barber for a normal fade\u2014he shaved number TEN into my head and five fans jumped me with golden trophies!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/messi_town_v16/vo_04.wav",
+      "durationSec": 5.0825,
+      "frames60": 305,
+      "startFrame": 947,
+      "endFrame": 1251,
+      "text": "Every house is sky blue and white, and the mayor built a fifty-foot golden World Cup statue right in the road!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/messi_town_v16/vo_05.wav",
+      "durationSec": 4.4963,
+      "frames60": 270,
+      "startFrame": 1295,
+      "endFrame": 1564,
+      "text": "They dragged me to the stadium and said if I mention Ronaldo one more time, I'm getting red-carded out of the country!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/messi_town_v16/vo_06.wav",
+      "durationSec": 3.7047,
+      "frames60": 223,
+      "startFrame": 1651,
+      "endFrame": 1873,
+      "text": "So I looked the whole stadium dead in the eyes, jumped in the air, and hit ONE MORE\u2014"
+    },
+    {
+      "id": "siuuu_02",
+      "speaker": "mascot",
+      "file": "audio/messi_town_v16/siuuu_punch.wav",
+      "durationSec": 1.8773,
+      "frames60": 113,
+      "startFrame": 1876,
+      "endFrame": 1988,
+      "text": "SIIIUUU!!"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/messi_town_v16/vo_07.wav",
+      "durationSec": 3.3699,
+      "frames60": 203,
+      "startFrame": 1992,
+      "endFrame": 2194,
+      "text": "Now I'm getting jumped\u2014comment if you're Team Ronaldo, subscribe if you're Team Messi!"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 411,
+      "endFrame": 452,
+      "afterLine": "vo_01"
+    },
+    {
+      "startFrame": 905,
+      "endFrame": 946,
+      "afterLine": "vo_03"
+    },
+    {
+      "startFrame": 1253,
+      "endFrame": 1294,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1566,
+      "endFrame": 1607,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 1609,
+      "endFrame": 1650,
+      "afterLine": "vo_05"
+    },
+    {
+      "startFrame": 2196,
+      "endFrame": 2237,
+      "afterLine": "vo_07"
+    }
+  ]
+}

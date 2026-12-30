@@ -1,0 +1,50 @@
+[
+  {
+    "id": "vo_01",
+    "speaker": "narrator",
+    "file": "audio/trabzon_v20/vo_01.wav",
+    "durationSec": 3.6105,
+    "frames60": 217,
+    "text": "Bu kasabada herkes Trabzonsporlu! Ben de şakasına..."
+  },
+  {
+    "id": "vo_02",
+    "speaker": "mascot",
+    "file": "audio/trabzon_v20/vo_02.wav",
+    "durationSec": 1.5134,
+    "frames60": 91,
+    "text": "2011 şampiyonu Fener dedim!"
+  },
+  {
+    "id": "vo_03",
+    "speaker": "ts_leader",
+    "file": "audio/trabzon_v20/vo_03.wav",
+    "durationSec": 2.6231,
+    "frames60": 158,
+    "text": "NE DEDİN LAN SEN?! YAKALAYIN ŞUNU!"
+  },
+  {
+    "id": "vo_04",
+    "speaker": "narrator",
+    "file": "audio/trabzon_v20/vo_04.wav",
+    "durationSec": 4.5179,
+    "frames60": 272,
+    "text": "Bütün kasaba üzerime saldırdı! Yetmedi... bir anda Muhammed Salah'a dönüştüler!"
+  },
+  {
+    "id": "vo_05",
+    "speaker": "narrator",
+    "file": "audio/trabzon_v20/vo_05.wav",
+    "durationSec": 4.7188,
+    "frames60": 284,
+    "text": "BİR! İKİ! ÜÇ! Galatasaray'a üç tane salladılar!"
+  },
+  {
+    "id": "vo_06",
+    "speaker": "mascot",
+    "file": "audio/trabzon_v20/vo_06.wav",
+    "durationSec": 3.6488,
+    "frames60": 219,
+    "text": "Şimdi de kemençe çalıp üzerime saldırıyorlar! YARDIM EDİN!"
+  }
+]

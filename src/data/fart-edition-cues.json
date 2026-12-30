@@ -1,0 +1,1097 @@
+﻿{
+    "fps":  30,
+    "sampleRate":  24000,
+    "durationInSeconds":  42.041,
+    "durationInFrames":  1262,
+    "voice":  "system_helium_1.25",
+    "baseSpeed":  1.02,
+    "pitchSpeedFactor":  1.25,
+    "beatTimings":  [
+                        {
+                            "id":  "hook_1",
+                            "scene":  "hook",
+                            "speaker":  "narrator",
+                            "text":  "In this town, everybody is farting except me.",
+                            "startFrame":  5,
+                            "endFrame":  59,
+                            "startSec":  0.16,
+                            "endSec":  1.981
+                        },
+                        {
+                            "id":  "hook_2",
+                            "scene":  "hook",
+                            "speaker":  "narrator",
+                            "text":  "While they rip green clouds in the street, I wear a nose clip and grind.",
+                            "startFrame":  62,
+                            "endFrame":  138,
+                            "startSec":  2.056,
+                            "endSec":  4.605
+                        },
+                        {
+                            "id":  "world_1",
+                            "scene":  "world",
+                            "speaker":  "toby",
+                            "text":  "Watch this, bro! Baked beans at the crosswalk, FULL BLAST!",
+                            "startFrame":  140,
+                            "endFrame":  205,
+                            "startSec":  4.68,
+                            "endSec":  6.841
+                        },
+                        {
+                            "id":  "world_2",
+                            "scene":  "world",
+                            "speaker":  "marge",
+                            "text":  "My neighbor Marge even uses a giant megaphone for MAXIMUM volume!",
+                            "startFrame":  207,
+                            "endFrame":  293,
+                            "startSec":  6.916,
+                            "endSec":  9.751
+                        },
+                        {
+                            "id":  "world_3",
+                            "scene":  "world",
+                            "speaker":  "narrator",
+                            "text":  "Even Mayor Barnaby plays a golden trumpet on stage while blasting clouds into the crowd!",
+                            "startFrame":  295,
+                            "endFrame":  398,
+                            "startSec":  9.826,
+                            "endSec":  13.251
+                        },
+                        {
+                            "id":  "world_4",
+                            "scene":  "world",
+                            "speaker":  "narrator",
+                            "text":  "And Grandpa Gus literally turbo-jetpacks over the park every single Tuesday.",
+                            "startFrame":  400,
+                            "endFrame":  488,
+                            "startSec":  13.326,
+                            "endSec":  16.257
+                        },
+                        {
+                            "id":  "grind_1",
+                            "scene":  "grind",
+                            "speaker":  "protag",
+                            "text":  "Pure air, pure grind! Zero distractions, just heavy curls!",
+                            "startFrame":  490,
+                            "endFrame":  572,
+                            "startSec":  16.332,
+                            "endSec":  19.056
+                        },
+                        {
+                            "id":  "grind_2",
+                            "scene":  "grind",
+                            "speaker":  "protag",
+                            "text":  "Every single push-up and barbell rep, I get ten times stronger!",
+                            "startFrame":  574,
+                            "endFrame":  651,
+                            "startSec":  19.131,
+                            "endSec":  21.7
+                        },
+                        {
+                            "id":  "finals_1",
+                            "scene":  "finals",
+                            "speaker":  "toby",
+                            "text":  "HA! You think breathing clean air wins the Summer Finals?!",
+                            "startFrame":  653,
+                            "endFrame":  715,
+                            "startSec":  21.775,
+                            "endSec":  23.821
+                        },
+                        {
+                            "id":  "finals_2",
+                            "scene":  "finals",
+                            "speaker":  "narrator",
+                            "text":  "Everybody laughed until I launched from the free-throw line for a FIFTY TO ZERO dunk!",
+                            "startFrame":  717,
+                            "endFrame":  804,
+                            "startSec":  23.896,
+                            "endSec":  26.805
+                        },
+                        {
+                            "id":  "silence_1",
+                            "scene":  "silence",
+                            "speaker":  "protag",
+                            "text":  "While you were ripping it, I was grinding.",
+                            "startFrame":  806,
+                            "endFrame":  850,
+                            "startSec":  26.88,
+                            "endSec":  28.329
+                        },
+                        {
+                            "id":  "twist_1",
+                            "scene":  "twist",
+                            "speaker":  "narrator",
+                            "text":  "The next night, the whole street smelled suspiciously clean.",
+                            "startFrame":  852,
+                            "endFrame":  915,
+                            "startSec":  28.404,
+                            "endSec":  30.491
+                        },
+                        {
+                            "id":  "twist_2",
+                            "scene":  "twist",
+                            "speaker":  "narrator",
+                            "text":  "I peeked through the windows and caught Toby, Marge, and Gus secretly working out!",
+                            "startFrame":  917,
+                            "endFrame":  1004,
+                            "startSec":  30.566,
+                            "endSec":  33.456
+                        },
+                        {
+                            "id":  "burrito_1",
+                            "scene":  "finale",
+                            "speaker":  "protag",
+                            "text":  "Wait, if nobody else is farting, I can finally eat this MEGA BURRITO!",
+                            "startFrame":  1006,
+                            "endFrame":  1084,
+                            "startSec":  33.531,
+                            "endSec":  36.118
+                        },
+                        {
+                            "id":  "finale_1",
+                            "scene":  "finale",
+                            "speaker":  "narrator",
+                            "text":  "Two minutes later, my pigeon Sir Coo-a-Lot was breakdancing under a disco ball!",
+                            "startFrame":  1086,
+                            "endFrame":  1178,
+                            "startSec":  36.193,
+                            "endSec":  39.261
+                        },
+                        {
+                            "id":  "finale_2",
+                            "scene":  "finale",
+                            "speaker":  "narrator",
+                            "text":  "He let out ONE tiny squeaker and winked straight at the camera!",
+                            "startFrame":  1180,
+                            "endFrame":  1245,
+                            "startSec":  39.336,
+                            "endSec":  41.516
+                        }
+                    ],
+    "captions":  [
+                     {
+                         "text":  "In",
+                         "startFrame":  5,
+                         "endFrame":  13,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "this",
+                         "startFrame":  13,
+                         "endFrame":  20,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "town,",
+                         "startFrame":  20,
+                         "endFrame":  28,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "everybody",
+                         "startFrame":  28,
+                         "endFrame":  36,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "is farting",
+                         "startFrame":  36,
+                         "endFrame":  44,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "except",
+                         "startFrame":  44,
+                         "endFrame":  52,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "me.",
+                         "startFrame":  52,
+                         "endFrame":  59,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "While",
+                         "startFrame":  62,
+                         "endFrame":  68,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "they",
+                         "startFrame":  68,
+                         "endFrame":  74,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "rip",
+                         "startFrame":  74,
+                         "endFrame":  81,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "green",
+                         "startFrame":  81,
+                         "endFrame":  87,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "clouds",
+                         "startFrame":  87,
+                         "endFrame":  94,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "in the",
+                         "startFrame":  94,
+                         "endFrame":  100,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "street,",
+                         "startFrame":  100,
+                         "endFrame":  106,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  106,
+                         "endFrame":  113,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "wear",
+                         "startFrame":  113,
+                         "endFrame":  119,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "a nose",
+                         "startFrame":  119,
+                         "endFrame":  125,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "clip",
+                         "startFrame":  125,
+                         "endFrame":  132,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "and grind.",
+                         "startFrame":  132,
+                         "endFrame":  138,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Watch",
+                         "startFrame":  140,
+                         "endFrame":  148,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "this,",
+                         "startFrame":  148,
+                         "endFrame":  155,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "bro!",
+                         "startFrame":  155,
+                         "endFrame":  162,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "Baked",
+                         "startFrame":  162,
+                         "endFrame":  169,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "beans",
+                         "startFrame":  169,
+                         "endFrame":  176,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "at the",
+                         "startFrame":  176,
+                         "endFrame":  184,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "crosswalk,",
+                         "startFrame":  184,
+                         "endFrame":  191,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "FULL",
+                         "startFrame":  191,
+                         "endFrame":  198,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "BLAST!",
+                         "startFrame":  198,
+                         "endFrame":  205,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "My neighbor",
+                         "startFrame":  207,
+                         "endFrame":  217,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "Marge",
+                         "startFrame":  217,
+                         "endFrame":  226,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "even",
+                         "startFrame":  226,
+                         "endFrame":  236,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "uses",
+                         "startFrame":  236,
+                         "endFrame":  245,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "a giant",
+                         "startFrame":  245,
+                         "endFrame":  255,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "megaphone",
+                         "startFrame":  255,
+                         "endFrame":  264,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "for",
+                         "startFrame":  264,
+                         "endFrame":  274,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "MAXIMUM",
+                         "startFrame":  274,
+                         "endFrame":  283,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "volume!",
+                         "startFrame":  283,
+                         "endFrame":  293,
+                         "speaker":  "marge"
+                     },
+                     {
+                         "text":  "Even",
+                         "startFrame":  295,
+                         "endFrame":  303,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Mayor",
+                         "startFrame":  303,
+                         "endFrame":  312,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Barnaby",
+                         "startFrame":  312,
+                         "endFrame":  320,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "plays",
+                         "startFrame":  320,
+                         "endFrame":  329,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "a golden",
+                         "startFrame":  329,
+                         "endFrame":  338,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "trumpet",
+                         "startFrame":  338,
+                         "endFrame":  346,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "on stage",
+                         "startFrame":  346,
+                         "endFrame":  355,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "while",
+                         "startFrame":  355,
+                         "endFrame":  363,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "blasting",
+                         "startFrame":  363,
+                         "endFrame":  372,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "clouds",
+                         "startFrame":  372,
+                         "endFrame":  380,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "into",
+                         "startFrame":  380,
+                         "endFrame":  389,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "the crowd!",
+                         "startFrame":  389,
+                         "endFrame":  398,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "And Grandpa",
+                         "startFrame":  400,
+                         "endFrame":  410,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Gus",
+                         "startFrame":  410,
+                         "endFrame":  419,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "literally",
+                         "startFrame":  419,
+                         "endFrame":  429,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "turbo-jetpacks",
+                         "startFrame":  429,
+                         "endFrame":  439,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "over",
+                         "startFrame":  439,
+                         "endFrame":  449,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "the park",
+                         "startFrame":  449,
+                         "endFrame":  458,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "every",
+                         "startFrame":  458,
+                         "endFrame":  468,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "single",
+                         "startFrame":  468,
+                         "endFrame":  478,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Tuesday.",
+                         "startFrame":  478,
+                         "endFrame":  488,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Pure",
+                         "startFrame":  490,
+                         "endFrame":  499,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "air,",
+                         "startFrame":  499,
+                         "endFrame":  508,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "pure",
+                         "startFrame":  508,
+                         "endFrame":  517,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "grind!",
+                         "startFrame":  517,
+                         "endFrame":  526,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "Zero",
+                         "startFrame":  526,
+                         "endFrame":  535,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "distractions,",
+                         "startFrame":  535,
+                         "endFrame":  544,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "just",
+                         "startFrame":  544,
+                         "endFrame":  554,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "heavy",
+                         "startFrame":  554,
+                         "endFrame":  563,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "curls!",
+                         "startFrame":  563,
+                         "endFrame":  572,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "Every",
+                         "startFrame":  574,
+                         "endFrame":  582,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "single",
+                         "startFrame":  582,
+                         "endFrame":  589,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "push-up",
+                         "startFrame":  589,
+                         "endFrame":  597,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "and barbell",
+                         "startFrame":  597,
+                         "endFrame":  605,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "rep,",
+                         "startFrame":  605,
+                         "endFrame":  612,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  612,
+                         "endFrame":  620,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "get",
+                         "startFrame":  620,
+                         "endFrame":  628,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "ten",
+                         "startFrame":  628,
+                         "endFrame":  636,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "times",
+                         "startFrame":  636,
+                         "endFrame":  643,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "stronger!",
+                         "startFrame":  643,
+                         "endFrame":  651,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "HA!",
+                         "startFrame":  653,
+                         "endFrame":  660,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "You",
+                         "startFrame":  660,
+                         "endFrame":  667,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "think",
+                         "startFrame":  667,
+                         "endFrame":  674,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "breathing",
+                         "startFrame":  674,
+                         "endFrame":  681,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "clean",
+                         "startFrame":  681,
+                         "endFrame":  687,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "air",
+                         "startFrame":  687,
+                         "endFrame":  694,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "wins",
+                         "startFrame":  694,
+                         "endFrame":  701,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "the Summer",
+                         "startFrame":  701,
+                         "endFrame":  708,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "Finals?!",
+                         "startFrame":  708,
+                         "endFrame":  715,
+                         "speaker":  "toby"
+                     },
+                     {
+                         "text":  "Everybody",
+                         "startFrame":  717,
+                         "endFrame":  724,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "laughed",
+                         "startFrame":  724,
+                         "endFrame":  730,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "until",
+                         "startFrame":  730,
+                         "endFrame":  737,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  737,
+                         "endFrame":  744,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "launched",
+                         "startFrame":  744,
+                         "endFrame":  750,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "from",
+                         "startFrame":  750,
+                         "endFrame":  757,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "the free-throw",
+                         "startFrame":  757,
+                         "endFrame":  764,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "line",
+                         "startFrame":  764,
+                         "endFrame":  771,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "for a",
+                         "startFrame":  771,
+                         "endFrame":  777,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "FIFTY",
+                         "startFrame":  777,
+                         "endFrame":  784,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "TO",
+                         "startFrame":  784,
+                         "endFrame":  791,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "ZERO",
+                         "startFrame":  791,
+                         "endFrame":  797,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "dunk!",
+                         "startFrame":  797,
+                         "endFrame":  804,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "While",
+                         "startFrame":  806,
+                         "endFrame":  814,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "you",
+                         "startFrame":  814,
+                         "endFrame":  821,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "were ripping",
+                         "startFrame":  821,
+                         "endFrame":  828,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "it,",
+                         "startFrame":  828,
+                         "endFrame":  835,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  835,
+                         "endFrame":  843,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "was grinding.",
+                         "startFrame":  843,
+                         "endFrame":  850,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "The next",
+                         "startFrame":  852,
+                         "endFrame":  861,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "night,",
+                         "startFrame":  861,
+                         "endFrame":  870,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "the whole",
+                         "startFrame":  870,
+                         "endFrame":  879,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "street",
+                         "startFrame":  879,
+                         "endFrame":  888,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "smelled",
+                         "startFrame":  888,
+                         "endFrame":  897,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "suspiciously",
+                         "startFrame":  897,
+                         "endFrame":  906,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "clean.",
+                         "startFrame":  906,
+                         "endFrame":  915,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  917,
+                         "endFrame":  925,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "peeked",
+                         "startFrame":  925,
+                         "endFrame":  933,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "through",
+                         "startFrame":  933,
+                         "endFrame":  941,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "the windows",
+                         "startFrame":  941,
+                         "endFrame":  949,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "and caught",
+                         "startFrame":  949,
+                         "endFrame":  956,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Toby,",
+                         "startFrame":  956,
+                         "endFrame":  964,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Marge,",
+                         "startFrame":  964,
+                         "endFrame":  972,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "and Gus",
+                         "startFrame":  972,
+                         "endFrame":  980,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "secretly",
+                         "startFrame":  980,
+                         "endFrame":  988,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "working",
+                         "startFrame":  988,
+                         "endFrame":  996,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "out!",
+                         "startFrame":  996,
+                         "endFrame":  1004,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Wait,",
+                         "startFrame":  1006,
+                         "endFrame":  1013,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "if nobody",
+                         "startFrame":  1013,
+                         "endFrame":  1020,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "else",
+                         "startFrame":  1020,
+                         "endFrame":  1027,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "is farting,",
+                         "startFrame":  1027,
+                         "endFrame":  1034,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "I",
+                         "startFrame":  1034,
+                         "endFrame":  1041,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "can",
+                         "startFrame":  1041,
+                         "endFrame":  1048,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "finally",
+                         "startFrame":  1048,
+                         "endFrame":  1055,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "eat",
+                         "startFrame":  1055,
+                         "endFrame":  1062,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "this",
+                         "startFrame":  1062,
+                         "endFrame":  1069,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "MEGA",
+                         "startFrame":  1069,
+                         "endFrame":  1076,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "BURRITO!",
+                         "startFrame":  1076,
+                         "endFrame":  1084,
+                         "speaker":  "protag"
+                     },
+                     {
+                         "text":  "Two",
+                         "startFrame":  1086,
+                         "endFrame":  1095,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "minutes",
+                         "startFrame":  1095,
+                         "endFrame":  1104,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "later,",
+                         "startFrame":  1104,
+                         "endFrame":  1113,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "my pigeon",
+                         "startFrame":  1113,
+                         "endFrame":  1123,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Sir",
+                         "startFrame":  1123,
+                         "endFrame":  1132,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "Coo-a-Lot",
+                         "startFrame":  1132,
+                         "endFrame":  1141,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "was breakdancing",
+                         "startFrame":  1141,
+                         "endFrame":  1150,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "under",
+                         "startFrame":  1150,
+                         "endFrame":  1159,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "a disco",
+                         "startFrame":  1159,
+                         "endFrame":  1169,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "ball!",
+                         "startFrame":  1169,
+                         "endFrame":  1178,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "He",
+                         "startFrame":  1180,
+                         "endFrame":  1187,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "let",
+                         "startFrame":  1187,
+                         "endFrame":  1193,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "out",
+                         "startFrame":  1193,
+                         "endFrame":  1200,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "ONE",
+                         "startFrame":  1200,
+                         "endFrame":  1206,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "tiny",
+                         "startFrame":  1206,
+                         "endFrame":  1213,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "squeaker",
+                         "startFrame":  1213,
+                         "endFrame":  1219,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "and winked",
+                         "startFrame":  1219,
+                         "endFrame":  1226,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "straight",
+                         "startFrame":  1226,
+                         "endFrame":  1232,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "at the",
+                         "startFrame":  1232,
+                         "endFrame":  1239,
+                         "speaker":  "narrator"
+                     },
+                     {
+                         "text":  "camera!",
+                         "startFrame":  1239,
+                         "endFrame":  1245,
+                         "speaker":  "narrator"
+                     }
+                 ]
+}

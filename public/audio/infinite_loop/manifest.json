@@ -1,0 +1,37 @@
+{
+  "fps": 60,
+  "totalFrames": 432,
+  "totalSec": 7.2,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/infinite_loop/vo_01.wav",
+      "durationSec": 2.0056,
+      "frames60": 121,
+      "text": "In this town, everyone makes In This Town videos!",
+      "startFrame": 10,
+      "endFrame": 130
+    },
+    {
+      "id": "vo_02",
+      "speaker": "kevin",
+      "file": "audio/infinite_loop/vo_02.wav",
+      "durationSec": 1.8584,
+      "frames60": 112,
+      "text": "In this town, everyone makes In This Town videos!",
+      "startFrame": 154,
+      "endFrame": 265
+    },
+    {
+      "id": "vo_03",
+      "speaker": "toby",
+      "file": "audio/infinite_loop/vo_03.wav",
+      "durationSec": 1.7936,
+      "frames60": 108,
+      "text": "In this town, everyone makes In This Town videos!",
+      "startFrame": 298,
+      "endFrame": 405
+    }
+  ]
+}

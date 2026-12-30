@@ -1,0 +1,331 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 15.969,
+  "durationInFrames": 480,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every color has a magic surprise!",
+      "startFrame": 5,
+      "endFrame": 67,
+      "startSec": 0.16,
+      "endSec": 2.24
+    },
+    {
+      "id": "mix1_a",
+      "scene": "mix1",
+      "speaker": "kid_a",
+      "text": "Look! Red and yellow are jumping together!",
+      "startFrame": 69,
+      "endFrame": 115,
+      "startSec": 2.315,
+      "endSec": 3.845
+    },
+    {
+      "id": "mix1_b",
+      "scene": "mix1_reveal",
+      "speaker": "narrator",
+      "text": "POP! Red and yellow make bright ORANGE!",
+      "startFrame": 118,
+      "endFrame": 162,
+      "startSec": 3.92,
+      "endSec": 5.384
+    },
+    {
+      "id": "mix2_a",
+      "scene": "mix2",
+      "speaker": "kid_b",
+      "text": "Now watch blue and yellow spin around!",
+      "startFrame": 164,
+      "endFrame": 208,
+      "startSec": 5.459,
+      "endSec": 6.933
+    },
+    {
+      "id": "mix2_b",
+      "scene": "mix2_reveal",
+      "speaker": "narrator",
+      "text": "WOAH! Blue and yellow turn into shiny GREEN!",
+      "startFrame": 210,
+      "endFrame": 259,
+      "startSec": 7.008,
+      "endSec": 8.637
+    },
+    {
+      "id": "mix3_a",
+      "scene": "mix3",
+      "speaker": "kid_a",
+      "text": "Wait! What do red and blue make together?",
+      "startFrame": 261,
+      "endFrame": 302,
+      "startSec": 8.712,
+      "endSec": 10.072
+    },
+    {
+      "id": "mix3_b",
+      "scene": "mix3_reveal",
+      "speaker": "narrator",
+      "text": "MAGIC! Red and blue make royal PURPLE!",
+      "startFrame": 304,
+      "endFrame": 349,
+      "startSec": 10.147,
+      "endSec": 11.634
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Every color makes our town brighter and happier!",
+      "startFrame": 351,
+      "endFrame": 404,
+      "startSec": 11.709,
+      "endSec": 13.461
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "kid_b",
+      "text": "Yay! Which rainbow color is your favorite?",
+      "startFrame": 406,
+      "endFrame": 453,
+      "startSec": 13.536,
+      "endSec": 15.094
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "every color",
+      "startFrame": 22,
+      "endFrame": 38,
+      "highlight": false
+    },
+    {
+      "text": "has a",
+      "startFrame": 38,
+      "endFrame": 45,
+      "highlight": false
+    },
+    {
+      "text": "magic surprise!",
+      "startFrame": 45,
+      "endFrame": 67,
+      "highlight": false
+    },
+    {
+      "text": "Look! Red",
+      "startFrame": 69,
+      "endFrame": 80,
+      "highlight": false
+    },
+    {
+      "text": "and yellow are",
+      "startFrame": 80,
+      "endFrame": 95,
+      "highlight": false
+    },
+    {
+      "text": "jumping",
+      "startFrame": 95,
+      "endFrame": 104,
+      "highlight": false
+    },
+    {
+      "text": "together!",
+      "startFrame": 104,
+      "endFrame": 115,
+      "highlight": false
+    },
+    {
+      "text": "POP!",
+      "startFrame": 118,
+      "endFrame": 123,
+      "highlight": true
+    },
+    {
+      "text": "Red and",
+      "startFrame": 123,
+      "endFrame": 131,
+      "highlight": false
+    },
+    {
+      "text": "yellow make",
+      "startFrame": 131,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "bright",
+      "startFrame": 144,
+      "endFrame": 152,
+      "highlight": false
+    },
+    {
+      "text": "ORANGE!",
+      "startFrame": 152,
+      "endFrame": 162,
+      "highlight": true
+    },
+    {
+      "text": "Now watch",
+      "startFrame": 164,
+      "endFrame": 175,
+      "highlight": false
+    },
+    {
+      "text": "blue and",
+      "startFrame": 175,
+      "endFrame": 185,
+      "highlight": false
+    },
+    {
+      "text": "yellow spin",
+      "startFrame": 185,
+      "endFrame": 198,
+      "highlight": false
+    },
+    {
+      "text": "around!",
+      "startFrame": 198,
+      "endFrame": 208,
+      "highlight": false
+    },
+    {
+      "text": "WOAH!",
+      "startFrame": 210,
+      "endFrame": 217,
+      "highlight": true
+    },
+    {
+      "text": "Blue and",
+      "startFrame": 217,
+      "endFrame": 226,
+      "highlight": false
+    },
+    {
+      "text": "yellow turn",
+      "startFrame": 226,
+      "endFrame": 239,
+      "highlight": false
+    },
+    {
+      "text": "into shiny",
+      "startFrame": 239,
+      "endFrame": 251,
+      "highlight": false
+    },
+    {
+      "text": "GREEN!",
+      "startFrame": 251,
+      "endFrame": 259,
+      "highlight": true
+    },
+    {
+      "text": "Wait! What",
+      "startFrame": 261,
+      "endFrame": 272,
+      "highlight": false
+    },
+    {
+      "text": "do red",
+      "startFrame": 272,
+      "endFrame": 278,
+      "highlight": false
+    },
+    {
+      "text": "and blue make",
+      "startFrame": 278,
+      "endFrame": 291,
+      "highlight": false
+    },
+    {
+      "text": "together?",
+      "startFrame": 291,
+      "endFrame": 302,
+      "highlight": false
+    },
+    {
+      "text": "MAGIC!",
+      "startFrame": 304,
+      "endFrame": 313,
+      "highlight": true
+    },
+    {
+      "text": "Red and",
+      "startFrame": 313,
+      "endFrame": 321,
+      "highlight": false
+    },
+    {
+      "text": "blue make",
+      "startFrame": 321,
+      "endFrame": 332,
+      "highlight": false
+    },
+    {
+      "text": "royal",
+      "startFrame": 332,
+      "endFrame": 339,
+      "highlight": false
+    },
+    {
+      "text": "PURPLE!",
+      "startFrame": 339,
+      "endFrame": 349,
+      "highlight": true
+    },
+    {
+      "text": "Every color",
+      "startFrame": 351,
+      "endFrame": 364,
+      "highlight": false
+    },
+    {
+      "text": "makes our",
+      "startFrame": 364,
+      "endFrame": 374,
+      "highlight": false
+    },
+    {
+      "text": "town brighter",
+      "startFrame": 374,
+      "endFrame": 390,
+      "highlight": false
+    },
+    {
+      "text": "and happier!",
+      "startFrame": 390,
+      "endFrame": 404,
+      "highlight": false
+    },
+    {
+      "text": "Yay! Which",
+      "startFrame": 406,
+      "endFrame": 418,
+      "highlight": false
+    },
+    {
+      "text": "rainbow color",
+      "startFrame": 418,
+      "endFrame": 433,
+      "highlight": false
+    },
+    {
+      "text": "is your favorite?",
+      "startFrame": 433,
+      "endFrame": 453,
+      "highlight": false
+    }
+  ]
+}

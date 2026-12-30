@@ -1,0 +1,28 @@
+# Dependencies & Remotion build outputs
+node_modules/
+out/
+.remotion/
+build*/
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets & Environment Variables (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+
+# Heavy Local ML Model Weights (>100MB GitHub limit)
+models/*.onnx
+models/*.bin
+models/*.pt
+
+# Heavy Generated / Local Audio & Video Media (keep manifest.json files so TS builds cleanly!)
+public/audio/**/*.wav
+public/audio/**/*.mp3
+public/audio/**/*.m4a
+public/audio/**/_tmp/
+public/audio/**/_src/
+public/clips/
+public/video/
+public/song/

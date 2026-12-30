@@ -1,0 +1,36 @@
+{
+  "fps": 60,
+  "totalSec": 38.512,
+  "totalFrames": 2311,
+  "durations": {
+    "vo_01_intro": 4.931,
+    "sergen_indiririm": 3.74,
+    "candas_tyson": 2.22,
+    "vo_02_bugs": 3.541,
+    "irfan_golle": 2.12,
+    "vo_03_milan": 3.87,
+    "englishman_milan": 12.8
+  },
+  "frames": {
+    "vo1Start": 3,
+    "vo1End": 299,
+    "sergenStart": 302,
+    "sergenEnd": 527,
+    "candasStart": 530,
+    "candasEnd": 663,
+    "scene1End": 680,
+    "vo2Start": 682,
+    "vo2End": 895,
+    "spray1Start": 898,
+    "spray1End": 1026,
+    "spray2Start": 1035,
+    "spray2End": 1162,
+    "spray3Start": 1172,
+    "spray3End": 1299,
+    "scene2End": 1314,
+    "vo3Start": 1317,
+    "vo3End": 1549,
+    "englishmanStart": 1531,
+    "englishmanEnd": 2299
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "fps": 60,
+  "totalFrames": 2770,
+  "totalSec": 46.1667,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_01.wav",
+      "durationSec": 4.1205,
+      "frames60": 248,
+      "text": "In this town literally everyone is gay and the whole city runs on iced matcha and disco lights!",
+      "startFrame": 0,
+      "endFrame": 247
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_02.wav",
+      "durationSec": 5.897,
+      "frames60": 354,
+      "text": "First stop Slay Cafe where every single table is packed with gym bros sipping pink iced lattes and rating pop albums before nine A.M.!",
+      "startFrame": 248,
+      "endFrame": 601
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_03.wav",
+      "durationSec": 6.894,
+      "frames60": 414,
+      "text": "Walk one block down and it is literally wall to wall gay bars! Rainbow Bar, Disco Lounge, Slay Club, every single corner has a velvet rope and a live dance floor!",
+      "startFrame": 602,
+      "endFrame": 1015
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_04.wav",
+      "durationSec": 5.5301,
+      "frames60": 332,
+      "text": "And if your outfit does not match, the fashion police pull up in a disco cruiser, hit the mirror ball siren, and upgrade your entire fit right on the sidewalk!",
+      "startFrame": 1016,
+      "endFrame": 1347
+    },
+    {
+      "id": "vo_05",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_05.wav",
+      "durationSec": 5.6524,
+      "frames60": 340,
+      "text": "Even crossing the street is not normal because every crosswalk is a full fashion runway with sidewalk judges holding up ten out of ten scorecards!",
+      "startFrame": 1348,
+      "endFrame": 1687
+    },
+    {
+      "id": "vo_06",
+      "speaker": "narrator",
+      "file": "audio/rainbow_town/vo_06.wav",
+      "durationSec": 6.5461,
+      "frames60": 393,
+      "text": "Except me! I am literally the last guy in town wearing the exact same plain grey hoodie every single day watching the neon gay bars glow from my window!",
+      "startFrame": 1688,
+      "endFrame": 2080
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/rainbow_town/vo_07.wav",
+      "durationSec": 6.1603,
+      "frames60": 370,
+      "text": "My neighbors kicked my door open for an emergency makeover and I said no until they offered free iced coffee for life and VIP entry to every single club!",
+      "startFrame": 2081,
+      "endFrame": 2450
+    },
+    {
+      "id": "vo_08",
+      "speaker": "mascot",
+      "file": "audio/rainbow_town/vo_08.wav",
+      "durationSec": 5.1469,
+      "frames60": 309,
+      "text": "Fast forward five minutes now I am strutting down the rainbow runway every Friday night winning Best Dressed while the whole town goes wild!",
+      "startFrame": 2451,
+      "endFrame": 2759
+    }
+  ]
+}

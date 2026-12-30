@@ -1,0 +1,88 @@
+{
+  "fps": 60,
+  "totalSec": 33.529,
+  "totalFrames": 2012,
+  "segments": [
+    {
+      "id": "s01a_roast",
+      "kind": "real_vid1",
+      "text": "Bi şey söyleyim mi? Sen gol atmayı bilmiyorsun!",
+      "startSec": 0.0,
+      "endSec": 3.343,
+      "startFrame": 0,
+      "endFrame": 201
+    },
+    {
+      "id": "s01b_ogret",
+      "kind": "real_vid1",
+      "text": "Bilmiyor muyum? Sen biliyor musun? Öğret bana!",
+      "startSec": 3.343,
+      "endSec": 7.2675,
+      "startFrame": 201,
+      "endFrame": 436
+    },
+    {
+      "id": "s02_intro",
+      "kind": "narrator",
+      "text": "Bu kasabada herkes Kerem Aktürkoğlu!",
+      "startSec": 7.3175,
+      "endSec": 8.9932,
+      "startFrame": 439,
+      "endFrame": 540
+    },
+    {
+      "id": "s03_trash_miss",
+      "kind": "narrator",
+      "text": "Çöpü hemen yanındaki çöp kutusuna atmaya çalışıyor... ama dibinden dışarı atıp yere kapaklanıyor!",
+      "startSec": 9.0432,
+      "endSec": 12.9907,
+      "startFrame": 543,
+      "endFrame": 779
+    },
+    {
+      "id": "s04_cafe_wand",
+      "kind": "narrator",
+      "text": "Kafede şekeri çaya bile tutturamıyor... sonra hemen Harry Potter sevinci yapıp hakeme bakıyor!",
+      "startSec": 13.0407,
+      "endSec": 16.7737,
+      "startFrame": 782,
+      "endFrame": 1006
+    },
+    {
+      "id": "s05_transfer",
+      "kind": "narrator",
+      "text": "Ta ki bir gün Galatasaray formasını çıkarıp... bir anda Fenerbahçe'ye geçene kadar!",
+      "startSec": 16.8237,
+      "endSec": 20.0001,
+      "startFrame": 1009,
+      "endFrame": 1200
+    },
+    {
+      "id": "s06_vid2_press",
+      "kind": "real_vid2",
+      "text": "Türkiye'nin en büyük, en şerefli kulübüne geldiğim için çok mutluyum!",
+      "startSec": 20.0501,
+      "endSec": 23.6516,
+      "startFrame": 1203,
+      "endFrame": 1419
+    },
+    {
+      "id": "s07_fb_snap",
+      "kind": "narrator",
+      "text": "Ben de Fenerli taraftar olarak bunu duyunca dayanamadım... 'Ulan sen dün GS'li değil miydin?!' deyip üstüne yürüdüm!",
+      "startSec": 23.7116,
+      "endSec": 28.4098,
+      "startFrame": 1423,
+      "endFrame": 1705
+    },
+    {
+      "id": "s08_attack_cta",
+      "kind": "narrator",
+      "text": "Bütün Kadıköy taraftarıyla beraber Kerem'in üstüne çullandık! GS'liysen yorum at, Fenerliysen abone ol!",
+      "startSec": 28.4598,
+      "endSec": 33.0285,
+      "startFrame": 1708,
+      "endFrame": 1982
+    }
+  ]
+}

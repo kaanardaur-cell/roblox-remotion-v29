@@ -1,0 +1,112 @@
+{
+  "fps": 60,
+  "totalFrames": 2023,
+  "totalSec": 33.7167,
+  "lines": [
+    {
+      "id": "vo_01",
+      "speaker": "mascot",
+      "file": "audio/search_history_v18/vo_01_fast.wav",
+      "durationSec": 4.4529,
+      "frames60": 268,
+      "startFrame": 0,
+      "endFrame": 267,
+      "text": "A 300-pound bodybuilder was crying in front of a DUCK\u2014because his head literally said 'how to fight a duck and win'!"
+    },
+    {
+      "id": "vo_02",
+      "speaker": "narrator",
+      "file": "audio/search_history_v18/vo_02_fast.wav",
+      "durationSec": 4.527,
+      "frames60": 272,
+      "startFrame": 270,
+      "endFrame": 541,
+      "text": "Because in this town, your LAST Google search floats above your head 24/7\u2014and you can NEVER delete it!"
+    },
+    {
+      "id": "vo_03",
+      "speaker": "narrator",
+      "file": "audio/search_history_v18/vo_03_fast.wav",
+      "durationSec": 5.9264,
+      "frames60": 356,
+      "startFrame": 577,
+      "endFrame": 932,
+      "text": "The sweetest grandma on my block searched 'how to hijack a nuclear submarine'\u2014and the cop patrolling beside her searched 'how to arrest my own reflection'!"
+    },
+    {
+      "id": "vo_04",
+      "speaker": "narrator",
+      "file": "audio/search_history_v18/vo_04_fast.wav",
+      "durationSec": 5.5932,
+      "frames60": 336,
+      "startFrame": 935,
+      "endFrame": 1270,
+      "text": "My friend was at a fancy restaurant on a first date until his head updated LIVE to 'how to fake a heart attack to skip the $9,999 bill'!"
+    },
+    {
+      "id": "vo_05",
+      "speaker": "mascot",
+      "file": "audio/search_history_v18/vo_05_fast.wav",
+      "durationSec": 4.0618,
+      "frames60": 244,
+      "startFrame": 1306,
+      "endFrame": 1549,
+      "text": "Thank god I'm smart\u2014I ONLY search 'cute puppies'! Until my little brother stole my phone for ONE second!"
+    },
+    {
+      "id": "vo_06",
+      "speaker": "mascot",
+      "file": "audio/search_history_v18/vo_06_fast.wav",
+      "durationSec": 3.2626,
+      "frames60": 196,
+      "startFrame": 1668,
+      "endFrame": 1863,
+      "text": "Now the whole town is chasing me\u2014and even the MAYOR is running WITH me!"
+    },
+    {
+      "id": "vo_07",
+      "speaker": "mascot",
+      "file": "audio/search_history_v18/vo_07_fast.wav",
+      "durationSec": 1.6198,
+      "frames60": 98,
+      "startFrame": 1899,
+      "endFrame": 1996,
+      "text": "Be honest\u2014what's floating above YOUR head right now?"
+    }
+  ],
+  "hussEvents": [
+    {
+      "startFrame": 544,
+      "endFrame": 574,
+      "afterLine": "vo_02"
+    },
+    {
+      "startFrame": 1273,
+      "endFrame": 1303,
+      "afterLine": "vo_04"
+    },
+    {
+      "startFrame": 1552,
+      "endFrame": 1582,
+      "afterLine": "vo_05",
+      "tapCombo": true
+    },
+    {
+      "startFrame": 1866,
+      "endFrame": 1896,
+      "afterLine": "vo_06"
+    }
+  ],
+  "tapComboEvent": {
+    "startFrame": 1552,
+    "endFrame": 1582,
+    "tapFrames": [
+      1552,
+      1564,
+      1575
+    ],
+    "fbiFlashFrame": 1585,
+    "mayorRevealFrame": 1622,
+    "mayorScratchFrame": 1644
+  }
+}
